@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>纯代码像素打斗（月影霜镰 · 四象破阵）· 离线实时像素引擎</title>
+  <link rel="stylesheet" href="style.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F5EFE4' stroke='%23CC371F' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../embed-stage.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>纯代码像素打斗 · 月影霜镰</h1>
+      <span class="sub">384×288 浏览器逐像素实时渲染 · 零视频文件 · 附视频制作全部提示词</span>
+    </header>
+    <div class="stage" id="stageWrap">
+      <canvas id="stage" width="384" height="288" tabindex="0" role="img" aria-label="纯代码像素打斗实时渲染画布"></canvas>
+      <div id="loader">
+        <div id="loaderText">正在启动纯代码像素渲染引擎…</div>
+        <div class="loader-bar"><div id="loaderFill" class="loader-fill"></div></div>
+      </div>
+    </div>
+    <div id="chapters" aria-label="全片章节直达"></div>
+    <fieldset id="panel" disabled aria-label="播放与自由出招控制">
+      <button id="mode" type="button" aria-pressed="false">自己操作</button>
+      <div id="timeline">
+        <button id="play" type="button">播放</button>
+        <button id="restart" type="button">从头播放</button>
+        <input type="range" id="time" aria-label="演播时间" />
+        <output id="readout">0.00 / 35.50 秒</output>
+      </div>
+      <div id="actions" hidden></div>
+      <button id="sound" type="button" aria-pressed="false">开启声音</button>
+    </fieldset>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+  <audio id="bgm" src="assets/audio.mp3" preload="auto"></audio>
+  <script src="settings.js"></script>
+  <script src="assets-data.js"></script>
+  <script src="vendor/pixel-engine.js"></script>
+  <script src="effect.js"></script>
+  <script src="viewer.js"></script>
+<script src="../../embed-stage.js" defer></script>
+</body>
+</html>

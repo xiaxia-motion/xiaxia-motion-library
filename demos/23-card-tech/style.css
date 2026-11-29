@@ -1,0 +1,252 @@
+/* 夏夏的AI灵感 · 第 23 期《6 种卡片 UI 动效》通用离线样式（100dvh 一屏自适应） */
+@font-face {
+  font-family: "Outfit";
+  src: url("assets/Outfit-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f6f4ef;
+  --fg: #181a20;
+  --muted: #5d6472;
+  --panel: #ffffff;
+  --line: rgba(24, 26, 32, 0.12);
+  --accent: #181a20;
+  --accent-fg: #ffffff;
+  --btn-bg: #f1f3f7;
+  --btn-fg: #181a20;
+}
+
+body.theme-dark {
+  --bg: #0b0d14;
+  --fg: #f3f5fa;
+  --muted: #98a2b3;
+  --panel: #151925;
+  --line: rgba(255, 255, 255, 0.14);
+  --accent: #f3f5fa;
+  --accent-fg: #0b0d14;
+  --btn-bg: rgba(255, 255, 255, 0.08);
+  --btn-fg: #f3f5fa;
+}
+
+body.theme-terracotta {
+  --bg: #b83d16;
+  --fg: #fff9f5;
+  --muted: rgba(255, 236, 224, 0.8);
+  --panel: rgba(84, 22, 6, 0.45);
+  --line: rgba(255, 236, 224, 0.25);
+  --accent: #fff9f5;
+  --accent-fg: #9f2d0d;
+  --btn-bg: rgba(255, 255, 255, 0.14);
+  --btn-fg: #fff9f5;
+}
+
+body.theme-cobalt {
+  --bg: #1436b4;
+  --fg: #ffffff;
+  --muted: rgba(219, 234, 254, 0.82);
+  --panel: rgba(10, 26, 102, 0.48);
+  --line: rgba(255, 255, 255, 0.26);
+  --accent: #ffffff;
+  --accent-fg: #1d4ed8;
+  --btn-bg: rgba(255, 255, 255, 0.14);
+  --btn-fg: #ffffff;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans GB", "PingFang SC", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  width: min(100%, 1040px);
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+  font-size: clamp(18px, 2.4vw, 22px);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+header .sub {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: 0 20px 54px -22px rgba(0, 0, 0, 0.32);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+  outline: none;
+  background: var(--bg);
+}
+
+.stage-canvas {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1600px;
+  height: 1200px;
+  transform-origin: 0 0;
+  overflow: hidden;
+}
+
+#panel {
+  margin: 0;
+  padding: 9px 12px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+#timeline,
+#actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+#timeline[hidden],
+#actions[hidden] {
+  display: none !important;
+}
+
+#panel button {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  border-radius: 999px;
+  padding: 6px 13px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.12s ease, opacity 0.15s ease, background 0.15s ease;
+  white-space: nowrap;
+}
+
+#panel button:hover {
+  opacity: 0.92;
+}
+
+#panel button:active {
+  transform: scale(0.97);
+}
+
+#panel button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-fg);
+  border-color: transparent;
+}
+
+#time {
+  flex: 1 1 120px;
+  min-width: 90px;
+  accent-color: #cc371f;
+  cursor: pointer;
+}
+
+#readout {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+  min-width: 82px;
+  text-align: right;
+}
+
+#status {
+  margin: 0;
+  min-height: 20px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.studio-cursor {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  z-index: 2000;
+  will-change: transform, opacity;
+}
+
+.studio-cursor-ring {
+  position: absolute;
+  left: -18px;
+  top: -18px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+}
+
+.studio-cursor-dot {
+  position: absolute;
+  left: -8px;
+  top: -8px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 640px) {
+  main {
+    padding: 8px 10px 10px;
+    gap: 6px;
+  }
+  #panel {
+    padding: 7px 9px;
+    gap: 6px;
+  }
+  #panel button {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+  #readout {
+    min-width: 72px;
+    font-size: 11px;
+  }
+}

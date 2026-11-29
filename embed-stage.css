@@ -77,6 +77,7 @@ html.xiaxia-embed main > .stage > canvas {
 }
 html.xiaxia-embed main > footer,
 html.xiaxia-embed main > fieldset,
+html.xiaxia-embed main > #chapters,
 html.xiaxia-embed main > #status,
 html.xiaxia-embed main > #help,
 html.xiaxia-embed main > #feedback,
