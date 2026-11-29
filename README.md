@@ -1,15 +1,15 @@
 # 夏夏的AI灵感 · 动效源码库
 
-收录 **22 期视频主题、211 组独立动效**（其中 **114 组支持鼠标 / 键盘 / 触屏真实交互**）。全部开源、零后端依赖、MIT 协议可自由二创。
+收录 **24 期视频主题、218 组独立动效**（其中 **121 组支持鼠标 / 键盘 / 触屏真实交互**）。全部开源、零后端依赖、MIT 协议可自由二创。
 
 > ### ✨ 推荐方式：免下载直接在线试玩（手机 / 电脑即开即玩）
 > **👉 [打开「夏夏动效在线展馆」](https://xiaxia-motion.github.io/xiaxia-motion-library/)**
 >
 > 在线看实时效果、直接动手点按试玩、**一键复制原片中文提示词**、一键下载任意单组源码 ZIP。
 
-> ### 🔥 本期最新更新（第 22 期 · 11-27）
-> **[5 种创意键盘 UI](notes/note-22.md)** — 打字机、小猫拍键、字母花园、旋律与激光键盘
-> [立刻在线试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=22) · [查看本期全部源码与提示词](notes/note-22.md)
+> ### 🔥 本期最新更新（第 24 期 · 11-30）
+> **[纯代码像素打斗 · 月影霜镰](notes/note-24.md)** — 35.5 秒全片浏览器逐像素实时渲染引擎 + 视频制作全部提示词
+> [立刻在线试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=24) · [查看本期全部源码与提示词](notes/note-24.md)
 
 ---
 
@@ -21,10 +21,12 @@
 
 ---
 
-## 全部 22 期目录（最新一期置顶）
+## 全部 24 期目录（最新一期置顶）
 
 | 期数 | 日期 | 视频主题与亮点 | 数量与交互 | 快捷入口 |
 | :---: | :---: | :--- | :---: | :---: |
+| 第 24 期 | 11-30 | [**纯代码像素打斗 · 月影霜镰**](notes/note-24.md)<br><sub>35.5 秒全片浏览器逐像素实时渲染引擎 + 视频制作全部提示词</sub> | 1 组（含 1 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=24) · [源码目录](notes/note-24.md) |
+| 第 23 期 | 11-30 | [**6 种卡片 UI 动效**](notes/note-23.md)<br><sub>弧形画廊、3D 环形、聚光轮播、堆叠换卡、液态玻璃与科技扫描</sub> | 6 组（含 6 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=23) · [源码目录](notes/note-23.md) |
 | 第 22 期 | 11-27 | [**5 种创意键盘 UI**](notes/note-22.md)<br><sub>打字机、小猫拍键、字母花园、旋律与激光键盘</sub> | 5 组（含 5 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=22) · [源码目录](notes/note-22.md) |
 | 第 21 期 | 11-26 | [**9 种弥散光 UI 组件**](notes/note-21.md)<br><sub>Three.js 金属侧边 + 弥散光球可操作微交互</sub> | 9 组（含 9 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=21) · [源码目录](notes/note-21.md) |
 | 第 20 期 | 11-26 | [**UI 美学深度讲解 01 · 新粗野主义 UI**](notes/note-20.md)<br><sub>37 组知识讲解动效 + 13 款可手玩音乐节控件</sub> | 37 组（含 13 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=20) · [源码目录](notes/note-20.md) |
@@ -52,9 +54,9 @@
 
 ## 仓库目录说明
 
-- [`notes/`](notes/)：全部 22 期中文说明页、每组原片提示词与下载入口
-- [`zips/`](zips/)：全部 211 组开箱即用独立离线源码 ZIP 包
-- [`source/`](source/)：全部 211 组核心源码文件（可直接在线浏览代码）
+- [`notes/`](notes/)：全部 24 期中文说明页、每组原片提示词与下载入口
+- [`zips/`](zips/)：全部 218 组开箱即用独立离线源码 ZIP 包
+- [`source/`](source/)：全部 218 组核心源码文件（可直接在线浏览代码）
 - [`TECHNICAL.md`](TECHNICAL.md)：运行环境、时间线控制与技术栈说明
 - [`catalog.json`](catalog.json)：机器可读完整目录索引
 - [`LICENSE`](LICENSE)：原创代码 MIT 开源许可
