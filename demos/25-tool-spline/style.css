@@ -1,0 +1,198 @@
+/* 夏夏的AI灵感 · 第 25 期《VibeCoding 前端动效 8 神器》离线交互样式（100dvh 一屏自适应） */
+@font-face {
+  font-family: "OutfitBold";
+  src: url("assets/Outfit-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f4f2ec;
+  --fg: #14161b;
+  --muted: #5a6170;
+  --panel: #ffffff;
+  --line: rgba(20, 22, 27, 0.12);
+  --accent: #14161b;
+  --accent-fg: #ffffff;
+  --btn-bg: #eef0f4;
+  --btn-fg: #14161b;
+  --range-accent: #14161b;
+}
+
+body.theme-dark {
+  --bg: #0a0c10;
+  --fg: #f3f5f9;
+  --muted: #98a2b3;
+  --panel: #141720;
+  --line: rgba(255, 255, 255, 0.14);
+  --accent: #c6f135;
+  --accent-fg: #111214;
+  --btn-bg: rgba(255, 255, 255, 0.08);
+  --btn-fg: #f3f5f9;
+  --range-accent: #c6f135;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  width: min(100%, 1040px);
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+  font-size: clamp(18px, 2.4vw, 22px);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+header .sub {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: 0 20px 54px -22px rgba(0, 0, 0, 0.34);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+  outline: none;
+  background: var(--bg);
+}
+
+.stage canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: pointer;
+}
+
+#panel {
+  margin: 0;
+  padding: 9px 12px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+#timeline,
+#actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+#timeline[hidden],
+#actions[hidden] {
+  display: none !important;
+}
+
+#panel button {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  border-radius: 999px;
+  padding: 6px 13px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.12s ease, opacity 0.15s ease, background 0.15s ease;
+  white-space: nowrap;
+}
+
+#panel button:hover {
+  opacity: 0.92;
+}
+
+#panel button:active {
+  transform: scale(0.97);
+}
+
+#panel button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-fg);
+  border-color: transparent;
+}
+
+#time {
+  flex: 1 1 120px;
+  min-width: 80px;
+  accent-color: var(--range-accent);
+  cursor: pointer;
+}
+
+#readout {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+  min-width: 82px;
+  text-align: right;
+}
+
+#status {
+  margin: 0;
+  min-height: 20px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  main {
+    padding: 8px 10px 10px;
+    gap: 6px;
+  }
+  #panel {
+    padding: 7px 9px;
+    gap: 6px;
+  }
+  #panel button {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+  #readout {
+    min-width: 72px;
+    font-size: 11px;
+  }
+}
