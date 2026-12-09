@@ -1,4 +1,4 @@
-// 夏夏的AI灵感 · 第 25 期《一颗开关的 10 种性格》· 08 像素掌机开关（8-Bit Handheld）
+// 夏夏的AI灵感 · 第 26 期《一颗开关的 10 种性格》· 09 机械翻牌开关（Split-Flap Display）
 // 纯 HTML5 Canvas 2D 原片同源渲染器，零外部框架与图片依赖，MIT 开源。
 (() => {
   'use strict';
@@ -150,142 +150,120 @@
   let grainPattern = null;
 
 
-  // 8-Bit 锐利低分像素工作缓冲（180×135 最近邻 8× 放大）
-  const pxW = 180, pxH = 135;
-  const pixelCanvas = document.createElement('canvas');
-  pixelCanvas.width = pxW;
-  pixelCanvas.height = pxH;
-  const pxCtx = pixelCanvas.getContext('2d');
+  // ================= 原片同源核心绘制逻辑（机械翻牌开关） =================
+  function drawBg_flap(c, s) {
+    const onAmt = evalSmoothState(s, 0.14, 0.12);
+    const g = c.createRadialGradient(CX, CY - 160, 80, CX, CY, 940);
+    g.addColorStop(0, mixColor([36, 39, 48], [52, 26, 24], onAmt));
+    g.addColorStop(0.55, '#16181F');
+    g.addColorStop(1, '#0B0C10');
+    c.fillStyle = g;
+    c.fillRect(0, 0, W, H);
 
-  // ================= 原片同源核心绘制逻辑（像素掌机开关） =================
-  function drawPixelRect(pc, x, y, w, h, col) {
-    pc.fillStyle = col;
-    pc.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(h));
+    if (onAmt > 0.01) {
+      const rg = c.createRadialGradient(CX, CY + 120, 40, CX, CY + 120, 480);
+      rg.addColorStop(0, `rgba(255, 68, 34, ${0.24 * onAmt})`);
+      rg.addColorStop(1, 'rgba(255, 68, 34, 0)');
+      c.fillStyle = rg;
+      c.fillRect(0, 0, W, H);
+    }
   }
 
-  function drawSwitchPixelCore(pc, cx, cy, s) {
-    let rawStep = 0;
-    const hitDt = s.lastSnapDt !== undefined ? s.lastSnapDt : s.snapDt;
-    const hasHit = s.lastEventIdx !== undefined ? (s.lastEventIdx >= 0) : (s.snapDt > 0);
+  function drawSw_flap(c, s) {
+    let deg = 0;
     if (s.events && s.events.length > 0) {
       for (let i = 0; i < s.events.length; i++) {
         const ev = s.events[i];
         if (s.t >= ev.snap) {
-          const q = clamp((s.t - ev.snap) / 0.095);
-          const stp = q >= 1 ? 1 : Math.floor(q * 5) / 5;
-          rawStep += (ev.to === 1 ? 1 : -1) * stp;
+          deg += lerp(-14, 180, springEval(s.t - ev.snap, 440, 22));
+        } else if (s.t >= ev.press) {
+          const p = clamp((s.t - ev.press) / Math.max(0.03, ev.snap - ev.press), 0, 1);
+          deg -= 14 * easeOutCubic(p);
         }
       }
-      rawStep = clamp(rawStep, 0, 1);
-    } else if (s.snapDt > 0) {
-      const q = clamp(s.snapDt / 0.14);
-      rawStep = q >= 1 ? 1 : Math.floor(q * 5) / 5;
-    }
-    const isOn = rawStep >= 0.6;
-    const hitFlash = hasHit && hitDt >= 0.075 && hitDt <= 0.115;
-    const pressDrop = s.pressP > 0.2 ? 2 : 0;
-
-    const tw = 78, th = 38;
-    const x0 = Math.round(cx - tw / 2), y0 = Math.round(cy - th / 2);
-
-    drawPixelRect(pc, x0 + 3, y0 + 5, tw - 4, th - 2, '#0B0C16');
-    drawPixelRect(pc, x0 + 1, y0 + 3, tw, th - 4, '#0B0C16');
-    drawPixelRect(pc, x0 + 2, y0, tw - 4, th, '#080910');
-    drawPixelRect(pc, x0, y0 + 2, tw, th - 4, '#080910');
-
-    const mainCol = hitFlash ? '#A7F070' : (isOn ? '#38B764' : '#7A2848');
-    const darkCol = hitFlash ? '#38B764' : (isOn ? '#257179' : '#4E1832');
-    const hiCol   = hitFlash ? '#FFFFFF' : (isOn ? '#A7F070' : '#B13E53');
-
-    drawPixelRect(pc, x0 + 3, y0 + 2, tw - 6, th - 4, mainCol);
-    drawPixelRect(pc, x0 + 2, y0 + 3, tw - 4, th - 6, mainCol);
-    drawPixelRect(pc, x0 + 3, y0 + 2, tw - 6, 4, darkCol);
-    drawPixelRect(pc, x0 + 3, y0 + th - 4, tw - 6, 2, hiCol);
-
-    pc.fillStyle = darkCol;
-    for (let py = y0 + 6; py < y0 + 14; py += 2) {
-      for (let px = x0 + 5; px < x0 + tw - 5; px += 4) pc.fillRect(px + ((py & 2) ? 2 : 0), py, 1, 1);
-    }
-
-    if (isOn) {
-      drawPixelRect(pc, x0 + 16, y0 + 11, 3, 16, '#E8FFB0');
     } else {
-      drawPixelRect(pc, x0 + tw - 22, y0 + 12, 8, 2, '#D97B93');
-      drawPixelRect(pc, x0 + tw - 22, y0 + 24, 8, 2, '#D97B93');
-      drawPixelRect(pc, x0 + tw - 22, y0 + 14, 2, 10, '#D97B93');
-      drawPixelRect(pc, x0 + tw - 16, y0 + 14, 2, 10, '#D97B93');
+      if (s.snapDt <= 0) deg = -16 * easeOutCubic(s.pressP);
+      else deg = lerp(-16, 180, springEval(s.snapDt, 340, 20));
     }
 
-    const kw = 30, kh = 28;
-    const kx = Math.round(lerp(x0 + 5, x0 + tw - 5 - kw, rawStep));
-    const ky = Math.round(y0 + 5 + pressDrop);
+    const rad = (deg * Math.PI) / 180;
+    const cosA = Math.cos(rad), sinA = Math.sin(rad);
+    const showBack = cosA < 0;
+    const fw = 590, fh = 310, fr = 30, pw = 516, ph = 236;
 
-    drawPixelRect(pc, kx + 1, ky + 3, kw, kh - 1, '#080910');
-    drawPixelRect(pc, kx + 1, ky, kw - 2, kh, '#080910');
-    drawPixelRect(pc, kx, ky + 1, kw, kh - 2, '#080910');
-    drawPixelRect(pc, kx + 2, ky + 2, kw - 4, kh - 4, '#F4F4E4');
-    drawPixelRect(pc, kx + 2, ky + 2, kw - 4, 3, '#FFFFFF');
-    drawPixelRect(pc, kx + 2, ky + kh - 5, kw - 4, 3, '#94B0C2');
-    drawPixelRect(pc, kx + 10, ky + 9, 2, 10, '#94B0C2');
-    drawPixelRect(pc, kx + 14, ky + 9, 2, 10, '#94B0C2');
-    drawPixelRect(pc, kx + 18, ky + 9, 2, 10, '#94B0C2');
-
-    if (hasHit && hitDt > 0.08 && hitDt < 0.24) {
-      const u = (hitDt - 0.08) / 0.16;
-      const qu = Math.floor(u * 14) / 14;
-      const colors = ['#FFCD75', '#A7F070', '#73EFF7', '#FFFFFF', '#FF6B97'];
-      for (let i = 0; i < 16; i++) {
-        const ang = (i / 16) * Math.PI * 2 + 0.18;
-        const spd = 28 + hash1(i * 4.7) * 38;
-        const sx = Math.round(kx + kw / 2 + Math.cos(ang) * (20 + spd * easeOutCubic(qu)));
-        const sy = Math.round(ky + kh / 2 + Math.sin(ang) * (20 + spd * easeOutCubic(qu)) + qu * qu * 16);
-        if (qu < 0.88) {
-          const col = colors[i % colors.length];
-          if (i % 2 === 0 && qu < 0.72) {
-            drawPixelRect(pc, sx - 2, sy, 5, 1, col);
-            drawPixelRect(pc, sx, sy - 2, 1, 5, col);
-          } else {
-            drawPixelRect(pc, sx, sy, 2, 2, col);
-          }
-        }
-      }
-    }
-  }
-
-  function drawBg_pixel(c, s) {
-    pxCtx.fillStyle = '#181A2E';
-    pxCtx.fillRect(0, 0, pxW, pxH);
-    const isOn = s.curOn !== undefined ? (s.curOn > 0.5) : (s.snapDt >= 0.12);
-    const pulse = Math.floor((s.t * 4) % 2);
-    pxCtx.fillStyle = isOn ? '#233046' : '#22243B';
-    for (let y = 6; y < pxH; y += 8) for (let x = 6; x < pxW; x += 8) pxCtx.fillRect(x, y, 1, 1);
-
-    const cornerCol = isOn ? '#38B764' : '#566C86';
-    const m = 10, len = 10;
-    drawPixelRect(pxCtx, m, m, len, 2, cornerCol); drawPixelRect(pxCtx, m, m, 2, len, cornerCol);
-    drawPixelRect(pxCtx, pxW - m - len, m, len, 2, cornerCol); drawPixelRect(pxCtx, pxW - m - 2, m, 2, len, cornerCol);
-    drawPixelRect(pxCtx, m, pxH - m - 2, len, 2, cornerCol); drawPixelRect(pxCtx, m, pxH - m - len, 2, len, cornerCol);
-    drawPixelRect(pxCtx, pxW - m - len, pxH - m - 2, len, 2, cornerCol); drawPixelRect(pxCtx, pxW - m - 2, pxH - m - len, 2, len, cornerCol);
-
-    if (isOn) {
-      drawPixelRect(pxCtx, pxW / 2 - 48, 64, 2, 2, pulse ? '#A7F070' : '#38B764');
-      drawPixelRect(pxCtx, pxW / 2 + 46, 64, 2, 2, pulse ? '#38B764' : '#A7F070');
-    }
-
-    c.save(); c.imageSmoothingEnabled = false; c.drawImage(pixelCanvas, 0, 0, W, H); c.restore();
-    c.save(); c.fillStyle = 'rgba(0,0,0,0.12)';
-    for (let y = 0; y < H; y += 8) c.fillRect(0, y, W, 2);
+    c.save();
+    c.save();
+    c.shadowColor = 'rgba(0,0,0,0.68)'; c.shadowBlur = 54; c.shadowOffsetY = 26;
+    roundRect(c, -fw / 2, -fh / 2, fw, fh, fr);
+    const bezelG = c.createLinearGradient(0, -fh / 2, 0, fh / 2);
+    bezelG.addColorStop(0, '#444854'); bezelG.addColorStop(0.5, '#252831'); bezelG.addColorStop(1, '#14161C');
+    c.fillStyle = bezelG; c.fill();
+    c.strokeStyle = 'rgba(255,255,255,0.18)'; c.lineWidth = 2.5; c.stroke();
     c.restore();
-  }
 
-  function drawSw_pixel(c, s) {
-    const sw = 176, sh = 116;
-    const tmp = drawSw_pixel._tmp || (drawSw_pixel._tmp = document.createElement('canvas'));
-    if (tmp.width !== sw || tmp.height !== sh) { tmp.width = sw; tmp.height = sh; }
-    const tc = tmp.getContext('2d');
-    tc.clearRect(0, 0, sw, sh);
-    drawSwitchPixelCore(tc, sw / 2, sh / 2, s);
-    c.save(); c.imageSmoothingEnabled = false; c.drawImage(tmp, -sw * 4, -sh * 4, sw * 8, sh * 8); c.restore();
+    roundRect(c, -pw / 2 - 12, -ph / 2 - 12, pw + 24, ph + 24, 22);
+    c.fillStyle = '#090A0E'; c.fill();
+
+    for (const sx of [-fw / 2 - 6, fw / 2 - 14]) {
+      const pinG = c.createLinearGradient(0, -24, 0, 24);
+      pinG.addColorStop(0, '#7D5C22'); pinG.addColorStop(0.4, '#F5D68E'); pinG.addColorStop(1, '#583E14');
+      roundRect(c, sx, -22, 20, 44, 6); c.fillStyle = pinG; c.fill();
+    }
+
+    const focal = 880;
+    const proj = (x, y, z) => { const sc = focal / (focal - z); return [x * sc, y * sc]; };
+    const halfW = pw / 2, halfH = ph / 2;
+    const yTop = -halfH * cosA, zTop = -halfH * sinA;
+    const yBot =  halfH * cosA, zBot =  halfH * sinA;
+    const pTL = proj(-halfW, yTop, zTop), pTR = proj(halfW, yTop, zTop);
+    const pBR = proj( halfW, yBot, zBot), pBL = proj(-halfW, yBot, zBot);
+
+    c.save(); c.fillStyle = `rgba(0,0,0,${0.48 * Math.abs(sinA)})`; c.fillRect(-pw / 2, -ph / 2, pw, ph); c.restore();
+
+    if (Math.abs(sinA) > 0.04) {
+      const thick = 18;
+      const edgeY = sinA > 0 ? yTop : yBot, edgeZ = sinA > 0 ? zTop : zBot;
+      const e1L = proj(-halfW, edgeY, edgeZ), e1R = proj(halfW, edgeY, edgeZ);
+      const e2L = proj(-halfW, edgeY + Math.sign(sinA) * thick * Math.abs(sinA), edgeZ - thick * Math.abs(cosA));
+      const e2R = proj( halfW, edgeY + Math.sign(sinA) * thick * Math.abs(sinA), edgeZ - thick * Math.abs(cosA));
+      c.beginPath(); c.moveTo(e1L[0], e1L[1]); c.lineTo(e1R[0], e1R[1]); c.lineTo(e2R[0], e2R[1]); c.lineTo(e2L[0], e2L[1]); c.closePath();
+      c.fillStyle = '#B8BCC8'; c.fill();
+    }
+
+    c.save();
+    c.beginPath(); c.moveTo(pTL[0], pTL[1]); c.lineTo(pTR[0], pTR[1]); c.lineTo(pBR[0], pBR[1]); c.lineTo(pBL[0], pBL[1]); c.closePath();
+    const faceLight = Math.abs(cosA);
+    const faceG = c.createLinearGradient(0, pTL[1], 0, pBL[1]);
+    if (!showBack) {
+      faceG.addColorStop(0, mixColor([22, 24, 30], [52, 56, 68], faceLight));
+      faceG.addColorStop(1, mixColor([14, 15, 20], [30, 33, 42], faceLight));
+    } else {
+      faceG.addColorStop(0, mixColor([150, 26, 12], [255, 84, 48], faceLight));
+      faceG.addColorStop(1, mixColor([115, 18, 8], [224, 48, 22], faceLight));
+    }
+    c.fillStyle = faceG; c.fill();
+    c.strokeStyle = showBack ? 'rgba(255,210,190,0.5)' : 'rgba(255,255,255,0.2)'; c.lineWidth = 2.5; c.stroke();
+
+    c.clip();
+    c.save();
+    c.scale(1, Math.max(0.02, Math.abs(cosA)));
+    c.font = `800 108px ${FONT_EN}`; c.textAlign = 'center'; c.textBaseline = 'middle';
+    c.fillStyle = showBack ? '#FFFFFF' : '#9AA1B2';
+    c.fillText(showBack ? 'ON' : 'OFF', 0, 5);
+    c.fillStyle = 'rgba(0,0,0,0.42)'; c.fillRect(-pw / 2, -2, pw, 4);
+    c.restore();
+
+    const localDeg = ((deg % 180) + 180) % 180;
+    const sheenPos = lerp(-260, 260, clamp(localDeg / 180));
+    const sh = c.createLinearGradient(0, sheenPos - 70, 0, sheenPos + 70);
+    sh.addColorStop(0, 'rgba(255,255,255,0)');
+    sh.addColorStop(0.5, `rgba(255,255,255,${0.36 * Math.abs(sinA) + 0.06})`);
+    sh.addColorStop(1, 'rgba(255,255,255,0)');
+    c.fillStyle = sh; c.fillRect(-pw, -ph, pw * 2, ph * 2);
+    c.restore();
+
+    if (!s.mini && s.snapDt < 0.05) drawTouchRipple(c, 0, 0, s.pressP, s.snapDt, 'rgba(255, 88, 52, 0.72)');
+    c.restore();
   }
 
   function drawTrackedText(c, txt, cx, cy, trackingPx) {
@@ -303,8 +281,8 @@
   }
 
   function drawCaption(c, s) {
-    const kind = 'pixel';
-    const txt = '像素掌机';
+    const kind = 'flap';
+    const txt = '机械翻牌';
     const ty = 932;
     const darkMix = kind === 'sky' ? evalSmoothState(s, 0.14, 0.09) : (true ? 1.0 : 0.0);
     const isLit = s.curOn;
@@ -360,18 +338,18 @@
     c.restore();
   }
 
-  const CONFIG = {"id": "25-switch-pixel", "kind": "pixel", "order": "08", "name": "像素掌机开关", "shortTitle": "像素掌机", "enName": "8-Bit Handheld", "dark": true, "duration": 2.15, "demoEvents": [{"press": 0.345, "snap": 0.469, "to": 1}, {"press": 0.815, "snap": 0.938, "to": 0}, {"press": 1.285, "snap": 1.406, "to": 1}]};
+  const CONFIG = {"id": "26-switch-flap", "kind": "flap", "order": "09", "name": "机械翻牌开关", "shortTitle": "机械翻牌", "enName": "Split-Flap Display", "dark": true, "duration": 2.15, "demoEvents": [{"press": 0.34, "snap": 0.469, "to": 1}, {"press": 0.81, "snap": 0.938, "to": 0}, {"press": 1.28, "snap": 1.406, "to": 1}]};
 
   window.SwitchEffect = {
     config: CONFIG,
     render(c, s, rig) {
       const r = rig || { zoom: 1, shakeX: 0, shakeY: 0, rot: 0 };
-      drawBg_pixel(c, s);
+      drawBg_flap(c, s);
       c.save();
       c.translate(CX + r.shakeX, CY + r.shakeY);
       if (r.rot) c.rotate(r.rot);
       c.scale(r.zoom, r.zoom);
-      drawSw_pixel(c, s);
+      drawSw_flap(c, s);
       c.restore();
       drawCaption(c, s);
       if (CONFIG.kind !== 'pixel') {

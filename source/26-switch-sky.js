@@ -1,4 +1,4 @@
-// 夏夏的AI灵感 · 第 25 期《一颗开关的 10 种性格》· 09 机械翻牌开关（Split-Flap Display）
+// 夏夏的AI灵感 · 第 26 期《一颗开关的 10 种性格》· 03 昼夜穹顶开关（Day / Night Sky）
 // 纯 HTML5 Canvas 2D 原片同源渲染器，零外部框架与图片依赖，MIT 开源。
 (() => {
   'use strict';
@@ -150,119 +150,199 @@
   let grainPattern = null;
 
 
-  // ================= 原片同源核心绘制逻辑（机械翻牌开关） =================
-  function drawBg_flap(c, s) {
-    const onAmt = evalSmoothState(s, 0.14, 0.12);
-    const g = c.createRadialGradient(CX, CY - 160, 80, CX, CY, 940);
-    g.addColorStop(0, mixColor([36, 39, 48], [52, 26, 24], onAmt));
-    g.addColorStop(0.55, '#16181F');
-    g.addColorStop(1, '#0B0C10');
-    c.fillStyle = g;
+  // ================= 原片同源核心绘制逻辑（昼夜穹顶开关） =================
+  function drawBg_sky(c, s) {
+    const night = evalSmoothState(s, 0.22, 0.20);
+    const bg = c.createLinearGradient(0, 0, 0, H);
+    bg.addColorStop(0, mixColor([142, 206, 255], [9, 14, 34], night));
+    bg.addColorStop(0.55, mixColor([206, 234, 255], [16, 24, 56], night));
+    bg.addColorStop(1, mixColor([238, 248, 255], [10, 14, 34], night));
+    c.fillStyle = bg;
     c.fillRect(0, 0, W, H);
 
-    if (onAmt > 0.01) {
-      const rg = c.createRadialGradient(CX, CY + 120, 40, CX, CY + 120, 480);
-      rg.addColorStop(0, `rgba(255, 68, 34, ${0.24 * onAmt})`);
-      rg.addColorStop(1, 'rgba(255, 68, 34, 0)');
-      c.fillStyle = rg;
+    if (night > 0.05) {
+      const aur = c.createRadialGradient(CX + 180, 260, 40, CX + 120, 320, 620);
+      aur.addColorStop(0, `rgba(98, 165, 255, ${0.22 * night})`);
+      aur.addColorStop(0.5, `rgba(128, 92, 240, ${0.12 * night})`);
+      aur.addColorStop(1, 'rgba(0,0,0,0)');
+      c.fillStyle = aur;
       c.fillRect(0, 0, W, H);
+
+      for (let i = 0; i < 36; i++) {
+        const sx = hash1(i * 19.3 + 2.1) * W;
+        const sy = hash1(i * 7.7 + 5.3) * H * 0.78;
+        const tw = 0.35 + 0.65 * Math.sin(s.t * (2.5 + hash1(i) * 3) + i) ** 2;
+        c.beginPath();
+        c.arc(sx, sy, 1.3 + hash1(i * 4.1) * 1.8, 0, Math.PI * 2);
+        c.fillStyle = `rgba(220, 236, 255, ${0.55 * night * tw})`;
+        c.fill();
+      }
     }
   }
 
-  function drawSw_flap(c, s) {
-    let deg = 0;
-    if (s.events && s.events.length > 0) {
-      for (let i = 0; i < s.events.length; i++) {
-        const ev = s.events[i];
-        if (s.t >= ev.snap) {
-          deg += lerp(-14, 180, springEval(s.t - ev.snap, 440, 22));
-        } else if (s.t >= ev.press) {
-          const p = clamp((s.t - ev.press) / Math.max(0.03, ev.snap - ev.press), 0, 1);
-          deg -= 14 * easeOutCubic(p);
-        }
-      }
-    } else {
-      if (s.snapDt <= 0) deg = -16 * easeOutCubic(s.pressP);
-      else deg = lerp(-16, 180, springEval(s.snapDt, 340, 20));
-    }
-
-    const rad = (deg * Math.PI) / 180;
-    const cosA = Math.cos(rad), sinA = Math.sin(rad);
-    const showBack = cosA < 0;
-    const fw = 590, fh = 310, fr = 30, pw = 516, ph = 236;
+  function drawSw_sky(c, s) {
+    const tw = 600, th = 286, tr = 143;
+    const rawOn0 = evalSpringPos(s, 360, 23);
+    const rec = s.recoil || 0;
+    const rawOn = rawOn0 * (1 - rec);
+    const night = evalSmoothState(s, 0.22, 0.20);
+    const sunset = Math.sin(night * Math.PI);
 
     c.save();
     c.save();
-    c.shadowColor = 'rgba(0,0,0,0.68)'; c.shadowBlur = 54; c.shadowOffsetY = 26;
-    roundRect(c, -fw / 2, -fh / 2, fw, fh, fr);
-    const bezelG = c.createLinearGradient(0, -fh / 2, 0, fh / 2);
-    bezelG.addColorStop(0, '#444854'); bezelG.addColorStop(0.5, '#252831'); bezelG.addColorStop(1, '#14161C');
-    c.fillStyle = bezelG; c.fill();
-    c.strokeStyle = 'rgba(255,255,255,0.18)'; c.lineWidth = 2.5; c.stroke();
+    c.shadowColor = night > 0.5 ? 'rgba(4, 10, 28, 0.65)' : 'rgba(38, 102, 168, 0.25)';
+    c.shadowBlur = 52;
+    c.shadowOffsetY = 24;
+    roundRect(c, -tw / 2 - 10, -th / 2 - 10, tw + 20, th + 20, tr + 10);
+    const frameG = c.createLinearGradient(0, -th / 2, 0, th / 2);
+    frameG.addColorStop(0, mixColor([255, 255, 255], [56, 72, 120], night));
+    frameG.addColorStop(1, mixColor([206, 226, 246], [24, 34, 68], night));
+    c.fillStyle = frameG;
+    c.fill();
     c.restore();
 
-    roundRect(c, -pw / 2 - 12, -ph / 2 - 12, pw + 24, ph + 24, 22);
-    c.fillStyle = '#090A0E'; c.fill();
-
-    for (const sx of [-fw / 2 - 6, fw / 2 - 14]) {
-      const pinG = c.createLinearGradient(0, -24, 0, 24);
-      pinG.addColorStop(0, '#7D5C22'); pinG.addColorStop(0.4, '#F5D68E'); pinG.addColorStop(1, '#583E14');
-      roundRect(c, sx, -22, 20, 44, 6); c.fillStyle = pinG; c.fill();
-    }
-
-    const focal = 880;
-    const proj = (x, y, z) => { const sc = focal / (focal - z); return [x * sc, y * sc]; };
-    const halfW = pw / 2, halfH = ph / 2;
-    const yTop = -halfH * cosA, zTop = -halfH * sinA;
-    const yBot =  halfH * cosA, zBot =  halfH * sinA;
-    const pTL = proj(-halfW, yTop, zTop), pTR = proj(halfW, yTop, zTop);
-    const pBR = proj( halfW, yBot, zBot), pBL = proj(-halfW, yBot, zBot);
-
-    c.save(); c.fillStyle = `rgba(0,0,0,${0.48 * Math.abs(sinA)})`; c.fillRect(-pw / 2, -ph / 2, pw, ph); c.restore();
-
-    if (Math.abs(sinA) > 0.04) {
-      const thick = 18;
-      const edgeY = sinA > 0 ? yTop : yBot, edgeZ = sinA > 0 ? zTop : zBot;
-      const e1L = proj(-halfW, edgeY, edgeZ), e1R = proj(halfW, edgeY, edgeZ);
-      const e2L = proj(-halfW, edgeY + Math.sign(sinA) * thick * Math.abs(sinA), edgeZ - thick * Math.abs(cosA));
-      const e2R = proj( halfW, edgeY + Math.sign(sinA) * thick * Math.abs(sinA), edgeZ - thick * Math.abs(cosA));
-      c.beginPath(); c.moveTo(e1L[0], e1L[1]); c.lineTo(e1R[0], e1R[1]); c.lineTo(e2R[0], e2R[1]); c.lineTo(e2L[0], e2L[1]); c.closePath();
-      c.fillStyle = '#B8BCC8'; c.fill();
-    }
-
     c.save();
-    c.beginPath(); c.moveTo(pTL[0], pTL[1]); c.lineTo(pTR[0], pTR[1]); c.lineTo(pBR[0], pBR[1]); c.lineTo(pBL[0], pBL[1]); c.closePath();
-    const faceLight = Math.abs(cosA);
-    const faceG = c.createLinearGradient(0, pTL[1], 0, pBL[1]);
-    if (!showBack) {
-      faceG.addColorStop(0, mixColor([22, 24, 30], [52, 56, 68], faceLight));
-      faceG.addColorStop(1, mixColor([14, 15, 20], [30, 33, 42], faceLight));
-    } else {
-      faceG.addColorStop(0, mixColor([150, 26, 12], [255, 84, 48], faceLight));
-      faceG.addColorStop(1, mixColor([115, 18, 8], [224, 48, 22], faceLight));
-    }
-    c.fillStyle = faceG; c.fill();
-    c.strokeStyle = showBack ? 'rgba(255,210,190,0.5)' : 'rgba(255,255,255,0.2)'; c.lineWidth = 2.5; c.stroke();
-
+    roundRect(c, -tw / 2, -th / 2, tw, th, tr);
     c.clip();
+
+    const skyG = c.createLinearGradient(0, -th / 2, 0, th / 2);
+    skyG.addColorStop(0, mixColor([44, 148, 246], [12, 22, 62], night));
+    skyG.addColorStop(0.55, mixColor([112, 198, 255], [24, 42, 98], night));
+    skyG.addColorStop(1, mixColor([178, 228, 255], [34, 58, 122], night));
+    c.fillStyle = skyG;
+    c.fillRect(-tw / 2, -th / 2, tw, th);
+
+    if (sunset > 0.02) {
+      const sunSetG = c.createLinearGradient(-tw / 2, th / 2, tw / 2, -th / 2);
+      sunSetG.addColorStop(0, `rgba(255, 138, 72, ${0.42 * sunset})`);
+      sunSetG.addColorStop(0.5, `rgba(232, 92, 148, ${0.32 * sunset})`);
+      sunSetG.addColorStop(1, `rgba(82, 74, 186, ${0.28 * sunset})`);
+      c.fillStyle = sunSetG;
+      c.fillRect(-tw / 2, -th / 2, tw, th);
+    }
+
+    if (night > 0.15) {
+      const starA = smoothstep(0.15, 0.85, night);
+      const stars = [
+        [-210, -78, 7], [-150, -34, 5], [-92, -88, 8], [-32, -46, 5], [-175, 42, 6],
+        [-115, 68, 4.5], [-45, 22, 6.5], [14, -76, 5.5], [-235, 10, 4], [-68, -12, 4],
+        [40, 56, 4.5], [-132, 12, 5.5], [22, -22, 4], [-18, 78, 5],
+      ];
+      for (let i = 0; i < stars.length; i++) {
+        const [sx, sy, sr] = stars[i];
+        const twk = 0.55 + 0.45 * Math.sin(s.t * 4.5 + i * 1.7);
+        const dropY = lerp(-36, 0, starA);
+        c.save();
+        c.translate(sx, sy + dropY);
+        c.scale(twk * starA, twk * starA);
+        c.fillStyle = '#FFFDF0';
+        c.beginPath();
+        c.moveTo(0, -sr * 1.4);
+        c.quadraticCurveTo(0, 0, sr * 1.4, 0);
+        c.quadraticCurveTo(0, 0, 0, sr * 1.4);
+        c.quadraticCurveTo(0, 0, -sr * 1.4, 0);
+        c.quadraticCurveTo(0, 0, 0, -sr * 1.4);
+        c.fill();
+        c.restore();
+      }
+
+      const isFinalSkyNight = !s.events || (s.lastTo === 1 && s.lastEventIdx === s.events.length - 1);
+      const mDt = s.events ? s.lastSnapDt : s.snapDt;
+      if (isFinalSkyNight && mDt > 0.14 && mDt < 0.72) {
+        const mu = (mDt - 0.14) / 0.58;
+        const mx = lerp(-230, 10, easeOutCubic(mu));
+        const my = lerp(-105, 18, easeOutCubic(mu));
+        const mAlpha = Math.sin(mu * Math.PI);
+        const mg = c.createLinearGradient(mx, my, mx - 88, my - 46);
+        mg.addColorStop(0, `rgba(255, 255, 255, ${0.95 * mAlpha})`);
+        mg.addColorStop(1, 'rgba(140, 210, 255, 0)');
+        c.strokeStyle = mg;
+        c.lineWidth = 4;
+        c.lineCap = 'round';
+        c.beginPath();
+        c.moveTo(mx, my);
+        c.lineTo(mx - 88, my - 46);
+        c.stroke();
+      }
+    }
+
+    const cloudSink = easeInOutCubic(night) * 210;
+    const cloudDrift = Math.sin(s.t * 0.9) * 14;
+    if (cloudSink < 205) {
+      c.save();
+      c.translate(cloudDrift * 0.6, cloudSink * 0.85);
+      c.fillStyle = 'rgba(255,255,255,0.48)';
+      const backClouds = [[20, 105, 86], [115, 92, 98], [218, 65, 104], [-75, 118, 76], [285, 15, 90]];
+      c.beginPath();
+      for (const [cx0, cy0, cr0] of backClouds) { c.moveTo(cx0 + cr0, cy0); c.arc(cx0, cy0, cr0, 0, Math.PI * 2); }
+      c.fill();
+      c.restore();
+
+      c.save();
+      c.translate(cloudDrift, cloudSink);
+      c.fillStyle = 'rgba(255,255,255,0.95)';
+      const frontClouds = [[-40, 138, 78], [55, 128, 86], [155, 118, 92], [248, 82, 96], [295, 38, 78]];
+      c.beginPath();
+      for (const [cx0, cy0, cr0] of frontClouds) { c.moveTo(cx0 + cr0, cy0); c.arc(cx0, cy0, cr0, 0, Math.PI * 2); }
+      c.fill();
+      c.restore();
+    }
+
+    const orbR = 112;
+    const orbX = lerp(-tw / 2 + 143, tw / 2 - 143, rawOn);
+    const pressBump = s.pressP > 0 ? easeOutCubic(s.pressP) * 16 * (s.pressDir || 1) : 0;
+
+    for (let k = 3; k >= 1; k--) {
+      c.beginPath();
+      c.arc(orbX + pressBump, 0, orbR + k * 42, 0, Math.PI * 2);
+      c.fillStyle = night > 0.5
+        ? `rgba(170, 206, 255, ${0.06 * (4 - k) * night})`
+        : `rgba(255, 245, 200, ${0.09 * (4 - k) * (1 - night)})`;
+      c.fill();
+    }
+
     c.save();
-    c.scale(1, Math.max(0.02, Math.abs(cosA)));
-    c.font = `800 108px ${FONT_EN}`; c.textAlign = 'center'; c.textBaseline = 'middle';
-    c.fillStyle = showBack ? '#FFFFFF' : '#9AA1B2';
-    c.fillText(showBack ? 'ON' : 'OFF', 0, 5);
-    c.fillStyle = 'rgba(0,0,0,0.42)'; c.fillRect(-pw / 2, -2, pw, 4);
+    c.translate(orbX + pressBump, 0);
+    c.shadowColor = night > 0.5 ? 'rgba(130, 185, 255, 0.45)' : 'rgba(255, 188, 42, 0.55)';
+    c.shadowBlur = 32;
+    c.beginPath();
+    c.arc(0, 0, orbR, 0, Math.PI * 2);
+    const orbG = c.createRadialGradient(-30, -32, 12, 0, 0, orbR);
+    orbG.addColorStop(0, mixColor([255, 246, 178], [248, 250, 255], night));
+    orbG.addColorStop(0.6, mixColor([255, 206, 62], [218, 224, 238], night));
+    orbG.addColorStop(1, mixColor([242, 152, 24], [154, 166, 192], night));
+    c.fillStyle = orbG;
+    c.fill();
+    c.shadowBlur = 0;
+
+    c.save();
+    c.beginPath();
+    c.arc(0, 0, orbR, 0, Math.PI * 2);
+    c.clip();
+    if (night > 0.1) {
+      const ca = smoothstep(0.15, 0.85, night);
+      const rollShift = lerp(110, 0, ca);
+      const craters = [[-28, -22, 22], [28, 18, 30], [-14, 42, 14], [34, -38, 13], [-52, 18, 11]];
+      for (const [cx1, cy1, cr1] of craters) {
+        c.beginPath(); c.arc(cx1 + rollShift, cy1, cr1, 0, Math.PI * 2);
+        c.fillStyle = `rgba(132, 145, 174, ${0.46 * ca})`; c.fill();
+        c.beginPath(); c.arc(cx1 + rollShift + 2.5, cy1 + 2.5, cr1 * 0.86, 0, Math.PI * 2);
+        c.fillStyle = `rgba(182, 192, 214, ${0.28 * ca})`; c.fill();
+      }
+    }
     c.restore();
 
-    const localDeg = ((deg % 180) + 180) % 180;
-    const sheenPos = lerp(-260, 260, clamp(localDeg / 180));
-    const sh = c.createLinearGradient(0, sheenPos - 70, 0, sheenPos + 70);
-    sh.addColorStop(0, 'rgba(255,255,255,0)');
-    sh.addColorStop(0.5, `rgba(255,255,255,${0.36 * Math.abs(sinA) + 0.06})`);
-    sh.addColorStop(1, 'rgba(255,255,255,0)');
-    c.fillStyle = sh; c.fillRect(-pw, -ph, pw * 2, ph * 2);
+    if (!s.mini) drawTouchRipple(c, 0, 0, s.pressP, s.snapDt, night > 0.5 ? 'rgba(180,215,255,0.85)' : 'rgba(255,220,90,0.85)');
     c.restore();
 
-    if (!s.mini && s.snapDt < 0.05) drawTouchRipple(c, 0, 0, s.pressP, s.snapDt, 'rgba(255, 88, 52, 0.72)');
+    c.strokeStyle = 'rgba(0,0,0,0.22)';
+    c.lineWidth = 18;
+    c.shadowColor = 'rgba(0,0,0,0.34)';
+    c.shadowBlur = 24;
+    c.shadowOffsetY = 10;
+    roundRect(c, -tw / 2 - 4, -th / 2 - 4, tw + 8, th + 8, tr + 4);
+    c.stroke();
+    c.restore();
     c.restore();
   }
 
@@ -281,10 +361,10 @@
   }
 
   function drawCaption(c, s) {
-    const kind = 'flap';
-    const txt = '机械翻牌';
+    const kind = 'sky';
+    const txt = '昼夜穹顶';
     const ty = 932;
-    const darkMix = kind === 'sky' ? evalSmoothState(s, 0.14, 0.09) : (true ? 1.0 : 0.0);
+    const darkMix = kind === 'sky' ? evalSmoothState(s, 0.14, 0.09) : (false ? 1.0 : 0.0);
     const isLit = s.curOn;
     c.save();
     c.textBaseline = 'middle';
@@ -338,18 +418,18 @@
     c.restore();
   }
 
-  const CONFIG = {"id": "25-switch-flap", "kind": "flap", "order": "09", "name": "机械翻牌开关", "shortTitle": "机械翻牌", "enName": "Split-Flap Display", "dark": true, "duration": 2.15, "demoEvents": [{"press": 0.34, "snap": 0.469, "to": 1}, {"press": 0.81, "snap": 0.938, "to": 0}, {"press": 1.28, "snap": 1.406, "to": 1}]};
+  const CONFIG = {"id": "26-switch-sky", "kind": "sky", "order": "03", "name": "昼夜穹顶开关", "shortTitle": "昼夜穹顶", "enName": "Day / Night Sky", "dark": false, "duration": 2.15, "demoEvents": [{"press": 0.33, "snap": 0.469, "to": 1}, {"press": 0.8, "snap": 0.938, "to": 0}, {"press": 1.27, "snap": 1.406, "to": 1}]};
 
   window.SwitchEffect = {
     config: CONFIG,
     render(c, s, rig) {
       const r = rig || { zoom: 1, shakeX: 0, shakeY: 0, rot: 0 };
-      drawBg_flap(c, s);
+      drawBg_sky(c, s);
       c.save();
       c.translate(CX + r.shakeX, CY + r.shakeY);
       if (r.rot) c.rotate(r.rot);
       c.scale(r.zoom, r.zoom);
-      drawSw_flap(c, s);
+      drawSw_sky(c, s);
       c.restore();
       drawCaption(c, s);
       if (CONFIG.kind !== 'pixel') {

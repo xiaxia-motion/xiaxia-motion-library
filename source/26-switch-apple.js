@@ -1,4 +1,4 @@
-// 夏夏的AI灵感 · 第 25 期《一颗开关的 10 种性格》· 07 粗野积木开关（Neo-Brutalist Pop）
+// 夏夏的AI灵感 · 第 26 期《一颗开关的 10 种性格》· 01 极简苹果开关（Minimalist Apple）
 // 纯 HTML5 Canvas 2D 原片同源渲染器，零外部框架与图片依赖，MIT 开源。
 (() => {
   'use strict';
@@ -150,81 +150,121 @@
   let grainPattern = null;
 
 
-  // ================= 原片同源核心绘制逻辑（粗野积木开关） =================
-  function drawBg_brutal(c, s) {
-    const isOn = s.curOn !== undefined ? (s.curOn > 0.5) : (s.snapDt > 0);
-    c.fillStyle = isOn ? '#5CF2A9' : '#FFE93B';
+  // ================= 原片同源核心绘制逻辑（极简苹果开关） =================
+  function drawBg_apple(c, s) {
+    const on = clamp(evalSpringPos(s, 280, 26), 0, 1.06);
+    const g = c.createRadialGradient(CX, CY - 140, 80, CX, CY, 980);
+    g.addColorStop(0, mixColor([251, 251, 253], [238, 251, 243], clamp(on)));
+    g.addColorStop(0.55, mixColor([241, 242, 246], [231, 243, 237], clamp(on)));
+    g.addColorStop(1, mixColor([223, 226, 233], [214, 228, 222], clamp(on)));
+    c.fillStyle = g;
     c.fillRect(0, 0, W, H);
-    c.save();
-    c.fillStyle = 'rgba(13, 13, 13, 0.11)';
-    const drift = (s.t * 28) % 28;
-    for (let y = 20; y < H; y += 28) {
-      for (let x = 20; x < W; x += 28) {
-        const dist = Math.hypot((x - CX) / 680, (y - CY) / 500);
-        if (dist > 0.72) {
-          c.beginPath();
-          c.arc(x + drift * 0.25, y, 4.2 * clamp((dist - 0.72) * 2.5), 0, Math.PI * 2);
-          c.fill();
-        }
-      }
+
+    if (on > 0.01) {
+      const glow = c.createRadialGradient(CX + 90, CY + 20, 40, CX + 60, CY + 20, 520);
+      glow.addColorStop(0, `rgba(52, 199, 89, ${0.19 * clamp(on)})`);
+      glow.addColorStop(0.5, `rgba(52, 199, 89, ${0.06 * clamp(on)})`);
+      glow.addColorStop(1, 'rgba(52, 199, 89, 0)');
+      c.fillStyle = glow;
+      c.fillRect(0, 0, W, H);
     }
-    c.restore();
+    const sheenX = lerp(240, 1200, (s.t * 0.24) % 1);
+    const sg = c.createLinearGradient(sheenX - 240, 0, sheenX + 240, H);
+    sg.addColorStop(0, 'rgba(255,255,255,0)');
+    sg.addColorStop(0.5, 'rgba(255,255,255,0.18)');
+    sg.addColorStop(1, 'rgba(255,255,255,0)');
+    c.fillStyle = sg;
+    c.fillRect(0, 0, W, H);
   }
 
-  function drawSw_brutal(c, s) {
-    const tw = 560, th = 264, r = 18;
-    const isOn = s.curOn !== undefined ? (s.curOn > 0.5) : (s.snapDt > 0);
+  function drawSw_apple(c, s) {
+    const tw = 560, th = 280, tr = 140;
+    const hasOverride = (s.overrideThumbPos !== undefined && s.overrideThumbPos !== null);
+    const rawOn0 = hasOverride ? s.overrideThumbPos : evalSpringPos(s, 380, 25);
+    const rawOn = rawOn0 * (1 - (s.recoil || 0));
+    const onColorT = hasOverride ? 0 : smoothstep(0.05, 0.85, clamp(rawOn));
     const hitDt = s.lastSnapDt !== undefined ? s.lastSnapDt : s.snapDt;
     const hasHit = s.lastEventIdx !== undefined ? (s.lastEventIdx >= 0) : (s.snapDt > 0);
-    const slam = s.pressP > 0 ? easeOutQuart(s.pressP) * 16 : 0;
-    const popBounce = hasHit ? Math.exp(-hitDt * 22) * Math.sin(hitDt * 48) * -10 : 0;
-    const thumbT = clamp(evalSpringPos(s, 720, 30), 0, 1);
+    const pressStretch = hasOverride
+      ? (s.extraStretch || 0)
+      : (s.pressP > 0 ? easeOutCubic(s.pressP) * 52 : (hasHit ? Math.max(0, Math.exp(-hitDt * 15) * 42) : 0) + Math.sin((s.recoil || 0) * Math.PI) * 32);
+    const thumbH = 236;
+    const thumbW = thumbH + pressStretch;
+    const thumbX = lerp(-tw / 2 + 22, tw / 2 - 22 - thumbW, rawOn);
+    const pressScale = hasOverride ? 1 : (s.pressP > 0 ? 1 - 0.018 * easeOutCubic(s.pressP) : (hasHit ? 1 + 0.016 * Math.exp(-hitDt * 13) * Math.sin(hitDt * 28) : 1));
 
     c.save();
-    if (hasHit && hitDt < 0.22) {
-      const u = hitDt / 0.22;
-      c.save(); c.strokeStyle = '#0D0D0D'; c.lineWidth = lerp(9, 2, u); c.lineCap = 'round';
-      for (let i = 0; i < 14; i++) {
-        const ang = (i / 14) * Math.PI * 2 + 0.15;
-        const rx = Math.cos(ang), ry = Math.sin(ang);
-        const baseD = (Math.abs(rx) > Math.abs(ry) * 1.4) ? 315 : 195;
-        const d0 = baseD + easeOutCubic(u) * 65;
-        const d1 = d0 + (1 - u) * (72 + (i % 3) * 24);
-        c.beginPath(); c.moveTo(rx * d0, ry * d0); c.lineTo(rx * d1, ry * d1); c.stroke();
-      }
-      c.restore();
-    }
-
-    roundRect(c, -tw / 2 + 20, -th / 2 + 20, tw, th, r);
-    c.fillStyle = '#0D0D0D'; c.fill();
-
-    c.translate(slam + popBounce * 0.35, slam + popBounce * 0.35);
-    roundRect(c, -tw / 2, -th / 2, tw, th, r);
-    c.fillStyle = isOn ? '#7A4DFF' : '#FFFFFF'; c.fill();
-    c.lineWidth = 11; c.strokeStyle = '#0D0D0D'; c.stroke();
+    c.scale(pressScale, pressScale);
 
     c.save();
-    roundRect(c, -tw / 2 + 12, -th / 2 + 12, tw - 24, th - 24, r - 6); c.clip();
-    c.strokeStyle = isOn ? 'rgba(255,255,255,0.20)' : 'rgba(13,13,13,0.08)'; c.lineWidth = 8;
-    for (let x = -340; x < 340; x += 28) { c.beginPath(); c.moveTo(x, -160); c.lineTo(x - 110, 160); c.stroke(); }
+    c.shadowColor = onColorT > 0.3 ? `rgba(28, 150, 62, ${0.22 * onColorT + 0.08})` : 'rgba(20, 28, 45, 0.14)';
+    c.shadowBlur = 48;
+    c.shadowOffsetY = 24;
+    roundRect(c, -tw / 2, -th / 2, tw, th, tr);
+    const trackGrad = c.createLinearGradient(0, -th / 2, 0, th / 2);
+    trackGrad.addColorStop(0, mixColor([206, 210, 218], [32, 184, 72], onColorT));
+    trackGrad.addColorStop(0.55, mixColor([222, 225, 232], [52, 199, 89], onColorT));
+    trackGrad.addColorStop(1, mixColor([231, 234, 240], [66, 214, 102], onColorT));
+    c.fillStyle = trackGrad;
+    c.fill();
     c.restore();
 
-    const kw = 228, kh = 206;
-    const kx = lerp(-tw / 2 + 26, tw / 2 - 26 - kw, thumbT), ky = -kh / 2;
-    roundRect(c, kx + 10, ky + 10, kw, kh, 12); c.fillStyle = '#0D0D0D'; c.fill();
-    roundRect(c, kx, ky, kw, kh, 12);
-    c.fillStyle = isOn ? '#FFFFFF' : '#FF476F'; c.fill();
-    c.lineWidth = 9; c.strokeStyle = '#0D0D0D'; c.stroke();
-
-    c.save(); c.translate(kx + kw / 2, 0);
-    if (isOn) {
-      c.strokeStyle = '#0D0D0D'; c.lineWidth = 16; c.lineCap = 'square'; c.lineJoin = 'miter';
-      c.beginPath(); c.moveTo(-40, 2); c.lineTo(-10, 32); c.lineTo(44, -28); c.stroke();
-    } else {
-      c.strokeStyle = '#FFFFFF'; c.lineWidth = 15;
-      c.beginPath(); c.arc(0, 0, 34, 0, Math.PI * 2); c.stroke();
-    }
+    c.save();
+    roundRect(c, -tw / 2, -th / 2, tw, th, tr);
+    c.clip();
+    c.strokeStyle = 'rgba(0,0,0,0.16)';
+    c.lineWidth = 14;
+    c.shadowColor = 'rgba(0,0,0,0.22)';
+    c.shadowBlur = 22;
+    c.shadowOffsetY = 8;
+    roundRect(c, -tw / 2 - 4, -th / 2 - 4, tw + 8, th + 8, tr + 4);
+    c.stroke();
     c.restore();
+
+    roundRect(c, -tw / 2 + 1, -th / 2 + 1, tw - 2, th - 2, tr - 1);
+    c.strokeStyle = 'rgba(255,255,255,0.68)';
+    c.lineWidth = 2;
+    c.stroke();
+
+    c.save();
+    c.globalAlpha = 0.55 * onColorT;
+    c.fillStyle = '#FFFFFF';
+    roundRect(c, -tw / 2 + 128, -32, 10, 64, 5);
+    c.fill();
+    c.globalAlpha = 0.34 * (1 - onColorT);
+    c.strokeStyle = '#7A808D';
+    c.lineWidth = 9;
+    c.beginPath();
+    c.arc(tw / 2 - 134, 0, 27, 0, Math.PI * 2);
+    c.stroke();
+    c.restore();
+
+    c.save();
+    c.shadowColor = 'rgba(15, 22, 35, 0.24)';
+    c.shadowBlur = 32;
+    c.shadowOffsetY = 14;
+    c.shadowOffsetX = lerp(4, -4, clamp(rawOn));
+    roundRect(c, thumbX, -thumbH / 2, thumbW, thumbH, thumbH / 2);
+    const knGrad = c.createLinearGradient(0, -thumbH / 2, 0, thumbH / 2);
+    knGrad.addColorStop(0, '#FFFFFF');
+    knGrad.addColorStop(0.72, '#F7F8FA');
+    knGrad.addColorStop(1, '#E6E9F0');
+    c.fillStyle = knGrad;
+    c.fill();
+    c.restore();
+
+    c.save();
+    roundRect(c, thumbX + 3, -thumbH / 2 + 3, thumbW - 6, thumbH - 6, (thumbH - 6) / 2);
+    const rim = c.createLinearGradient(0, -thumbH / 2, 0, thumbH / 2);
+    rim.addColorStop(0, 'rgba(255,255,255,0.98)');
+    rim.addColorStop(0.35, 'rgba(255,255,255,0.12)');
+    rim.addColorStop(1, 'rgba(0,0,0,0.06)');
+    c.strokeStyle = rim;
+    c.lineWidth = 3;
+    c.stroke();
+    c.restore();
+
+    if (!s.mini && !hasOverride) drawTouchRipple(c, thumbX + thumbW * 0.5, 0, s.pressP, s.snapDt, 'rgba(52,199,89,0.72)');
     c.restore();
   }
 
@@ -243,8 +283,8 @@
   }
 
   function drawCaption(c, s) {
-    const kind = 'brutal';
-    const txt = '粗野积木';
+    const kind = 'apple';
+    const txt = '极简苹果';
     const ty = 932;
     const darkMix = kind === 'sky' ? evalSmoothState(s, 0.14, 0.09) : (false ? 1.0 : 0.0);
     const isLit = s.curOn;
@@ -300,18 +340,18 @@
     c.restore();
   }
 
-  const CONFIG = {"id": "25-switch-brutal", "kind": "brutal", "order": "07", "name": "粗野积木开关", "shortTitle": "粗野积木", "enName": "Neo-Brutalist Pop", "dark": false, "duration": 2.15, "demoEvents": [{"press": 0.34, "snap": 0.469, "to": 1}, {"press": 0.81, "snap": 0.938, "to": 0}, {"press": 1.28, "snap": 1.406, "to": 1}]};
+  const CONFIG = {"id": "26-switch-apple", "kind": "apple", "order": "01", "name": "极简苹果开关", "shortTitle": "极简苹果", "enName": "Minimalist Apple", "dark": false, "duration": 2.15, "demoEvents": [{"press": 0.24, "snap": 0.349, "to": 1}, {"press": 0.7, "snap": 0.818, "to": 0}, {"press": 1.17, "snap": 1.286, "to": 1}]};
 
   window.SwitchEffect = {
     config: CONFIG,
     render(c, s, rig) {
       const r = rig || { zoom: 1, shakeX: 0, shakeY: 0, rot: 0 };
-      drawBg_brutal(c, s);
+      drawBg_apple(c, s);
       c.save();
       c.translate(CX + r.shakeX, CY + r.shakeY);
       if (r.rot) c.rotate(r.rot);
       c.scale(r.zoom, r.zoom);
-      drawSw_brutal(c, s);
+      drawSw_apple(c, s);
       c.restore();
       drawCaption(c, s);
       if (CONFIG.kind !== 'pixel') {

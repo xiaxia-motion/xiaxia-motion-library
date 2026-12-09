@@ -1,4 +1,4 @@
-// 夏夏的AI灵感 · 第 25 期《一颗开关的 10 种性格》· 10 全息赛博开关（Holographic Cyber）
+// 夏夏的AI灵感 · 第 26 期《一颗开关的 10 种性格》· 02 果冻弹跳开关（Squishy Jelly）
 // 纯 HTML5 Canvas 2D 原片同源渲染器，零外部框架与图片依赖，MIT 开源。
 (() => {
   'use strict';
@@ -150,169 +150,189 @@
   let grainPattern = null;
 
 
-  // ================= 原片同源核心绘制逻辑（全息赛博开关） =================
-  function drawHexGrid(c, waveR, waveAlpha, t) {
-    const r = 44, dx = r * 1.5, dy = r * Math.sqrt(3);
-    c.save();
-    for (let row = -1; row <= Math.ceil(H / dy) + 1; row++) {
-      for (let col = -1; col <= Math.ceil(W / dx) + 1; col++) {
-        const x = col * dx, y = row * dy + (col % 2 ? dy / 2 : 0);
-        const dist = Math.hypot(x - CX, y - CY);
-        const waveHit = waveAlpha > 0 ? Math.exp(-Math.pow((dist - waveR) / 95, 2)) * waveAlpha : 0;
-        const a = 0.045 + 0.02 * Math.sin(dist * 0.012 - t * 2.4) + waveHit * 0.55;
-        if (a < 0.02) continue;
-        c.beginPath();
-        for (let i = 0; i < 6; i++) {
-          const ang = (Math.PI / 3) * i;
-          i === 0 ? c.moveTo(x + Math.cos(ang) * (r - 2), y + Math.sin(ang) * (r - 2))
-                  : c.lineTo(x + Math.cos(ang) * (r - 2), y + Math.sin(ang) * (r - 2));
-        }
-        c.closePath();
-        c.strokeStyle = waveHit > 0.15
-          ? `rgba(${Math.round(lerp(0, 255, waveHit))}, ${Math.round(lerp(240, 72, waveHit * 0.6))}, 255, ${a})`
-          : `rgba(0, 232, 255, ${a})`;
-        c.lineWidth = waveHit > 0.15 ? 2.0 : 1.0;
-        c.stroke();
-      }
-    }
-    c.restore();
+  // ================= 原片同源核心绘制逻辑（果冻弹跳开关） =================
+  function drawBg_jelly(c, s) {
+    const onAmt = clamp(evalSpringPos(s, 260, 16), 0, 1);
+    const g = c.createRadialGradient(CX, CY - 90, 90, CX, CY, 960);
+    g.addColorStop(0, mixColor([255, 244, 241], [234, 255, 247], onAmt));
+    g.addColorStop(0.6, mixColor([255, 229, 232], [212, 248, 234], onAmt));
+    g.addColorStop(1, mixColor([244, 208, 218], [188, 235, 218], onAmt));
+    c.fillStyle = g;
+    c.fillRect(0, 0, W, H);
+
+    const glow = c.createRadialGradient(CX + lerp(-120, 120, onAmt), CY + 45, 30, CX, CY + 40, 460);
+    glow.addColorStop(0, onAmt < 0.5 ? 'rgba(255, 92, 130, 0.22)' : 'rgba(36, 219, 160, 0.24)');
+    glow.addColorStop(1, 'rgba(255, 255, 255, 0)');
+    c.fillStyle = glow;
+    c.fillRect(0, 0, W, H);
   }
 
-  function chamferPath(c, x, y, w, h, cut) {
-    c.beginPath();
-    c.moveTo(x + cut, y); c.lineTo(x + w - cut, y); c.lineTo(x + w, y + cut);
-    c.lineTo(x + w, y + h - cut); c.lineTo(x + w - cut, y + h); c.lineTo(x + cut, y + h);
-    c.lineTo(x, y + h - cut); c.lineTo(x, y + cut); c.closePath();
-  }
-
-  function drawBg_cyber(c, s) {
-    const bg = c.createRadialGradient(CX, CY, 60, CX, CY, 980);
-    bg.addColorStop(0, '#0C162A'); bg.addColorStop(0.55, '#070B16'); bg.addColorStop(1, '#03040A');
-    c.fillStyle = bg; c.fillRect(0, 0, W, H);
-
-    // 支持全息赛博双爆冲击波（Bar 9.1 首爆 + Bar 9.3 二爆！）
-    let activeWaveR = 0, activeWaveA = 0;
-    const waves = [];
-    if (s.events && s.events.length > 0) {
-      for (let i = 0; i < s.events.length; i++) {
-        const ev = s.events[i];
-        if (ev.to === 1 && s.t >= ev.snap) {
-          const dt = s.t - ev.snap;
-          if (dt < 0.78) {
-            const wR = easeOutQuart(clamp(dt / 0.70)) * 1050;
-            const wA = clamp(1 - dt / 0.78, 0, 1);
-            waves.push([wR, wA]);
-            if (wA >= activeWaveA) { activeWaveR = wR; activeWaveA = wA; }
-          }
-        }
-      }
-    } else if (s.snapDt > 0 && s.snapDt < 0.88) {
-      activeWaveR = easeOutQuart(clamp(s.snapDt / 0.78)) * 1050;
-      activeWaveA = clamp(1 - s.snapDt / 0.88, 0, 1);
-      waves.push([activeWaveR, activeWaveA]);
-    }
-    drawHexGrid(c, activeWaveR, activeWaveA, s.t);
-
-    for (const [waveR, waveA] of waves) {
-      if (waveA > 0.01) {
-        c.save();
-        c.beginPath(); c.arc(CX, CY, waveR, 0, Math.PI * 2);
-        c.strokeStyle = `rgba(0, 240, 255, ${0.75 * waveA})`;
-        c.lineWidth = lerp(14, 2, 1 - waveA); c.shadowColor = '#00F0FF'; c.shadowBlur = 32; c.stroke();
-        c.beginPath(); c.arc(CX, CY, waveR * 0.72, 0, Math.PI * 2);
-        c.strokeStyle = `rgba(255, 42, 138, ${0.55 * waveA})`; c.lineWidth = lerp(8, 1, 1 - waveA); c.stroke();
-        c.restore();
-      }
-    }
-  }
-
-  function drawSw_cyber(c, s) {
-    const tw = 616, th = 256, cut = 34;
-    const isOn = s.curOn !== undefined ? (s.curOn > 0.5) : (s.snapDt > 0);
-    const hitDt = s.lastSnapDt !== undefined ? s.lastSnapDt : s.snapDt;
+  function drawSw_jelly(c, s) {
+    const tw = 564, th = 276, tr = 138;
+    const hitDtAll = s.lastSnapDt !== undefined ? s.lastSnapDt : s.snapDt;
     const hasHit = s.lastEventIdx !== undefined ? (s.lastEventIdx >= 0) : (s.snapDt > 0);
+    const hitDir = (s.lastTo === 0) ? -1 : 1; // +1 撞右壁，-1 撞左壁！
+
+    let pos = evalSpringPos(s, 310, 15.5);
+    const posNext = evalSpringPos(s, 310, 15.5, s.t + 0.014);
+    const vel = (posNext - pos) / 0.014;
+    const speedStretch = Math.min(0.36, Math.abs(vel) * 0.068);
+    let stretchX = 1.0 + speedStretch;
+    let stretchY = 1.0 / (1.0 + speedStretch * 0.78);
+    let wobblePhase = 0;
+    let bubbleLag = -clamp(vel * 4.5, -26, 26);
+
+    if (s.pressP > 0) {
+      const p = easeOutCubic(s.pressP);
+      stretchX += p * 0.24;
+      stretchY *= (1 - p * 0.12);
+    }
+    const flightDur = 0.095;
+    if (hasHit && hitDtAll >= flightDur) {
+      const hitDt = hitDtAll - flightDur;
+      // 加入 32ms 撞墙压缩起振斜坡，彻底消除 hitDt=0 处宽高瞬跳 ±28% 的单帧卡顿！
+      const hitRamp = smoothstep(0, 0.032, hitDt);
+      const jiggle = Math.exp(-hitDt * 6.5) * Math.cos(hitDt * 30.0) * hitRamp;
+      const jiggleSin = Math.exp(-hitDt * 6.5) * Math.sin(hitDt * 30.0) * hitRamp;
+      stretchX = stretchX - 0.28 * jiggle;
+      stretchY = stretchY + 0.28 * jiggle;
+      wobblePhase = jiggleSin * hitDir;
+      bubbleLag += 20 * jiggleSin * hitDir;
+    }
+
     const rec = s.recoil || 0;
-    const travel = evalSpringPos(s, 420, 23) * (1 - rec);
-    const onAmt = clamp(travel, 0, 1);
-    const coreX = lerp(-tw / 2 + 128, tw / 2 - 128, travel);
-    const charge = (s.pressP > 0 && (s.pressDir === undefined || s.pressDir === 1)) ? easeOutCubic(s.pressP) : 0;
-    const rgbSplit = (hasHit && hitDt < 0.16) ? Math.exp(-hitDt * 22) * 9.5 : 0;
-    const jitterX = charge > 0.1 ? Math.sin(s.t * 95) * charge * 4.5 : 0;
-    const jitterY = charge > 0.1 ? Math.cos(s.t * 82) * charge * 3.0 : 0;
+    if (rec > 0) {
+      pos = lerp(pos, 0, rec);
+      stretchX = lerp(stretchX, 1 + 0.16 * Math.sin(rec * Math.PI), rec);
+      stretchY = lerp(stretchY, 1 - 0.10 * Math.sin(rec * Math.PI), rec);
+    }
 
-    c.save(); c.translate(jitterX, jitterY);
-    chamferPath(c, -tw / 2, -th / 2, tw, th, cut);
-    const hullG = c.createLinearGradient(-tw / 2, 0, tw / 2, 0);
-    hullG.addColorStop(0, 'rgba(6, 18, 34, 0.92)');
-    hullG.addColorStop(0.5, isOn ? 'rgba(24, 14, 44, 0.94)' : 'rgba(8, 22, 42, 0.92)');
-    hullG.addColorStop(1, isOn ? 'rgba(42, 10, 44, 0.94)' : 'rgba(6, 18, 34, 0.92)');
-    c.fillStyle = hullG; c.fill();
+    const colT = smoothstep(0.18, 0.92, clamp(pos));
+    const baseCol = [Math.round(lerp(255, 32, colT)), Math.round(lerp(88, 214, colT)), Math.round(lerp(132, 156, colT))];
+    const deepCol = [Math.round(lerp(214, 14, colT)), Math.round(lerp(42, 158, colT)), Math.round(lerp(88, 114, colT))];
+    const hiCol   = [Math.round(lerp(255, 165, colT)), Math.round(lerp(195, 255, colT)), Math.round(lerp(212, 232, colT))];
+
+    // 双向果冻撞墙回弹：撞右壁向右挤、撞左壁向左挤！
+    let traySX = 1.0, traySY = 1.0, trayShiftX = 0;
+    if (hasHit && hitDtAll > flightDur && rec < 0.05) {
+      const hitDt = hitDtAll - flightDur;
+      const trayKick = Math.exp(-hitDt * 9.5) * Math.sin(hitDt * 25.0);
+      traySX = 1.0 + 0.044 * trayKick;
+      traySY = 1.0 - 0.032 * trayKick;
+      trayShiftX = 9.5 * trayKick * hitDir;
+    }
 
     c.save();
-    chamferPath(c, -tw / 2 + 10, -th / 2 + 10, tw - 20, th - 20, cut - 6); c.clip();
-    c.strokeStyle = 'rgba(0, 240, 255, 0.22)'; c.lineWidth = 3;
-    c.beginPath(); c.moveTo(-tw / 2 + 40, 0); c.lineTo(tw / 2 - 40, 0); c.stroke();
-    if (onAmt > 0.02) {
-      const trailG = c.createLinearGradient(-tw / 2 + 128, 0, coreX, 0);
-      trailG.addColorStop(0, 'rgba(0, 240, 255, 0.10)');
-      trailG.addColorStop(0.55, 'rgba(0, 240, 255, 0.58)');
-      trailG.addColorStop(1, 'rgba(255, 42, 138, 0.92)');
-      c.fillStyle = trailG; c.fillRect(-tw / 2 + 128, -22, Math.max(0, coreX - (-tw / 2 + 128)), 44);
-    }
-    c.restore();
-
-    const drawFrameStroke = (ox, col, lw) => {
-      c.save(); c.translate(ox, 0); chamferPath(c, -tw / 2, -th / 2, tw, th, cut);
-      c.strokeStyle = col; c.lineWidth = lw; c.stroke(); c.restore();
-    };
-    if (rgbSplit > 0.3) {
-      drawFrameStroke(-rgbSplit, 'rgba(255, 42, 138, 0.72)', 4);
-      drawFrameStroke( rgbSplit, 'rgba(0, 240, 255, 0.72)', 4);
-    }
     c.save();
-    c.shadowColor = isOn ? '#FF2A8A' : '#00F0FF'; c.shadowBlur = 24 + charge * 18;
-    drawFrameStroke(0, isOn ? '#FF4BA0' : '#00F0FF', 3.5);
+    c.translate(trayShiftX, 0);
+    c.scale(traySX, traySY);
+    c.save();
+    c.shadowColor = rgba(baseCol, 0.28);
+    c.shadowBlur = 46;
+    c.shadowOffsetY = 22;
+    roundRect(c, -tw / 2, -th / 2, tw, th, tr);
+    const trayG = c.createLinearGradient(0, -th / 2, 0, th / 2);
+    trayG.addColorStop(0, 'rgba(255,255,255,0.92)');
+    trayG.addColorStop(1, rgba(hiCol, 0.45));
+    c.fillStyle = trayG;
+    c.fill();
     c.restore();
 
     c.save();
-    c.strokeStyle = isOn ? 'rgba(255, 75, 160, 0.75)' : 'rgba(0, 240, 255, 0.65)'; c.lineWidth = 3;
-    const bx = tw / 2 + 18, by = th / 2 + 16, bl = 26;
-    for (const [sx, sy] of [[-1,-1],[1,-1],[-1,1],[1,1]]) {
-      c.beginPath(); c.moveTo(sx * bx, sy * (by - bl)); c.lineTo(sx * bx, sy * by); c.lineTo(sx * (bx - bl), sy * by); c.stroke();
-    }
+    roundRect(c, -tw / 2 + 12, -th / 2 + 12, tw - 24, th - 24, tr - 12);
+    const inG = c.createLinearGradient(0, -th / 2, 0, th / 2);
+    inG.addColorStop(0, rgba(baseCol, 0.16));
+    inG.addColorStop(1, 'rgba(255,255,255,0.55)');
+    c.fillStyle = inG;
+    c.fill();
+    c.strokeStyle = 'rgba(255,255,255,0.9)';
+    c.lineWidth = 3;
+    c.stroke();
+    c.restore();
     c.restore();
 
-    if (isOn && hasHit && hitDt < 0.45) {
-      const u = hitDt / 0.45;
-      for (let i = 0; i < 32; i++) {
-        const ang = (i / 32) * Math.PI * 2 + hash1(i * 3.1) * 0.25;
-        const spd = 95 + hash1(i * 9.7) * 210;
-        const px = coreX + Math.cos(ang) * spd * easeOutQuart(u);
-        const py = Math.sin(ang) * spd * easeOutQuart(u);
-        const len = (1 - u) * 24;
-        c.strokeStyle = i % 2 === 0 ? `rgba(0, 240, 255, ${1 - u})` : `rgba(255, 75, 160, ${1 - u})`;
-        c.lineWidth = 3 * (1 - u * 0.6);
-        c.beginPath(); c.moveTo(px, py); c.lineTo(px - Math.cos(ang) * len, py - Math.sin(ang) * len); c.stroke();
+    const blobR = 98;
+    const bx = lerp(-tw / 2 + 138, tw / 2 - 144, clamp(pos, -0.02, 1.02));
+
+    c.save();
+    c.translate(bx, 0);
+
+    if (hasHit && hitDtAll > flightDur && hitDtAll < 0.44) {
+      const u = (hitDtAll - flightDur) / (0.44 - flightDur);
+      for (let i = 0; i < 6; i++) {
+        const ang = (hitDir > 0 ? 0 : Math.PI) + (-0.95 + i * 0.38);
+        const dist = 85 + easeOutQuart(u) * (88 + (i % 3) * 26);
+        const dx = Math.cos(ang) * dist;
+        const dy = Math.sin(ang) * dist + u * u * 36;
+        const dr = (1 - u) * (10 + (i % 2) * 5);
+        c.beginPath();
+        c.arc(dx, dy, Math.max(0.5, dr), 0, Math.PI * 2);
+        c.fillStyle = rgba(baseCol, (1 - u) * 0.78);
+        c.fill();
       }
     }
 
-    c.save(); c.translate(coreX, 0);
-    const spin = s.t * (1.8 + charge * 6.5) + onAmt * 3.2;
-    c.save(); c.rotate(spin); c.strokeStyle = isOn ? '#FF4BA0' : '#00F0FF'; c.lineWidth = 4;
-    for (let i = 0; i < 3; i++) { c.beginPath(); c.arc(0, 0, 82, i * (Math.PI * 2 / 3), i * (Math.PI * 2 / 3) + 1.25); c.stroke(); }
-    c.restore();
-    c.save(); c.rotate(-spin * 1.4); c.strokeStyle = isOn ? '#00F0FF' : '#96F7FF'; c.lineWidth = 2.5; c.setLineDash([12, 10]);
-    c.beginPath(); c.arc(0, 0, 62, 0, Math.PI * 2); c.stroke(); c.setLineDash([]);
+    c.save();
+    c.shadowColor = rgba(baseCol, 0.44);
+    c.shadowBlur = 34;
+    c.shadowOffsetY = 16;
+    c.beginPath();
+    const N = 64;
+    for (let i = 0; i <= N; i++) {
+      const a = (i / N) * Math.PI * 2;
+      const ca = Math.cos(a), sa = Math.sin(a);
+      const nearWall = (hitDir > 0 && pos > 0.88 && ca > 0) || (hitDir < 0 && pos < 0.12 && ca < 0);
+      const wallFlatten = nearWall ? Math.max(0, 1 - stretchX) * ca * ca * 26 * hitDir : 0;
+      const organicRipple = wobblePhase * Math.cos(3 * a) * 9;
+      const px = ca * blobR * stretchX - wallFlatten + organicRipple;
+      const py = sa * blobR * stretchY + Math.sin(2 * a) * wobblePhase * 5;
+      i === 0 ? c.moveTo(px, py) : c.lineTo(px, py);
+    }
+    c.closePath();
+
+    const jg = c.createRadialGradient(-28 * stretchX, -34 * stretchY, 12, 8, 12, blobR * 1.25);
+    jg.addColorStop(0, rgba(hiCol, 0.96));
+    jg.addColorStop(0.32, rgba(baseCol, 0.92));
+    jg.addColorStop(0.78, rgba(deepCol, 0.94));
+    jg.addColorStop(1, rgba(hiCol, 0.82));
+    c.fillStyle = jg;
+    c.fill();
     c.restore();
 
-    c.save(); c.shadowColor = isOn ? '#FF2A8A' : '#00F0FF'; c.shadowBlur = 36;
-    chamferPath(c, -44, -44, 88, 88, 18);
-    const coreG = c.createRadialGradient(0, 0, 4, 0, 0, 56);
-    coreG.addColorStop(0, '#FFFFFF'); coreG.addColorStop(0.45, isOn ? '#FF6BB8' : '#7AF8FF'); coreG.addColorStop(1, isOn ? '#B80C60' : '#006E88');
-    c.fillStyle = coreG; c.fill();
+    const bubbles = [
+      { x: -34, y: -18, r: 10 }, { x: 24, y: 26, r: 13 }, { x: -12, y: 36, r: 7 },
+      { x: 38, y: -14, r: 8 }, { x: -42, y: 18, r: 6 }, { x: 6, y: -32, r: 5 },
+    ];
+    for (let i = 0; i < bubbles.length; i++) {
+      const bb = bubbles[i];
+      const ox = bb.x * stretchX + bubbleLag * (0.7 + 0.1 * i);
+      const oy = bb.y * stretchY + Math.sin(s.t * 3 + i) * 3;
+      c.beginPath();
+      c.arc(ox, oy, bb.r, 0, Math.PI * 2);
+      c.fillStyle = 'rgba(255,255,255,0.42)';
+      c.fill();
+      c.beginPath();
+      c.arc(ox - bb.r * 0.3, oy - bb.r * 0.3, bb.r * 0.32, 0, Math.PI * 2);
+      c.fillStyle = 'rgba(255,255,255,0.88)';
+      c.fill();
+    }
+
+    c.save();
+    c.scale(stretchX, stretchY);
+    c.beginPath();
+    c.ellipse(-26, -46, 44, 19, -0.35, 0, Math.PI * 2);
+    const specG = c.createLinearGradient(0, -68, 0, -24);
+    specG.addColorStop(0, 'rgba(255,255,255,0.92)');
+    specG.addColorStop(1, 'rgba(255,255,255,0.06)');
+    c.fillStyle = specG;
+    c.fill();
+    c.beginPath();
+    c.ellipse(38, 52, 26, 9, -0.3, 0, Math.PI * 2);
+    c.fillStyle = 'rgba(255,255,255,0.34)';
+    c.fill();
     c.restore();
 
-    if (!s.mini) drawTouchRipple(c, 0, 0, s.pressP, s.snapDt, 'rgba(0, 240, 255, 0.9)');
+    if (!s.mini && s.snapDt < 0.12) drawTouchRipple(c, 0, 0, s.pressP, s.snapDt, rgba(baseCol, 0.72));
     c.restore();
     c.restore();
   }
@@ -332,10 +352,10 @@
   }
 
   function drawCaption(c, s) {
-    const kind = 'cyber';
-    const txt = '全息赛博';
+    const kind = 'jelly';
+    const txt = '果冻弹跳';
     const ty = 932;
-    const darkMix = kind === 'sky' ? evalSmoothState(s, 0.14, 0.09) : (true ? 1.0 : 0.0);
+    const darkMix = kind === 'sky' ? evalSmoothState(s, 0.14, 0.09) : (false ? 1.0 : 0.0);
     const isLit = s.curOn;
     c.save();
     c.textBaseline = 'middle';
@@ -389,18 +409,18 @@
     c.restore();
   }
 
-  const CONFIG = {"id": "25-switch-cyber", "kind": "cyber", "order": "10", "name": "全息赛博开关", "shortTitle": "全息赛博", "enName": "Holographic Cyber", "dark": true, "duration": 2.15, "demoEvents": [{"press": 0.24, "snap": 0.469, "to": 1}, {"press": 0.815, "snap": 0.938, "to": 0}, {"press": 1.285, "snap": 1.406, "to": 1}]};
+  const CONFIG = {"id": "26-switch-jelly", "kind": "jelly", "order": "02", "name": "果冻弹跳开关", "shortTitle": "果冻弹跳", "enName": "Squishy Jelly", "dark": false, "duration": 2.15, "demoEvents": [{"press": 0.325, "snap": 0.469, "to": 1}, {"press": 0.795, "snap": 0.938, "to": 0}, {"press": 1.265, "snap": 1.406, "to": 1}]};
 
   window.SwitchEffect = {
     config: CONFIG,
     render(c, s, rig) {
       const r = rig || { zoom: 1, shakeX: 0, shakeY: 0, rot: 0 };
-      drawBg_cyber(c, s);
+      drawBg_jelly(c, s);
       c.save();
       c.translate(CX + r.shakeX, CY + r.shakeY);
       if (r.rot) c.rotate(r.rot);
       c.scale(r.zoom, r.zoom);
-      drawSw_cyber(c, s);
+      drawSw_jelly(c, s);
       c.restore();
       drawCaption(c, s);
       if (CONFIG.kind !== 'pixel') {

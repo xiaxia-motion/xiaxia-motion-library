@@ -1,4 +1,4 @@
-// 夏夏的AI灵感 · 第 25 期《一颗开关的 10 种性格》· 06 拉绳台灯开关（Pull-Cord Lamp）
+// 夏夏的AI灵感 · 第 26 期《一颗开关的 10 种性格》· 08 像素掌机开关（8-Bit Handheld）
 // 纯 HTML5 Canvas 2D 原片同源渲染器，零外部框架与图片依赖，MIT 开源。
 (() => {
   'use strict';
@@ -150,173 +150,142 @@
   let grainPattern = null;
 
 
-  // ================= 原片同源核心绘制逻辑（拉绳台灯开关） =================
-  function computeLampMotion(s) {
-    const lit = evalSmoothState(s, 0.11, 0.09);
-    let pullY = 0, sway = Math.sin(s.t * 2.1) * 0.025 + (s.initSway || 0), shadeDip = 0;
+  // 8-Bit 锐利低分像素工作缓冲（180×135 最近邻 8× 放大）
+  const pxW = 180, pxH = 135;
+  const pixelCanvas = document.createElement('canvas');
+  pixelCanvas.width = pxW;
+  pixelCanvas.height = pxH;
+  const pxCtx = pixelCanvas.getContext('2d');
+
+  // ================= 原片同源核心绘制逻辑（像素掌机开关） =================
+  function drawPixelRect(pc, x, y, w, h, col) {
+    pc.fillStyle = col;
+    pc.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(h));
+  }
+
+  function drawSwitchPixelCore(pc, cx, cy, s) {
+    let rawStep = 0;
+    const hitDt = s.lastSnapDt !== undefined ? s.lastSnapDt : s.snapDt;
+    const hasHit = s.lastEventIdx !== undefined ? (s.lastEventIdx >= 0) : (s.snapDt > 0);
     if (s.events && s.events.length > 0) {
-      if (s.pressP > 0) {
-        const p = easeOutCubic(s.pressP);
-        pullY += p * 112;
-        shadeDip += p * 9;
-      }
       for (let i = 0; i < s.events.length; i++) {
         const ev = s.events[i];
         if (s.t >= ev.snap) {
-          const dt = s.t - ev.snap;
-          const sign = (i % 2 === 0) ? 1 : -1;
-          pullY += Math.exp(-dt * 12.0) * Math.cos(dt * 26) * 96;
-          shadeDip += Math.exp(-dt * 14.0) * Math.cos(dt * 28) * 7.5;
-          sway += sign * 0.22 * Math.exp(-dt * 2.6) * Math.sin(dt * 9.8);
+          const q = clamp((s.t - ev.snap) / 0.095);
+          const stp = q >= 1 ? 1 : Math.floor(q * 5) / 5;
+          rawStep += (ev.to === 1 ? 1 : -1) * stp;
         }
       }
-    } else if (s.snapDt <= 0) {
-      const p = easeOutCubic(s.pressP);
-      pullY = p * 126;
-      shadeDip = p * 10;
-    } else {
-      pullY = Math.exp(-s.snapDt * 9.5) * Math.cos(s.snapDt * 22) * 110;
-      shadeDip = Math.exp(-s.snapDt * 12) * Math.cos(s.snapDt * 26) * 8;
-      sway += 0.24 * Math.exp(-s.snapDt * 2.1) * Math.sin(s.snapDt * 9.4);
+      rawStep = clamp(rawStep, 0, 1);
+    } else if (s.snapDt > 0) {
+      const q = clamp(s.snapDt / 0.14);
+      rawStep = q >= 1 ? 1 : Math.floor(q * 5) / 5;
     }
-    const shadeSway = -sway * 0.28;
-    return { lit, pullY, sway, shadeDip, shadeSway };
-  }
+    const isOn = rawStep >= 0.6;
+    const hitFlash = hasHit && hitDt >= 0.075 && hitDt <= 0.115;
+    const pressDrop = s.pressP > 0.2 ? 2 : 0;
 
-  function drawBg_lamp(c, s) {
-    const lm = computeLampMotion(s);
-    const lit = lm.lit;
-    const beamFade = s.beamFade !== undefined ? s.beamFade : 1.0;
-    const flicker = lit * (0.97 + 0.03 * Math.sin(s.t * 14.0)) * beamFade;
+    const tw = 78, th = 38;
+    const x0 = Math.round(cx - tw / 2), y0 = Math.round(cy - th / 2);
 
-    const bg = c.createRadialGradient(CX, 240, 60, CX, 560, 960);
-    bg.addColorStop(0, mixColor([18, 21, 30], [72, 52, 28], flicker));
-    bg.addColorStop(0.55, mixColor([12, 14, 21], [38, 27, 16], flicker));
-    bg.addColorStop(1, mixColor([7, 8, 12], [18, 13, 9], flicker));
-    c.fillStyle = bg;
-    c.fillRect(0, 0, W, H);
+    drawPixelRect(pc, x0 + 3, y0 + 5, tw - 4, th - 2, '#0B0C16');
+    drawPixelRect(pc, x0 + 1, y0 + 3, tw, th - 4, '#0B0C16');
+    drawPixelRect(pc, x0 + 2, y0, tw - 4, th, '#080910');
+    drawPixelRect(pc, x0, y0 + 2, tw, th - 4, '#080910');
 
-    if (flicker > 0.01) {
-      c.save();
-      // 暖光锥体绕顶杆支点 (CX, CY - 340) 与灯罩同步耦合倾斜！
-      const pivotY = CY - 340;
-      c.save();
-      c.translate(CX, pivotY);
-      c.rotate(lm.shadeSway);
-      c.translate(-CX, -pivotY);
-      c.beginPath();
-      c.moveTo(CX - 146, 368 + lm.shadeDip); c.lineTo(CX + 146, 368 + lm.shadeDip);
-      c.lineTo(CX + 580, H + 80);            c.lineTo(CX - 580, H + 80);
-      c.closePath();
-      const beam = c.createLinearGradient(0, 350, 0, H);
-      beam.addColorStop(0, `rgba(255, 226, 152, ${0.44 * flicker})`);
-      beam.addColorStop(0.42, `rgba(255, 192, 98, ${0.19 * flicker})`);
-      beam.addColorStop(1, `rgba(255, 164, 68, ${0.03 * flicker})`);
-      c.fillStyle = beam;
-      c.fill();
-      c.restore();
+    const mainCol = hitFlash ? '#A7F070' : (isOn ? '#38B764' : '#7A2848');
+    const darkCol = hitFlash ? '#38B764' : (isOn ? '#257179' : '#4E1832');
+    const hiCol   = hitFlash ? '#FFFFFF' : (isOn ? '#A7F070' : '#B13E53');
 
-      for (let i = 0; i < 32; i++) {
-        const u = hash1(i * 7.3 + 1.1);
-        const v = hash1(i * 13.7 + 4.9);
-        const py = 350 + ((v * 680 + s.t * (12 + u * 16)) % 660);
-        const halfSpread = lerp(110, 420, (py - 310) / (H - 310));
-        const px = CX + Math.sin(lm.shadeSway) * (py - pivotY) + (u - 0.5) * 2 * halfSpread + Math.sin(s.t * (1.2 + u) + i) * 14;
-        const rad = 1.6 + hash1(i * 2.9) * 3.2;
-        const twinkle = 0.35 + 0.65 * Math.sin(s.t * 2.4 + i * 1.9) ** 2;
-        c.beginPath(); c.arc(px, py, rad, 0, Math.PI * 2);
-        c.fillStyle = `rgba(255, 232, 168, ${0.55 * flicker * twinkle})`;
-        c.fill();
+    drawPixelRect(pc, x0 + 3, y0 + 2, tw - 6, th - 4, mainCol);
+    drawPixelRect(pc, x0 + 2, y0 + 3, tw - 4, th - 6, mainCol);
+    drawPixelRect(pc, x0 + 3, y0 + 2, tw - 6, 4, darkCol);
+    drawPixelRect(pc, x0 + 3, y0 + th - 4, tw - 6, 2, hiCol);
+
+    pc.fillStyle = darkCol;
+    for (let py = y0 + 6; py < y0 + 14; py += 2) {
+      for (let px = x0 + 5; px < x0 + tw - 5; px += 4) pc.fillRect(px + ((py & 2) ? 2 : 0), py, 1, 1);
+    }
+
+    if (isOn) {
+      drawPixelRect(pc, x0 + 16, y0 + 11, 3, 16, '#E8FFB0');
+    } else {
+      drawPixelRect(pc, x0 + tw - 22, y0 + 12, 8, 2, '#D97B93');
+      drawPixelRect(pc, x0 + tw - 22, y0 + 24, 8, 2, '#D97B93');
+      drawPixelRect(pc, x0 + tw - 22, y0 + 14, 2, 10, '#D97B93');
+      drawPixelRect(pc, x0 + tw - 16, y0 + 14, 2, 10, '#D97B93');
+    }
+
+    const kw = 30, kh = 28;
+    const kx = Math.round(lerp(x0 + 5, x0 + tw - 5 - kw, rawStep));
+    const ky = Math.round(y0 + 5 + pressDrop);
+
+    drawPixelRect(pc, kx + 1, ky + 3, kw, kh - 1, '#080910');
+    drawPixelRect(pc, kx + 1, ky, kw - 2, kh, '#080910');
+    drawPixelRect(pc, kx, ky + 1, kw, kh - 2, '#080910');
+    drawPixelRect(pc, kx + 2, ky + 2, kw - 4, kh - 4, '#F4F4E4');
+    drawPixelRect(pc, kx + 2, ky + 2, kw - 4, 3, '#FFFFFF');
+    drawPixelRect(pc, kx + 2, ky + kh - 5, kw - 4, 3, '#94B0C2');
+    drawPixelRect(pc, kx + 10, ky + 9, 2, 10, '#94B0C2');
+    drawPixelRect(pc, kx + 14, ky + 9, 2, 10, '#94B0C2');
+    drawPixelRect(pc, kx + 18, ky + 9, 2, 10, '#94B0C2');
+
+    if (hasHit && hitDt > 0.08 && hitDt < 0.24) {
+      const u = (hitDt - 0.08) / 0.16;
+      const qu = Math.floor(u * 14) / 14;
+      const colors = ['#FFCD75', '#A7F070', '#73EFF7', '#FFFFFF', '#FF6B97'];
+      for (let i = 0; i < 16; i++) {
+        const ang = (i / 16) * Math.PI * 2 + 0.18;
+        const spd = 28 + hash1(i * 4.7) * 38;
+        const sx = Math.round(kx + kw / 2 + Math.cos(ang) * (20 + spd * easeOutCubic(qu)));
+        const sy = Math.round(ky + kh / 2 + Math.sin(ang) * (20 + spd * easeOutCubic(qu)) + qu * qu * 16);
+        if (qu < 0.88) {
+          const col = colors[i % colors.length];
+          if (i % 2 === 0 && qu < 0.72) {
+            drawPixelRect(pc, sx - 2, sy, 5, 1, col);
+            drawPixelRect(pc, sx, sy - 2, 1, 5, col);
+          } else {
+            drawPixelRect(pc, sx, sy, 2, 2, col);
+          }
+        }
       }
-      c.restore();
     }
   }
 
-  function drawSw_lamp(c, s) {
-    const { lit, pullY, sway, shadeDip, shadeSway } = computeLampMotion(s);
+  function drawBg_pixel(c, s) {
+    pxCtx.fillStyle = '#181A2E';
+    pxCtx.fillRect(0, 0, pxW, pxH);
+    const isOn = s.curOn !== undefined ? (s.curOn > 0.5) : (s.snapDt >= 0.12);
+    const pulse = Math.floor((s.t * 4) % 2);
+    pxCtx.fillStyle = isOn ? '#233046' : '#22243B';
+    for (let y = 6; y < pxH; y += 8) for (let x = 6; x < pxW; x += 8) pxCtx.fillRect(x, y, 1, 1);
 
-    c.save();
-    // 整个吊灯绕上方悬杆支点 (0, -340) 做轻微物理耦合摇摆
-    c.translate(0, -340);
-    c.rotate(shadeSway);
-    c.translate(0, 340);
+    const cornerCol = isOn ? '#38B764' : '#566C86';
+    const m = 10, len = 10;
+    drawPixelRect(pxCtx, m, m, len, 2, cornerCol); drawPixelRect(pxCtx, m, m, 2, len, cornerCol);
+    drawPixelRect(pxCtx, pxW - m - len, m, len, 2, cornerCol); drawPixelRect(pxCtx, pxW - m - 2, m, 2, len, cornerCol);
+    drawPixelRect(pxCtx, m, pxH - m - 2, len, 2, cornerCol); drawPixelRect(pxCtx, m, pxH - m - len, 2, len, cornerCol);
+    drawPixelRect(pxCtx, pxW - m - len, pxH - m - 2, len, 2, cornerCol); drawPixelRect(pxCtx, pxW - m - 2, pxH - m - len, 2, len, cornerCol);
 
-    if (s.mini && lit > 0.01) {
-      c.save();
-      c.beginPath(); c.moveTo(-125, -145); c.lineTo(125, -145); c.lineTo(310, 320); c.lineTo(-310, 320); c.closePath();
-      const mb = c.createLinearGradient(0, -145, 0, 320);
-      mb.addColorStop(0, `rgba(255, 224, 146, ${0.48 * lit})`); mb.addColorStop(1, 'rgba(255, 175, 70, 0)');
-      c.fillStyle = mb; c.fill();
-      c.restore();
+    if (isOn) {
+      drawPixelRect(pxCtx, pxW / 2 - 48, 64, 2, 2, pulse ? '#A7F070' : '#38B764');
+      drawPixelRect(pxCtx, pxW / 2 + 46, 64, 2, 2, pulse ? '#38B764' : '#A7F070');
     }
 
-    const rodGrad = c.createLinearGradient(0, -640, 0, -280 + shadeDip);
-    rodGrad.addColorStop(0, 'rgba(56, 52, 48, 0)');
-    rodGrad.addColorStop(0.55, 'rgba(72, 66, 58, 0.88)');
-    rodGrad.addColorStop(1, '#4C463E');
-    c.fillStyle = s.mini ? '#383430' : rodGrad;
-    c.fillRect(-5, s.mini ? -520 : -640, 10, (s.mini ? 240 : 365) + shadeDip);
-
-    const lampTopY = -285 + shadeDip, rimY = -145 + shadeDip;
-
-    c.save();
-    c.beginPath(); c.arc(0, rimY + 6, 48, 0, Math.PI * 2);
-    if (lit > 0.02) {
-      c.shadowColor = `rgba(255, 206, 105, ${0.95 * lit})`; c.shadowBlur = 75 * lit;
-      const bg = c.createRadialGradient(0, rimY + 6, 4, 0, rimY + 6, 52);
-      bg.addColorStop(0, '#FFFFFF'); bg.addColorStop(0.45, '#FFE8A3'); bg.addColorStop(1, '#FFAE42');
-      c.fillStyle = bg;
-    } else {
-      const offb = c.createRadialGradient(-10, rimY - 4, 4, 0, rimY + 6, 50);
-      offb.addColorStop(0, '#555A68'); offb.addColorStop(1, '#232630');
-      c.fillStyle = offb;
-    }
-    c.fill();
+    c.save(); c.imageSmoothingEnabled = false; c.drawImage(pixelCanvas, 0, 0, W, H); c.restore();
+    c.save(); c.fillStyle = 'rgba(0,0,0,0.12)';
+    for (let y = 0; y < H; y += 8) c.fillRect(0, y, W, 2);
     c.restore();
+  }
 
-    c.save();
-    const capG = c.createLinearGradient(-34, 0, 34, 0);
-    capG.addColorStop(0, '#8C6B2D'); capG.addColorStop(0.35, '#F2D28B');
-    capG.addColorStop(0.68, '#B88D3E'); capG.addColorStop(1, '#5E441A');
-    roundRect(c, -34, lampTopY - 22, 68, 34, 10); c.fillStyle = capG; c.fill();
-
-    c.beginPath();
-    c.moveTo(-42, lampTopY + 8);
-    c.bezierCurveTo(-115, lampTopY + 12, -162, rimY - 40, -168, rimY);
-    c.lineTo(168, rimY);
-    c.bezierCurveTo(162, rimY - 40, 115, lampTopY + 12, 42, lampTopY + 8);
-    c.closePath();
-    const shG = c.createLinearGradient(-168, 0, 168, 0);
-    shG.addColorStop(0, '#1B1E26'); shG.addColorStop(0.30, '#454A59');
-    shG.addColorStop(0.55, '#2E323D'); shG.addColorStop(1, '#14161D');
-    c.fillStyle = shG; c.fill();
-
-    c.beginPath(); c.ellipse(0, rimY, 168, 18, 0, 0, Math.PI * 2);
-    c.fillStyle = lit > 0.05 ? mixColor([36, 39, 48], [255, 224, 148], lit) : '#242731';
-    c.fill(); c.strokeStyle = 'rgba(255,255,255,0.16)'; c.lineWidth = 2; c.stroke();
-    c.restore();
-
-    const cordOriginY = rimY + 46, cordLen = 235 + pullY;
-    const endX = Math.sin(sway) * cordLen, endY = cordOriginY + Math.cos(sway) * cordLen;
-    const ctrlX = Math.sin(sway * 0.55) * cordLen * 0.52, ctrlY = cordOriginY + Math.cos(sway * 0.55) * cordLen * 0.52;
-
-    c.save();
-    c.beginPath(); c.moveTo(0, cordOriginY); c.quadraticCurveTo(ctrlX, ctrlY, endX, endY);
-    c.strokeStyle = lit > 0.2 ? '#D9B982' : '#7B7E88'; c.lineWidth = 6.5; c.lineCap = 'round'; c.stroke();
-    c.setLineDash([4, 7]); c.strokeStyle = lit > 0.2 ? '#FFF1CC' : '#A9ACB6'; c.lineWidth = 2.2; c.stroke(); c.setLineDash([]);
-
-    c.translate(endX, endY); c.rotate(-sway * 1.15);
-    c.shadowColor = lit > 0.2 ? 'rgba(255, 198, 92, 0.45)' : 'rgba(0,0,0,0.65)'; c.shadowBlur = 24; c.shadowOffsetY = 10;
-    const beadW = 40, beadH = 74;
-    const bGrad = c.createLinearGradient(-beadW / 2, 0, beadW / 2, 0);
-    bGrad.addColorStop(0, '#6E5020'); bGrad.addColorStop(0.28, '#FCE4A2');
-    bGrad.addColorStop(0.55, '#CFA049'); bGrad.addColorStop(0.84, '#6A4C1E'); bGrad.addColorStop(1, '#A67C32');
-    roundRect(c, -beadW / 2, -6, beadW, beadH, 20); c.fillStyle = bGrad; c.fill();
-    c.shadowBlur = 0; c.strokeStyle = 'rgba(70, 42, 10, 0.55)'; c.lineWidth = 2.5;
-    c.beginPath(); c.moveTo(-beadW / 2 + 2, 16); c.lineTo(beadW / 2 - 2, 16); c.moveTo(-beadW / 2 + 2, 46); c.lineTo(beadW / 2 - 2, 46); c.stroke();
-    if (!s.mini) drawTouchRipple(c, 0, 32, s.pressP, s.snapDt, 'rgba(255, 220, 128, 0.85)');
-    c.restore();
-    c.restore();
+  function drawSw_pixel(c, s) {
+    const sw = 176, sh = 116;
+    const tmp = drawSw_pixel._tmp || (drawSw_pixel._tmp = document.createElement('canvas'));
+    if (tmp.width !== sw || tmp.height !== sh) { tmp.width = sw; tmp.height = sh; }
+    const tc = tmp.getContext('2d');
+    tc.clearRect(0, 0, sw, sh);
+    drawSwitchPixelCore(tc, sw / 2, sh / 2, s);
+    c.save(); c.imageSmoothingEnabled = false; c.drawImage(tmp, -sw * 4, -sh * 4, sw * 8, sh * 8); c.restore();
   }
 
   function drawTrackedText(c, txt, cx, cy, trackingPx) {
@@ -334,8 +303,8 @@
   }
 
   function drawCaption(c, s) {
-    const kind = 'lamp';
-    const txt = '拉绳台灯';
+    const kind = 'pixel';
+    const txt = '像素掌机';
     const ty = 932;
     const darkMix = kind === 'sky' ? evalSmoothState(s, 0.14, 0.09) : (true ? 1.0 : 0.0);
     const isLit = s.curOn;
@@ -391,18 +360,18 @@
     c.restore();
   }
 
-  const CONFIG = {"id": "25-switch-lamp", "kind": "lamp", "order": "06", "name": "拉绳台灯开关", "shortTitle": "拉绳台灯", "enName": "Pull-Cord Lamp", "dark": true, "duration": 2.15, "demoEvents": [{"press": 0.305, "snap": 0.469, "to": 1}, {"press": 0.785, "snap": 0.938, "to": 0}, {"press": 1.245, "snap": 1.406, "to": 1}]};
+  const CONFIG = {"id": "26-switch-pixel", "kind": "pixel", "order": "08", "name": "像素掌机开关", "shortTitle": "像素掌机", "enName": "8-Bit Handheld", "dark": true, "duration": 2.15, "demoEvents": [{"press": 0.345, "snap": 0.469, "to": 1}, {"press": 0.815, "snap": 0.938, "to": 0}, {"press": 1.285, "snap": 1.406, "to": 1}]};
 
   window.SwitchEffect = {
     config: CONFIG,
     render(c, s, rig) {
       const r = rig || { zoom: 1, shakeX: 0, shakeY: 0, rot: 0 };
-      drawBg_lamp(c, s);
+      drawBg_pixel(c, s);
       c.save();
       c.translate(CX + r.shakeX, CY + r.shakeY);
       if (r.rot) c.rotate(r.rot);
       c.scale(r.zoom, r.zoom);
-      drawSw_lamp(c, s);
+      drawSw_pixel(c, s);
       c.restore();
       drawCaption(c, s);
       if (CONFIG.kind !== 'pixel') {

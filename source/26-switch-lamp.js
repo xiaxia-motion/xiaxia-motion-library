@@ -1,4 +1,4 @@
-// 夏夏的AI灵感 · 第 25 期《一颗开关的 10 种性格》· 01 极简苹果开关（Minimalist Apple）
+// 夏夏的AI灵感 · 第 26 期《一颗开关的 10 种性格》· 06 拉绳台灯开关（Pull-Cord Lamp）
 // 纯 HTML5 Canvas 2D 原片同源渲染器，零外部框架与图片依赖，MIT 开源。
 (() => {
   'use strict';
@@ -150,121 +150,172 @@
   let grainPattern = null;
 
 
-  // ================= 原片同源核心绘制逻辑（极简苹果开关） =================
-  function drawBg_apple(c, s) {
-    const on = clamp(evalSpringPos(s, 280, 26), 0, 1.06);
-    const g = c.createRadialGradient(CX, CY - 140, 80, CX, CY, 980);
-    g.addColorStop(0, mixColor([251, 251, 253], [238, 251, 243], clamp(on)));
-    g.addColorStop(0.55, mixColor([241, 242, 246], [231, 243, 237], clamp(on)));
-    g.addColorStop(1, mixColor([223, 226, 233], [214, 228, 222], clamp(on)));
-    c.fillStyle = g;
-    c.fillRect(0, 0, W, H);
-
-    if (on > 0.01) {
-      const glow = c.createRadialGradient(CX + 90, CY + 20, 40, CX + 60, CY + 20, 520);
-      glow.addColorStop(0, `rgba(52, 199, 89, ${0.19 * clamp(on)})`);
-      glow.addColorStop(0.5, `rgba(52, 199, 89, ${0.06 * clamp(on)})`);
-      glow.addColorStop(1, 'rgba(52, 199, 89, 0)');
-      c.fillStyle = glow;
-      c.fillRect(0, 0, W, H);
+  // ================= 原片同源核心绘制逻辑（拉绳台灯开关） =================
+  function computeLampMotion(s) {
+    const lit = evalSmoothState(s, 0.11, 0.09);
+    let pullY = 0, sway = Math.sin(s.t * 2.1) * 0.025 + (s.initSway || 0), shadeDip = 0;
+    if (s.events && s.events.length > 0) {
+      if (s.pressP > 0) {
+        const p = easeOutCubic(s.pressP);
+        pullY += p * 112;
+        shadeDip += p * 9;
+      }
+      for (let i = 0; i < s.events.length; i++) {
+        const ev = s.events[i];
+        if (s.t >= ev.snap) {
+          const dt = s.t - ev.snap;
+          const sign = (i % 2 === 0) ? 1 : -1;
+          pullY += Math.exp(-dt * 12.0) * Math.cos(dt * 26) * 96;
+          shadeDip += Math.exp(-dt * 14.0) * Math.cos(dt * 28) * 7.5;
+          sway += sign * 0.22 * Math.exp(-dt * 2.6) * Math.sin(dt * 9.8);
+        }
+      }
+    } else if (s.snapDt <= 0) {
+      const p = easeOutCubic(s.pressP);
+      pullY = p * 126;
+      shadeDip = p * 10;
+    } else {
+      pullY = Math.exp(-s.snapDt * 9.5) * Math.cos(s.snapDt * 22) * 110;
+      shadeDip = Math.exp(-s.snapDt * 12) * Math.cos(s.snapDt * 26) * 8;
+      sway += 0.24 * Math.exp(-s.snapDt * 2.1) * Math.sin(s.snapDt * 9.4);
     }
-    const sheenX = lerp(240, 1200, (s.t * 0.24) % 1);
-    const sg = c.createLinearGradient(sheenX - 240, 0, sheenX + 240, H);
-    sg.addColorStop(0, 'rgba(255,255,255,0)');
-    sg.addColorStop(0.5, 'rgba(255,255,255,0.18)');
-    sg.addColorStop(1, 'rgba(255,255,255,0)');
-    c.fillStyle = sg;
-    c.fillRect(0, 0, W, H);
+    const shadeSway = -sway * 0.28;
+    return { lit, pullY, sway, shadeDip, shadeSway };
   }
 
-  function drawSw_apple(c, s) {
-    const tw = 560, th = 280, tr = 140;
-    const hasOverride = (s.overrideThumbPos !== undefined && s.overrideThumbPos !== null);
-    const rawOn0 = hasOverride ? s.overrideThumbPos : evalSpringPos(s, 380, 25);
-    const rawOn = rawOn0 * (1 - (s.recoil || 0));
-    const onColorT = hasOverride ? 0 : smoothstep(0.05, 0.85, clamp(rawOn));
-    const hitDt = s.lastSnapDt !== undefined ? s.lastSnapDt : s.snapDt;
-    const hasHit = s.lastEventIdx !== undefined ? (s.lastEventIdx >= 0) : (s.snapDt > 0);
-    const pressStretch = hasOverride
-      ? (s.extraStretch || 0)
-      : (s.pressP > 0 ? easeOutCubic(s.pressP) * 52 : (hasHit ? Math.max(0, Math.exp(-hitDt * 15) * 42) : 0) + Math.sin((s.recoil || 0) * Math.PI) * 32);
-    const thumbH = 236;
-    const thumbW = thumbH + pressStretch;
-    const thumbX = lerp(-tw / 2 + 22, tw / 2 - 22 - thumbW, rawOn);
-    const pressScale = hasOverride ? 1 : (s.pressP > 0 ? 1 - 0.018 * easeOutCubic(s.pressP) : (hasHit ? 1 + 0.016 * Math.exp(-hitDt * 13) * Math.sin(hitDt * 28) : 1));
+  function drawBg_lamp(c, s) {
+    const lm = computeLampMotion(s);
+    const lit = lm.lit;
+    const beamFade = s.beamFade !== undefined ? s.beamFade : 1.0;
+    const flicker = lit * (0.97 + 0.03 * Math.sin(s.t * 14.0)) * beamFade;
+
+    const bg = c.createRadialGradient(CX, 240, 60, CX, 560, 960);
+    bg.addColorStop(0, mixColor([18, 21, 30], [72, 52, 28], flicker));
+    bg.addColorStop(0.55, mixColor([12, 14, 21], [38, 27, 16], flicker));
+    bg.addColorStop(1, mixColor([7, 8, 12], [18, 13, 9], flicker));
+    c.fillStyle = bg;
+    c.fillRect(0, 0, W, H);
+
+    if (flicker > 0.01) {
+      c.save();
+      // 暖光锥体绕顶杆支点 (CX, CY - 340) 与灯罩同步耦合倾斜！
+      const pivotY = CY - 340;
+      c.save();
+      c.translate(CX, pivotY);
+      c.rotate(lm.shadeSway);
+      c.translate(-CX, -pivotY);
+      c.beginPath();
+      c.moveTo(CX - 146, 368 + lm.shadeDip); c.lineTo(CX + 146, 368 + lm.shadeDip);
+      c.lineTo(CX + 580, H + 80);            c.lineTo(CX - 580, H + 80);
+      c.closePath();
+      const beam = c.createLinearGradient(0, 350, 0, H);
+      beam.addColorStop(0, `rgba(255, 226, 152, ${0.44 * flicker})`);
+      beam.addColorStop(0.42, `rgba(255, 192, 98, ${0.19 * flicker})`);
+      beam.addColorStop(1, `rgba(255, 164, 68, ${0.03 * flicker})`);
+      c.fillStyle = beam;
+      c.fill();
+      c.restore();
+
+      for (let i = 0; i < 32; i++) {
+        const u = hash1(i * 7.3 + 1.1);
+        const v = hash1(i * 13.7 + 4.9);
+        const py = 350 + ((v * 680 + s.t * (12 + u * 16)) % 660);
+        const halfSpread = lerp(110, 420, (py - 310) / (H - 310));
+        const px = CX + Math.sin(lm.shadeSway) * (py - pivotY) + (u - 0.5) * 2 * halfSpread + Math.sin(s.t * (1.2 + u) + i) * 14;
+        const rad = 1.6 + hash1(i * 2.9) * 3.2;
+        const twinkle = 0.35 + 0.65 * Math.sin(s.t * 2.4 + i * 1.9) ** 2;
+        c.beginPath(); c.arc(px, py, rad, 0, Math.PI * 2);
+        c.fillStyle = `rgba(255, 232, 168, ${0.55 * flicker * twinkle})`;
+        c.fill();
+      }
+      c.restore();
+    }
+  }
+
+  function drawSw_lamp(c, s) {
+    const { lit, pullY, sway, shadeDip, shadeSway } = computeLampMotion(s);
 
     c.save();
-    c.scale(pressScale, pressScale);
+    // 整个吊灯绕上方悬杆支点 (0, -340) 做轻微物理耦合摇摆
+    c.translate(0, -340);
+    c.rotate(shadeSway);
+    c.translate(0, 340);
+
+    if (s.mini && lit > 0.01) {
+      c.save();
+      c.beginPath(); c.moveTo(-125, -145); c.lineTo(125, -145); c.lineTo(310, 320); c.lineTo(-310, 320); c.closePath();
+      const mb = c.createLinearGradient(0, -145, 0, 320);
+      mb.addColorStop(0, `rgba(255, 224, 146, ${0.48 * lit})`); mb.addColorStop(1, 'rgba(255, 175, 70, 0)');
+      c.fillStyle = mb; c.fill();
+      c.restore();
+    }
+
+    const rodGrad = c.createLinearGradient(0, -640, 0, -280 + shadeDip);
+    rodGrad.addColorStop(0, 'rgba(56, 52, 48, 0)');
+    rodGrad.addColorStop(0.55, 'rgba(72, 66, 58, 0.88)');
+    rodGrad.addColorStop(1, '#4C463E');
+    c.fillStyle = s.mini ? '#383430' : rodGrad;
+    c.fillRect(-5, s.mini ? -520 : -640, 10, (s.mini ? 240 : 365) + shadeDip);
+
+    const lampTopY = -285 + shadeDip, rimY = -145 + shadeDip;
 
     c.save();
-    c.shadowColor = onColorT > 0.3 ? `rgba(28, 150, 62, ${0.22 * onColorT + 0.08})` : 'rgba(20, 28, 45, 0.14)';
-    c.shadowBlur = 48;
-    c.shadowOffsetY = 24;
-    roundRect(c, -tw / 2, -th / 2, tw, th, tr);
-    const trackGrad = c.createLinearGradient(0, -th / 2, 0, th / 2);
-    trackGrad.addColorStop(0, mixColor([206, 210, 218], [32, 184, 72], onColorT));
-    trackGrad.addColorStop(0.55, mixColor([222, 225, 232], [52, 199, 89], onColorT));
-    trackGrad.addColorStop(1, mixColor([231, 234, 240], [66, 214, 102], onColorT));
-    c.fillStyle = trackGrad;
+    c.beginPath(); c.arc(0, rimY + 6, 48, 0, Math.PI * 2);
+    if (lit > 0.02) {
+      c.shadowColor = `rgba(255, 206, 105, ${0.95 * lit})`; c.shadowBlur = 75 * lit;
+      const bg = c.createRadialGradient(0, rimY + 6, 4, 0, rimY + 6, 52);
+      bg.addColorStop(0, '#FFFFFF'); bg.addColorStop(0.45, '#FFE8A3'); bg.addColorStop(1, '#FFAE42');
+      c.fillStyle = bg;
+    } else {
+      const offb = c.createRadialGradient(-10, rimY - 4, 4, 0, rimY + 6, 50);
+      offb.addColorStop(0, '#555A68'); offb.addColorStop(1, '#232630');
+      c.fillStyle = offb;
+    }
     c.fill();
     c.restore();
 
     c.save();
-    roundRect(c, -tw / 2, -th / 2, tw, th, tr);
-    c.clip();
-    c.strokeStyle = 'rgba(0,0,0,0.16)';
-    c.lineWidth = 14;
-    c.shadowColor = 'rgba(0,0,0,0.22)';
-    c.shadowBlur = 22;
-    c.shadowOffsetY = 8;
-    roundRect(c, -tw / 2 - 4, -th / 2 - 4, tw + 8, th + 8, tr + 4);
-    c.stroke();
-    c.restore();
+    const capG = c.createLinearGradient(-34, 0, 34, 0);
+    capG.addColorStop(0, '#8C6B2D'); capG.addColorStop(0.35, '#F2D28B');
+    capG.addColorStop(0.68, '#B88D3E'); capG.addColorStop(1, '#5E441A');
+    roundRect(c, -34, lampTopY - 22, 68, 34, 10); c.fillStyle = capG; c.fill();
 
-    roundRect(c, -tw / 2 + 1, -th / 2 + 1, tw - 2, th - 2, tr - 1);
-    c.strokeStyle = 'rgba(255,255,255,0.68)';
-    c.lineWidth = 2;
-    c.stroke();
-
-    c.save();
-    c.globalAlpha = 0.55 * onColorT;
-    c.fillStyle = '#FFFFFF';
-    roundRect(c, -tw / 2 + 128, -32, 10, 64, 5);
-    c.fill();
-    c.globalAlpha = 0.34 * (1 - onColorT);
-    c.strokeStyle = '#7A808D';
-    c.lineWidth = 9;
     c.beginPath();
-    c.arc(tw / 2 - 134, 0, 27, 0, Math.PI * 2);
-    c.stroke();
+    c.moveTo(-42, lampTopY + 8);
+    c.bezierCurveTo(-115, lampTopY + 12, -162, rimY - 40, -168, rimY);
+    c.lineTo(168, rimY);
+    c.bezierCurveTo(162, rimY - 40, 115, lampTopY + 12, 42, lampTopY + 8);
+    c.closePath();
+    const shG = c.createLinearGradient(-168, 0, 168, 0);
+    shG.addColorStop(0, '#1B1E26'); shG.addColorStop(0.30, '#454A59');
+    shG.addColorStop(0.55, '#2E323D'); shG.addColorStop(1, '#14161D');
+    c.fillStyle = shG; c.fill();
+
+    c.beginPath(); c.ellipse(0, rimY, 168, 18, 0, 0, Math.PI * 2);
+    c.fillStyle = lit > 0.05 ? mixColor([36, 39, 48], [255, 224, 148], lit) : '#242731';
+    c.fill(); c.strokeStyle = 'rgba(255,255,255,0.16)'; c.lineWidth = 2; c.stroke();
     c.restore();
+
+    const cordOriginY = rimY + 46, cordLen = 235 + pullY;
+    const endX = Math.sin(sway) * cordLen, endY = cordOriginY + Math.cos(sway) * cordLen;
+    const ctrlX = Math.sin(sway * 0.55) * cordLen * 0.52, ctrlY = cordOriginY + Math.cos(sway * 0.55) * cordLen * 0.52;
 
     c.save();
-    c.shadowColor = 'rgba(15, 22, 35, 0.24)';
-    c.shadowBlur = 32;
-    c.shadowOffsetY = 14;
-    c.shadowOffsetX = lerp(4, -4, clamp(rawOn));
-    roundRect(c, thumbX, -thumbH / 2, thumbW, thumbH, thumbH / 2);
-    const knGrad = c.createLinearGradient(0, -thumbH / 2, 0, thumbH / 2);
-    knGrad.addColorStop(0, '#FFFFFF');
-    knGrad.addColorStop(0.72, '#F7F8FA');
-    knGrad.addColorStop(1, '#E6E9F0');
-    c.fillStyle = knGrad;
-    c.fill();
-    c.restore();
+    c.beginPath(); c.moveTo(0, cordOriginY); c.quadraticCurveTo(ctrlX, ctrlY, endX, endY);
+    c.strokeStyle = lit > 0.2 ? '#D9B982' : '#7B7E88'; c.lineWidth = 6.5; c.lineCap = 'round'; c.stroke();
+    c.setLineDash([4, 7]); c.strokeStyle = lit > 0.2 ? '#FFF1CC' : '#A9ACB6'; c.lineWidth = 2.2; c.stroke(); c.setLineDash([]);
 
-    c.save();
-    roundRect(c, thumbX + 3, -thumbH / 2 + 3, thumbW - 6, thumbH - 6, (thumbH - 6) / 2);
-    const rim = c.createLinearGradient(0, -thumbH / 2, 0, thumbH / 2);
-    rim.addColorStop(0, 'rgba(255,255,255,0.98)');
-    rim.addColorStop(0.35, 'rgba(255,255,255,0.12)');
-    rim.addColorStop(1, 'rgba(0,0,0,0.06)');
-    c.strokeStyle = rim;
-    c.lineWidth = 3;
-    c.stroke();
+    c.translate(endX, endY); c.rotate(-sway * 1.15);
+    c.shadowColor = lit > 0.2 ? 'rgba(255, 198, 92, 0.45)' : 'rgba(0,0,0,0.65)'; c.shadowBlur = 24; c.shadowOffsetY = 10;
+    const beadW = 40, beadH = 74;
+    const bGrad = c.createLinearGradient(-beadW / 2, 0, beadW / 2, 0);
+    bGrad.addColorStop(0, '#6E5020'); bGrad.addColorStop(0.28, '#FCE4A2');
+    bGrad.addColorStop(0.55, '#CFA049'); bGrad.addColorStop(0.84, '#6A4C1E'); bGrad.addColorStop(1, '#A67C32');
+    roundRect(c, -beadW / 2, -6, beadW, beadH, 20); c.fillStyle = bGrad; c.fill();
+    c.shadowBlur = 0; c.strokeStyle = 'rgba(70, 42, 10, 0.55)'; c.lineWidth = 2.5;
+    c.beginPath(); c.moveTo(-beadW / 2 + 2, 16); c.lineTo(beadW / 2 - 2, 16); c.moveTo(-beadW / 2 + 2, 46); c.lineTo(beadW / 2 - 2, 46); c.stroke();
+    if (!s.mini) drawTouchRipple(c, 0, 32, s.pressP, s.snapDt, 'rgba(255, 220, 128, 0.85)');
     c.restore();
-
-    if (!s.mini && !hasOverride) drawTouchRipple(c, thumbX + thumbW * 0.5, 0, s.pressP, s.snapDt, 'rgba(52,199,89,0.72)');
     c.restore();
   }
 
@@ -283,10 +334,10 @@
   }
 
   function drawCaption(c, s) {
-    const kind = 'apple';
-    const txt = '极简苹果';
+    const kind = 'lamp';
+    const txt = '拉绳台灯';
     const ty = 932;
-    const darkMix = kind === 'sky' ? evalSmoothState(s, 0.14, 0.09) : (false ? 1.0 : 0.0);
+    const darkMix = kind === 'sky' ? evalSmoothState(s, 0.14, 0.09) : (true ? 1.0 : 0.0);
     const isLit = s.curOn;
     c.save();
     c.textBaseline = 'middle';
@@ -340,18 +391,18 @@
     c.restore();
   }
 
-  const CONFIG = {"id": "25-switch-apple", "kind": "apple", "order": "01", "name": "极简苹果开关", "shortTitle": "极简苹果", "enName": "Minimalist Apple", "dark": false, "duration": 2.15, "demoEvents": [{"press": 0.24, "snap": 0.349, "to": 1}, {"press": 0.7, "snap": 0.818, "to": 0}, {"press": 1.17, "snap": 1.286, "to": 1}]};
+  const CONFIG = {"id": "26-switch-lamp", "kind": "lamp", "order": "06", "name": "拉绳台灯开关", "shortTitle": "拉绳台灯", "enName": "Pull-Cord Lamp", "dark": true, "duration": 2.15, "demoEvents": [{"press": 0.305, "snap": 0.469, "to": 1}, {"press": 0.785, "snap": 0.938, "to": 0}, {"press": 1.245, "snap": 1.406, "to": 1}]};
 
   window.SwitchEffect = {
     config: CONFIG,
     render(c, s, rig) {
       const r = rig || { zoom: 1, shakeX: 0, shakeY: 0, rot: 0 };
-      drawBg_apple(c, s);
+      drawBg_lamp(c, s);
       c.save();
       c.translate(CX + r.shakeX, CY + r.shakeY);
       if (r.rot) c.rotate(r.rot);
       c.scale(r.zoom, r.zoom);
-      drawSw_apple(c, s);
+      drawSw_lamp(c, s);
       c.restore();
       drawCaption(c, s);
       if (CONFIG.kind !== 'pixel') {

@@ -1,4 +1,4 @@
-// 夏夏的AI灵感 · 第 25 期《一颗开关的 10 种性格》· 04 液态玻璃开关（Liquid Glass）
+// 夏夏的AI灵感 · 第 26 期《一颗开关的 10 种性格》· 04 液态玻璃开关（Liquid Glass）
 // 纯 HTML5 Canvas 2D 原片同源渲染器，零外部框架与图片依赖，MIT 开源。
 (() => {
   'use strict';
@@ -453,7 +453,7 @@
     c.restore();
   }
 
-  const CONFIG = {"id": "25-switch-glass", "kind": "glass", "order": "04", "name": "液态玻璃开关", "shortTitle": "液态玻璃", "enName": "Liquid Glass", "dark": true, "duration": 2.15, "demoEvents": [{"press": 0.335, "snap": 0.469, "to": 1}, {"press": 0.805, "snap": 0.938, "to": 0}, {"press": 1.275, "snap": 1.406, "to": 1}]};
+  const CONFIG = {"id": "26-switch-glass", "kind": "glass", "order": "04", "name": "液态玻璃开关", "shortTitle": "液态玻璃", "enName": "Liquid Glass", "dark": true, "duration": 2.15, "demoEvents": [{"press": 0.335, "snap": 0.469, "to": 1}, {"press": 0.805, "snap": 0.938, "to": 0}, {"press": 1.275, "snap": 1.406, "to": 1}]};
 
   window.SwitchEffect = {
     config: CONFIG,

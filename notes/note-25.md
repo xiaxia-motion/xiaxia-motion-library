@@ -1,222 +1,211 @@
-# 一颗开关的 10 种性格（10 种开关 UI 动效）· 可交互源码合集
+# VibeCoding 前端动效 8 神器 · 可交互演示与 AI 速查提示词合集
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=25) · [← 返回全库首页](../README.md)
 
-夏夏的AI灵感 · 2026 年 12 月 08 日更新源码。按 25.10 秒原生 4K60 定稿顺序收录全部 **10 款纯 HTML5 Canvas 2D 零依赖可交互开关组件**（极简苹果、果冻弹跳、昼夜穹顶、液态玻璃、金属拨杆、拉绳台灯、粗野积木、像素掌机、机械翻牌、全息赛博），每款均可单独在线试玩与离线下载。
+夏夏的AI灵感 · 2026 年 12 月 04 日视频《用 AI 做的网页不好看？试试这 8 种工具》配套开源互动源码合集。按 70.80 秒原生 4K60 定稿顺序收录全部 **8 款主流开源前端动效神器的交互示范组件**（Motion、Lenis、GSAP、Rive、Spline、Paper Shaders、NumberFlow、Sonner + Vaul），每款均可免下载在线试玩，也可下载离线 ZIP 断网打开。
 
-解压后双击 `index.html` 即可断网运行：默认循环回放原片 128 BPM 三连卡点 60 fps 动作；**直接点击画面开关**或点「自己操作」即可真实按压蓄力、松手回弹（拉绳台灯支持下拉珠链）及触发 128 BPM 三连卡点；点击「开启声音」可听纯浏览器 Web Audio 按 10 种材质分别合成的离线拟音（零外部版权配乐依赖）。
+解压后双击 `index.html` 即可运行：默认回放原片 60 fps 展示画面，**直接在画布上点击、拖拽、滚动滚轮或移动鼠标**即可进入真实互动模式上手体验（不含商用背景配乐，内置纯浏览器 Web Audio 离线微拟音）。
 
-| 顺序 | 组件 | 原片入点 | 可以尝试 |
-| --- | --- | --- | --- |
-| 01 | [极简苹果开关](#effect-25-switch-apple) | 00:01.98 | 点击/按住蓄力微拉伸、高阻尼弹簧往返开合、柔绿环境光随态呼吸 |
-| 02 | [果冻弹跳开关](#effect-25-switch-jelly) | 00:03.54 | 粉桃与薄荷水润果冻撞壁体积守恒压扁、内嵌气泡惯性延迟与水珠飞溅 |
-| 03 | [昼夜穹顶开关](#effect-25-switch-sky) | 00:05.41 | 晴空暖阳/流云夕照/深蓝月夜丝滑切换、层云下沉、繁星垂落与流星划过 |
-| 04 | [液态玻璃开关](#effect-25-switch-glass) | 00:07.29 | 深空极光背景上的逐像素实时光学折射、RGB 彩虹棱镜色散与游走焦散高光 |
-| 05 | [金属拨杆开关](#effect-25-switch-metal) | 00:09.16 | 按住触发卡槽蓄力微颤、铬钢拨杆高速切档高频回振与红色玻璃指示灯浪涌点亮 |
-| 06 | [拉绳台灯开关](#effect-25-switch-lamp) | 00:11.04 | 下拉黄铜珠链拉绳、灯罩物理耦合摆动与全屏暖金光锥/漂浮光尘瞬时开合 |
-| 07 | [粗野积木开关](#effect-25-switch-brutal) | 00:12.91 | 波普网点舞台粗黑硬影条纹积木连击切换、漫画放射速度线与利落对勾弹出 |
-| 08 | [像素掌机开关](#effect-25-switch-pixel) | 00:14.79 | 180×135 低分最近邻放大像素画布、离散量化切档、CRT 扫描线与十字星屑 |
-| 09 | [机械翻牌开关](#effect-25-switch-flap) | 00:16.66 | 机场机械翻页钟风格 3D 透视单向翻滚、金属厚边投影与扫光掠过 ON/OFF 牌面 |
-| 10 | [全息赛博开关](#effect-25-switch-cyber) | 00:18.54 | 六边形能量网格波动、霓虹青/品红倒角核心爆裂同心冲击波与 RGB 色差微裂 |
+| 顺序 | 开源神器 | 交互示范组件 | 直接丢给 AI 对话框的指令词 |
+| :---: | :---: | :--- | :--- |
+| 01 | [Motion](https://motion.dev) | [Motion 弹簧微交互与共享展开](#effect-25-tool-motion) | `用 Motion 给卡片加上物理弹簧微交互与共享布局展开动画` |
+| 02 | [Lenis](https://lenis.darkroom.engineering) | [Lenis 惯性阻尼平滑滚动画廊](#effect-25-tool-lenis) | `接入 Lenis 惯性阻尼平滑滚动，让长图画廊丝滑跟手` |
+| 03 | [GSAP](https://gsap.com) | [GSAP ScrollTrigger 电影时间轴](#effect-25-tool-gsap) | `用 GSAP ScrollTrigger 把滚轮绑定成电影时间轴，驱动文字与画面逐帧联动` |
+| 04 | [Rive](https://rive.app) | [Rive 矢量状态机大眼精灵](#effect-25-tool-rive) | `嵌入 Rive 矢量状态机交互角色，眼睛与表情实时跟随鼠标位置` |
+| 05 | [Spline](https://spline.design) | [Spline 3D 虹彩玻璃环雕塑](#effect-25-tool-spline) | `用 Spline 嵌入可随鼠标实时旋转反光的轻量化 3D 玻璃雕塑` |
+| 06 | [Paper Shaders](https://shaders.paper.design) | [Paper Shaders 丝绸流体着色器](#effect-25-tool-shaders) | `用 Paper Shaders 的 MeshGradient 铺满柔和流动的丝绸着色器背景` |
+| 07 | [NumberFlow](https://number-flow.barvian.me) | [NumberFlow 机械数字滚轮](#effect-25-tool-numberflow) | `用 NumberFlow 让核心金额与增长率像机械滚轮一样逐位丝滑跳动` |
+| 08 | [Sonner + Vaul](https://vaul.emilkowal.ski) | [Sonner 堆叠弹窗 + Vaul 景深抽屉](#effect-25-tool-sonner-vaul) | `用 Sonner 做苹果级堆叠弹窗通知，配 Vaul 拉出带景深缩放的手势抽屉` |
 
-<a id="effect-25-switch-apple"></a>
+<a id="effect-25-tool-motion"></a>
 
-## 01　极简苹果开关（Minimalist Apple）
+## 01　Motion 弹簧微交互与共享展开
 
-[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-switch-apple) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-switch-apple.zip) · [在线读主源码](../source/25-switch-apple.js)
+[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-tool-motion) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-tool-motion.zip) · [在线读主源码](../source/25-tool-motion.js) · [开源项目主页](https://motion.dev)
 
-点击或按住开关感受按压微拉伸与高阻尼翠绿弹簧回弹，按空格键可连续拨动。
+点击任意 4 张卡片体验共享布局弹簧无缝展开，按 1–4 键或按钮可切换高弹性参数。
 
-drawSw_apple() 结合线性叠加弹簧 evalSpringPos() 与按压微拉伸计算胶囊球钮的阻尼回弹、漫反射光晕与立体投影。
+drawCardsScene() 搭配实时阻尼弹簧数值积分，实现任意卡片共享布局无缝展开为全幅画报与动态阻尼曲线示波器。
 
-**原片提示词**
+**直接丢给 AI 的提示词**
 
-温润棚拍白底搭配翠绿胶囊滑轨与浮光纯白球钮，按压微拉伸后以高阻尼弹簧丝滑完成「开 → 关 → 开」三次精准回弹，伴随柔绿漫反射环境光呼吸。
+用 Motion 给卡片加上物理弹簧微交互与共享布局展开动画。暖奶油画报舞台排列四张功能卡片，点击任意卡片后按真实弹簧物理无缝插值展开为全幅画报，伴随实时阻尼波形示波器、参数微浮卡与圆环呼吸。
 
-<a id="effect-25-switch-jelly"></a>
+<a id="effect-25-tool-lenis"></a>
 
-## 02　果冻弹跳开关（Squishy Jelly）
+## 02　Lenis 惯性阻尼平滑滚动画廊
 
-[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-switch-jelly) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-switch-jelly.zip) · [在线读主源码](../source/25-switch-jelly.js)
+[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-tool-lenis) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-tool-lenis.zip) · [在线读主源码](../source/25-tool-lenis.js) · [开源项目主页](https://lenis.darkroom.engineering)
 
-点击或连点开关看粉桃/薄荷水润果冻撞壁压扁、内嵌气泡延迟与水珠飞溅。
+在画面上滚动鼠标滚轮或上下拖拽，直观对比左栏原生阶跃跳格与右栏 Lenis 丝滑惯性长卷。
 
-drawSw_jelly() 通过速度耦合形变与体积守恒挤压模拟果冻球撞击槽壁时的 Q 弹晃动、外框微震与水珠粒子。
+renderSplitGallery() 左栏按 180px 量化模拟原生生硬跳格，右栏用指数衰减 lerp 阻尼计算惯性速度，驱动画廊斜切（skew）与视差位移。
 
-**原片提示词**
+**直接丢给 AI 的提示词**
 
-粉桃与薄荷绿半透水润果冻球在柔光珍珠槽内往返弹射，每次撞击左右槽壁均触发真实体积守恒压扁、内嵌气泡惯性延迟、水珠飞溅与外壳微震回弹。
+接入 Lenis 惯性阻尼平滑滚动，让长图画廊丝滑跟手。暗黑分屏左侧展示原生滚轮的生硬跳格，右侧展示 Lenis 惯性阻尼摄影长卷画廊，随滚动速度产生细腻斜切形变、画面视差与顶部 LERP 实时读数。
 
-<a id="effect-25-switch-sky"></a>
+<a id="effect-25-tool-gsap"></a>
 
-## 03　昼夜穹顶开关（Day / Night Sky）
+## 03　GSAP ScrollTrigger 电影时间轴
 
-[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-switch-sky) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-switch-sky.zip) · [在线读主源码](../source/25-switch-sky.js)
+[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-tool-gsap) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-tool-gsap.zip) · [在线读主源码](../source/25-tool-gsap.js) · [开源项目主页](https://gsap.com)
 
-点击切换晴空暖阳与深蓝月夜，看层云下沉、繁星垂落、陨石坑滚入与流星划过。
+滚动鼠标滚轮或左右拖拽画布，像剪辑软件一样逐帧推拉快门旋转与 SCROLL/CINEMA 解构排版。
 
-drawBg_sky() 与 drawSw_sky() 联动平滑昼夜状态，在胶囊内微缩渲染层云、日出暖辉、繁星、月球陨石坑与夜空流星。
+renderTimeline() 把归一化的滚动进度 p（0..1）同时映射至顶部刻度游标、六叶荧光绿快门缩放旋转与 SCROLL / CINEMA 双向解构位移。
 
-**原片提示词**
+**直接丢给 AI 的提示词**
 
-胶囊框内微缩整片天空与星河：随鼓点极速在晴空暖阳、流云夕照与深蓝月夜之间反复切换，日落层云下沉、繁星垂落、月球陨石坑滚入，终拍一道流星划过夜空。
+用 GSAP ScrollTrigger 把滚轮绑定成电影时间轴，驱动文字与画面逐帧联动。暗黑舞台顶部配荧光绿 SCRUB 进度与帧号标尺，滚轮前推或回拉时中央六叶机械快门同步缩放旋转，SCROLL 与 CINEMA 巨幕排版双向错位展开。
 
-<a id="effect-25-switch-glass"></a>
+<a id="effect-25-tool-rive"></a>
 
-## 04　液态玻璃开关（Liquid Glass）
+## 04　Rive 矢量状态机大眼精灵
 
-[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-switch-glass) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-switch-glass.zip) · [在线读主源码](../source/25-switch-glass.js)
+[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-tool-rive) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-tool-rive.zip) · [在线读主源码](../source/25-tool-rive.js) · [开源项目主页](https://rive.app)
 
-点击拨动水晶透镜胶囊，观察逐像素实时光学折射扭曲底图与彩虹色散高光。
+移动鼠标让大眼精灵实时转头追焦，点击画面触发果冻弹跳并切换 TRACK / HAPPY / FOCUS 表情。
 
-renderGlassBackdropTo() + drawSw_glass() 用圆角矩形有向距离场 sdRoundedBox() 与双线性采样实现逐像素真实透镜折射与 RGB 色散。
+renderBot() 依据指针向量实时计算眼球与天线二阶偏移，以平滑权重混溶 TRACK / HAPPY / FOCUS 三组矢量表情并叠加阻尼果冻形变。
 
-**原片提示词**
+**直接丢给 AI 的提示词**
 
-深空极光条纹与「LIQUID」背景之上，逐像素真实光学折射＋彩虹棱镜色散的液态玻璃胶囊随开关拨动实时扭曲底图、游走焦散高光，质感通透如真实水晶透镜。
+嵌入 Rive 矢量状态机交互角色，眼睛与表情实时跟随鼠标位置。淡蓝画布中央悬浮圆润大眼矢量机器人，眼珠、面庞与顶部红球天线随光标平滑追焦，点击触发果冻弹跳并在 TRACK 眼球追踪、HAPPY 愉悦响应与 FOCUS 惊喜聚焦之间丝滑切换。
 
-<a id="effect-25-switch-metal"></a>
+<a id="effect-25-tool-spline"></a>
 
-## 05　金属拨杆开关（CNC Brushed Metal）
+## 05　Spline 3D 虹彩玻璃环雕塑
 
-[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-switch-metal) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-switch-metal.zip) · [在线读主源码](../source/25-switch-metal.js)
+[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-tool-spline) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-tool-spline.zip) · [在线读主源码](../source/25-tool-spline.js) · [开源项目主页](https://spline.design)
 
-按住感受卡槽蓄力微颤，松手听 CNC 铬钢拨杆清脆切换并点亮红灯。
+按住画布任意方向 360° 惯性拖拽旋转 3D 雕塑，滚动鼠标滚轮可缩放景深。
 
-metalCanvas 程序烘焙阳极氧化拉丝铝纹理，drawSw_metal() 绘制四角十字螺钉、六角螺母、拨杆高频回振与红色玻璃指示灯。
+renderTorus() 以参数化三维扭转圆环网格 + 背面剔除 + 画家深度排序 + 双光源镜面高光实现纯浏览器零依赖 60 fps 3D 玻璃雕塑。
 
-**原片提示词**
+**直接丢给 AI 的提示词**
 
-拉丝阳极氧化铝面板配四角十字螺钉、六角螺母与精密车削铬钢拨杆；拨动前先做卡槽蓄力微颤，随后清脆切向另一侧并高频回振，右侧红色玻璃指示灯同步浪涌点亮。
+用 Spline 嵌入可随鼠标实时旋转反光的轻量化 3D 玻璃雕塑。丝绒暗房中央悬浮一颗扭转虹彩玻璃圆环，随鼠标 360° 惯性拖拽实时呈现双光源镜面高光与色相流动，顶部同步显示 ORBIT 经纬角与缩放读数。
 
-<a id="effect-25-switch-lamp"></a>
+<a id="effect-25-tool-shaders"></a>
 
-## 06　拉绳台灯开关（Pull-Cord Lamp）
+## 06　Paper Shaders 丝绸流体着色器
 
-[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-switch-lamp) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-switch-lamp.zip) · [在线读主源码](../source/25-switch-lamp.js)
+[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-tool-shaders) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-tool-shaders.zip) · [在线读主源码](../source/25-tool-shaders.js) · [开源项目主页](https://shaders.paper.design)
 
-向下拖拽或点击拉动黄铜珠链拉绳，松手看灯罩耦合轻摆并瞬间爆开暖金光锥。
+点击画布中「极光靛青 / 熔岩落日 / 深海极光」丝滑融色，移动鼠标牵引光团与流体丝线。
 
-computeLampMotion() 耦合计算珠链伸长、灯罩沉降与阻尼单摆倾角，联动 drawBg_lamp() 同步倾斜全屏暖金光锥。
+renderSilk() 使用滤色叠加（screen）多光团径向流场与受指针引力弯曲的正弦等高丝线，并按连续 RGB 插值实现零硬闪三色系融变。
 
-**原片提示词**
+**直接丢给 AI 的提示词**
 
-暗调房间内哑光黑穹顶吊灯配黄铜珠链拉绳与实心车削拉坠；每次下拉拉绳都会带动灯罩物理耦合轻摆，全屏随之爆开暖金光锥与漂浮光尘，复拉秒灭再瞬间重燃。
+用 Paper Shaders 的 MeshGradient 铺满柔和流动的丝绸着色器背景。满屏多光团滤色融成柔和丝绸流光并叠加七条流动等高丝线，底部三枚色系胶囊（极光靛青、熔岩落日、深海极光）支持连续 RGB 丝滑融色切换。
 
-<a id="effect-25-switch-brutal"></a>
+<a id="effect-25-tool-numberflow"></a>
 
-## 07　粗野积木开关（Neo-Brutalist Pop）
+## 07　NumberFlow 机械数字滚轮
 
-[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-switch-brutal) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-switch-brutal.zip) · [在线读主源码](../source/25-switch-brutal.js)
+[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-tool-numberflow) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-tool-numberflow.zip) · [在线读主源码](../source/25-tool-numberflow.js) · [开源项目主页](https://number-flow.barvian.me)
 
-快速连点触发硬核漫画震屏、放射速度线与粗黑硬影积木切换！
+点击画面数字或下方按钮，体验 7 位独立裁切机械滚轮跳数、数位平滑伸展与趋势线联动。
 
-drawBg_brutal() 与 drawSw_brutal() 组合波普半调网点、斜纹滑块、粗黑硬偏移投影与落位放射速度线。
+drawDrumsScene() 为每位数字建立独立裁切视口与连续滚轮相位，配合动态位宽插值与上下柔边遮罩实现零闪烁机械跳数器。
 
-**原片提示词**
+**直接丢给 AI 的提示词**
 
-电光黄与薄荷绿波普网点舞台上，粗黑描边硬阴影紫色条纹方块以 8 分音符极速连击往返切换，方钮落位瞬间炸开黑白漫画放射速度线并亮出利落对勾。
+用 NumberFlow 让核心金额与增长率像机械滚轮一样逐位丝滑跳动。瑞士网格白底中央呈献 7 位独立裁切机械滚筒，金额递增时高位稳重、低位灵动滚动，位数与逗号宽度平滑伸展，联动绿色增长率胶囊与实时趋势曲线。
 
-<a id="effect-25-switch-pixel"></a>
+<a id="effect-25-tool-sonner-vaul"></a>
 
-## 08　像素掌机开关（8-Bit Handheld）
+## 08　Sonner 堆叠弹窗 + Vaul 景深抽屉
 
-[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-switch-pixel) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-switch-pixel.zip) · [在线读主源码](../source/25-switch-pixel.js)
+[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-tool-sonner-vaul) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-tool-sonner-vaul.zip) · [在线读主源码](../source/25-tool-sonner-vaul.js) · [开源项目主页](https://vaul.emilkowal.ski)
 
-点击切档体验低分锐利像素步进、CRT 扫描线、十字星屑与 8-bit 脉冲音！
+点击「弹出 Sonner 通知」并悬停右下角通知堆自动扇形展开；点击或上下拖拽拉出 Vaul 景深抽屉。
 
-drawSwitchPixelCore() 在 180×135 离屏像素缓冲上离散量化绘帧，再经关闭抗锯齿最近邻放大至 1440×1080 并叠加 CRT 扫描线。
+renderComposite() 先在离屏画布渲染主页与弹簧堆叠 Sonner 通知卡，再于 Vaul 抽屉拉出时对整页执行缩放与圆角裁切呈现原生景深层次。
 
-**原片提示词**
+**直接丢给 AI 的提示词**
 
-低分锐利像素画布叠加 CRT 扫描线，复古翡翠绿与酒红配色按离散量化步进咔哒切档，落位闪烁像素十字星屑与掌机边框指示灯。
-
-<a id="effect-25-switch-flap"></a>
-
-## 09　机械翻牌开关（Split-Flap Display）
-
-[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-switch-flap) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-switch-flap.zip) · [在线读主源码](../source/25-switch-flap.js)
-
-点击或连点看炭黑金属框内黄铜转轴驱动 3D 透视单向翻牌（OFF ⇄ ON）。
-
-drawSw_flap() 用针孔透视投影 proj() 计算翻转牌面四角坐标、立体厚边与高光扫面，正背面无缝切换深灰 OFF 与朱红 ON。
-
-**原片提示词**
-
-机场机械翻页钟风格的炭黑金属机框与黄铜转轴，在鼓点留白段连续完成三次 3D 透视单向翻滚，金属亮片与高光扫过朱红「ON」与深灰「OFF」牌面。
-
-<a id="effect-25-switch-cyber"></a>
-
-## 10　全息赛博开关（Holographic Cyber）
-
-[在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=25-switch-cyber) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/25-switch-cyber.zip) · [在线读主源码](../source/25-switch-cyber.js)
-
-点击引爆六边形能量网格同心冲击波、RGB 色差微裂与双层反向光环！
-
-drawHexGrid() + drawSw_cyber() 驱动六边形网格涟漪、倒角能量核心、双层反向旋转全息环、放射射线与 RGB 三通道色差微裂。
-
-**原片提示词**
-
-六边形能量网格背景中，霓虹青与品红倒角核心随重拍双次爆裂出同心冲击波、RGB 色差微裂、双层反向旋转光环与放射能量射线。
+用 Sonner 做苹果级堆叠弹窗通知，配 Vaul 拉出带景深缩放的手势抽屉。极简家居摄影主页右下角逐条弹簧入场并层叠推挤通知卡片（悬停扇形展开），拉出底部手势抽屉时整张网页背景自动圆角缩远并压暗，复刻原生 iOS 景深手感。
 
 ---
 
-## 全片完整制作提示词
+## 全片完整制作提示词与 8 神器速查表
 
 <details>
-<summary>点击展开《一颗开关的 10 种性格》原片完整提示词（含片头、10 颗开关、物理转场与十格展墙片尾）</summary>
+<summary>点击展开《用 AI 做的网页不好看？试试这 8 种工具》完整制作提示词</summary>
 
 ```text
-VibeCoding审美提升｜一颗开关的 10 种性格（10 种开关 UI 动效）
+《用 AI 做的网页不好看？试试这 8 种工具（VibeCoding 前端动效 8 神器）》完整制作提示词与复现说明
+定稿日期：2026-12-01
 
-片头
-纯白画廊底面上居中悬停一颗黑白高对比双字开关（黑底落于「开」侧），在无配乐的纯粹干声机械拨动声中左右加速摇摆三次（幅度逐次拉满），第三次蓄力回弹瞬间以甩鞭形变直接卡入 128 BPM 主歌第一拍重鼓，无痕变为第 01 号极简苹果开关。
+一、成片技术规格（原生 4K60 正式定稿）
+- 分辨率与帧率：3840 × 2880（4:3），60/1（60 fps），共 4248 帧，时长 70.8 秒
+- 编码与色彩：H.264 High Level 5.2，yuv420p，BT.709（bt709 / tv）
+- 码率控制：平均总码率 9.299 Mbps，1 秒滑动峰值码率 29.483 Mbps（均 <= 40 Mbps）
+- 音频规格：48 kHz 双声道 AAC 256 kbps，全片 0 解码错误
+- 封面规格：白底简约封面 A（光学字形墨迹居中），4:3（1920 × 1440）与 3:4（1440 × 1920）双比例确定性 Canvas2D 渲染
 
-正文（10 颗开关随 128 BPM 鼓点反复开合卡点）
-01　极简苹果（Minimalist Apple）
-温润棚拍白底搭配翠绿胶囊滑轨与浮光纯白球钮，按压微拉伸后以高阻尼弹簧丝滑完成「开 → 关 → 开」三次精准回弹，伴随柔绿漫反射环境光呼吸。
+二、8 款 S1 核实开源神器与 AI 对话框速查指令词
+1. Motion（motion.dev）：「用 Motion 给卡片加上物理弹簧微交互与共享布局展开动画」
+2. Lenis（lenis.darkroom.engineering）：「接入 Lenis 惯性阻尼平滑滚动，让长图画廊丝滑跟手」
+3. GSAP（gsap.com）：「用 GSAP ScrollTrigger 把滚轮绑定成电影时间轴，驱动文字与画面逐帧联动」
+4. Rive（rive.app）：「嵌入 Rive 矢量状态机交互角色，眼睛与表情实时跟随鼠标位置」
+5. Spline（spline.design）：「用 Spline 嵌入可随鼠标实时旋转反光的轻量化 3D 玻璃雕塑」
+6. Paper Shaders（shaders.paper.design）：「用 Paper Shaders 的 MeshGradient 铺满柔和流动的丝绸着色器背景」
+7. NumberFlow（number-flow.barvian.me）：「用 NumberFlow 让核心金额与增长率像机械滚轮一样逐位丝滑跳动」
+8. Sonner + Vaul（sonner.emilkowal.ski / vaul.emilkowal.ski）：「用 Sonner 做苹果级堆叠弹窗通知，配 Vaul 拉出带景深缩放的手势抽屉」
 
-02　果冻弹跳（Squishy Jelly）
-粉桃与薄荷绿半透水润果冻球在柔光珍珠槽内往返弹射，每次撞击左右槽壁均触发真实体积守恒压扁、内嵌气泡惯性延迟、水珠飞溅与外壳微震回弹。
+三、视觉导演结构与 8 处插件专属物理转场
+- 核心母题：顶部极简 AI 悬浮输入框（y=24..90，不遮主体、不堆进度槽）贯通全片，每敲入一个开源工具名称按下回车，100% 满屏切换至该工具对应的独立高质感艺术剧场。
+- 全片 10 段时间轴（单位秒）：
+  - intro（0.000–11.015s）：干巴巴静态网页毛坯 → 划掉手写代码 → 敲词回车，输入框飞升归顶＋奶油圆幕展开
+  - 01 Motion（11.015–16.82s）：暖奶油杂志画报弹性卡片无缝展开＋光标点击示波呼吸
+  - 02 Lenis（16.82–23.905s）：竖向惯性推屏转场 → 三幅定制建筑/火山/器物画廊摄影丝滑长卷
+  - 03 GSAP（23.905–30.23s）：12° 电影斜切转场 → 暗黑荧光绿滚轮时间轴逐帧解构排版
+  - 04 Rive（30.23–36.005s）：中心快门圆弧绽放转场 → 满屏矢量大眼精灵眼珠追踪＋连续果冻回弹换表情
+  - 05 Spline（36.005–41.97s）：左右双开暗房幕门转场 → 丝绒暗房 3D 虹彩玻璃圆环实时转动
+  - 06 Paper Shaders（41.97–48.425s）：中心丝绸径向流光绽放转场 → 满屏连续 RGB 融色流动着色器与实时色带滑块
+  - 07 NumberFlow（48.425–54.97s）：6 列机械滚轮阶梯翻页转场 → 瑞士白底 7 位独立裁切机械滚筒连续跳数
+  - 08 Sonner + Vaul（54.97–61.615s）：iOS 景深退后＋整页上浮转场 → 真实摄影主页弹簧堆叠通知＋平滑收拢景深手势抽屉
+  - outro（61.615–70.8s）：终端面板滑升转场 → 2×4 开源工具 AI 输入框指令墙与柔和焦点扫卡
+- 底部字幕：全片无标点符号，单行居中胶囊，严禁与顶部输入框及核心视觉主体互压。
 
-03　昼夜穹顶（Day / Night Sky）
-胶囊框内微缩整片天空与星河：随鼓点极速在晴空暖阳、流云夕照与深蓝月夜之间反复切换，日落层云下沉、繁星垂落、月球陨石坑滚入，终拍一道流星划过夜空。
+四、完整口播文案（VoxCPM2 v3 本人干脆口播 · 10 段）
+写网页时，AI 默认给你的永远是一张干巴巴的静态页面。其实你不用自己写一句动画代码，只要在对话框里把这八个开源神器的名字丢给 AI，页面当场就活了。
 
-04　液态玻璃（Liquid Glass）
-深空极光条纹与「LIQUID」背景之上，逐像素真实光学折射＋彩虹棱镜色散的液态玻璃胶囊随开关拨动实时扭曲底图、游走焦散高光，质感通透如真实水晶透镜。
+第一个，Motion。做弹簧微交互和卡片无缝展开，手感一下就像原生应用。
+第二个，Lenis。接管页面滚轮，彻底消灭原生滚动的生硬卡顿，长图画廊瞬间丝滑。
+第三个，GSAP。把滚轮变成电影时间轴，滚到哪一帧，字和画面就跟到哪一帧。
+第四个，Rive。不用贴死板动图，直接塞进会跟着鼠标转眼睛的矢量交互角色。
+第五个，Spline。不用啃复杂三维代码，直接嵌入就能在网页里实时转动的立体雕塑。
+第六个，Paper Shaders。零负担跑出丝绸流动的着色器背景，整个网站质感瞬间翻倍。
+第七个，NumberFlow。专门治干瘪的静态数字，金额和增长率像机械滚轮一样跳出来。
+第八个，Sonner 配 Vaul。一个负责苹果级堆叠弹窗，一个拉出带景深缩放的手势抽屉。
 
-05　金属拨杆（CNC Brushed Metal）
-拉丝阳极氧化铝面板配四角十字螺钉、六角螺母与精密车削铬钢拨杆；拨动前先做卡槽蓄力微颤，随后清脆切向另一侧并高频回振，右侧红色玻璃指示灯同步浪涌点亮。
+八个全是主流开源现成轮子。下次让 AI 写前端，别再只说做得高级点，直接把名字敲进输入框。
 
-06　拉绳台灯（Pull-Cord Lamp）
-暗调房间内哑光黑穹顶吊灯配黄铜珠链拉绳与实心车削拉坠；每次下拉拉绳都会带动灯罩物理耦合轻摆，全屏随之爆开暖金光锥与漂浮光尘，复拉秒灭再瞬间重燃。
+五、声音设计
+- 主人声：清晰干脆口播配音（10 段分段同步）
+- 背景音乐：轻快现代清爽节奏（开源互动包内改为零版权 Web Audio 离线 UI 微拟音）
+- 操作与转场音效：46 处精准数字键击、鼠标、旋钮、确认与物理转场短音效，按分段时间轴动态锚定。
 
-07　粗野积木（Neo-Brutalist Pop）
-电光黄与薄荷绿波普网点舞台上，粗黑描边硬阴影紫色条纹方块以 8 分音符极速连击往返切换，方钮落位瞬间炸开黑白漫画放射速度线并亮出利落对勾。
-
-08　像素掌机（8-Bit Handheld）
-低分锐利像素画布叠加 CRT 扫描线，复古翡翠绿与酒红配色按离散量化步进咔哒切档，落位闪烁像素十字星屑与掌机边框指示灯。
-
-09　机械翻牌（Split-Flap Display）
-机场机械翻页钟风格的炭黑金属机框与黄铜转轴，在鼓点留白段连续完成三次 3D 透视单向翻滚，金属亮片与高光扫过朱红「ON」与深灰「OFF」牌面。
-
-10　全息赛博（Holographic Cyber）
-六边形能量网格背景中，霓虹青与品红倒角核心随重拍双次爆裂出同心冲击波、RGB 色差微裂、双层反向旋转光环与放射能量射线。
-
-物理转场与节奏编排
-全片 25.10 秒（1,506 帧，v8b 整拍丝滑定稿）严格锁定 128.00 BPM 整拍网格，10 颗开关全员采用 1 小节（1.875 秒）标准节拍槽位、消除中段半拍停顿与转场碰撞；相邻开关分别以丝滑着色器液态扫过（去回滑单程过渡）、3D 翻转、重力升降、硬光砸落与高速甩镜无缝衔接，果冻撞壁柔压起手、昼夜穹顶暮色渐隐过渡自然丝滑。
-
-片尾
-10 号全息赛博开关平滑回拉入位，整面 2×5 十格实时开关展墙于深空舞台铺开，伴随不断乐的 16 分音符律动依次完成十连多米诺瀑布拨动；展墙柔隐退入曜石暗台后，极简落款开关卡准反拍清脆点亮「夏夏的AI灵感」与磨砂玻璃开源仓库胶囊「xiaxia-motion-library」，背景音乐持续律动至片尾自然收尾。
-
-声音与封面
-背景音乐采用 128 BPM Funk / Bass-House 强律动原曲（全程不断乐，仅片尾最后 170ms 做防爆音柔收），叠加逐帧零偏移对齐的实录多材质开／关双音色机械微动拟音（右偏脆亮开声＋左偏沉稳关声），母带响度 −14.3 LUFS、真峰值 −2.1 dBFS 无削波；双比例封面采用暖白美术纸极简海报构图，居中大字「10 种开关 UI」配静谧暖光吊灯与自然垂落黄铜拉绳。
+六、定稿封面设计规范（白底简约封面 A）
+- 背景：纯净极简白底（#FFFFFF）
+- 顶部微标：浅灰圆角胶囊「VibeCoding · 网页优化」
+- 主标题两行（思源黑体 Heavy，按真实可见字形墨迹外框光学绝对居中，消除全角问号视觉偏左）：
+  - 第一行：「用 AI 做的网页不好看？」
+  - 第二行：「试试这 8 种工具」（「8 种工具」底衬高饱和荧光绿 #C6F135 高亮杠）
+- 主体图形：纯白细黑边悬浮 AI 对话框胶囊，内置 Motion / Lenis / GSAP / Spline / +4 标签、荧光绿圆形发送箭头按钮与黑色点击光标
+- 底部小字：「开源免费 · 直接把名字丢进 AI 对话框」
 ```
 
 </details>
 
 ---
 
-## 许可
+## 许可与说明
 
-- 全部 10 组原创 Canvas 2D 开关渲染、弹簧物理与 Web Audio 材质拟音源码采用 [MIT 许可](../LICENSE)，零外部图片/字体/第三方库依赖，可自由二创与商用。
+- 本期 8 组交互示范原创代码采用 [MIT 许可](../LICENSE)，字体 `Outfit-Bold.ttf` 随包附 SIL OFL 1.1 许可（`assets/Outfit-OFL.txt`），3 张建筑/器物画廊示范图均为原创定制摄影底材。
+- 各开源项目均归各自作者与社区所有，请通过上表主页链接查看其官方文档与安装方式。

@@ -1,15 +1,15 @@
 # 夏夏的AI灵感 · 动效源码库
 
-收录 **25 期视频主题、228 组独立动效**（其中 **131 组支持鼠标 / 键盘 / 触屏真实交互**）。全部开源、零后端依赖、MIT 协议可自由二创。
+收录 **26 期视频主题、236 组独立动效**（其中 **139 组支持鼠标 / 键盘 / 触屏真实交互**）。全部开源、零后端依赖、MIT 协议可自由二创。
 
 > ### ✨ 推荐方式：免下载直接在线试玩（手机 / 电脑即开即玩）
 > **👉 [打开「夏夏动效在线展馆」](https://xiaxia-motion.github.io/xiaxia-motion-library/)**
 >
 > 在线看实时效果、直接动手点按试玩、**一键复制原片中文提示词**、一键下载任意单组源码 ZIP。
 
-> ### 🔥 本期最新更新（第 25 期 · 12-08）
-> **[一颗开关的 10 种性格](notes/note-25.md)** — 极简苹果、果冻、昼夜、液态玻璃、金属、拉绳台灯、粗野、像素、翻牌与赛博 10 款可手玩开关
-> [立刻在线试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=25) · [查看本期全部源码与提示词](notes/note-25.md)
+> ### 🔥 本期最新更新（第 26 期 · 12-08）
+> **[一颗开关的 10 种性格](notes/note-26.md)** — 极简苹果、果冻、昼夜、液态玻璃、金属、拉绳台灯、粗野、像素、翻牌与赛博 10 款可手玩开关
+> [立刻在线试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=26) · [查看本期全部源码与提示词](notes/note-26.md)
 
 ---
 
@@ -21,11 +21,12 @@
 
 ---
 
-## 全部 25 期目录（最新一期置顶）
+## 全部 26 期目录（最新一期置顶）
 
 | 期数 | 日期 | 视频主题与亮点 | 数量与交互 | 快捷入口 |
 | :---: | :---: | :--- | :---: | :---: |
-| 第 25 期 | 12-08 | [**一颗开关的 10 种性格**](notes/note-25.md)<br><sub>极简苹果、果冻、昼夜、液态玻璃、金属、拉绳台灯、粗野、像素、翻牌与赛博 10 款可手玩开关</sub> | 10 组（含 10 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=25) · [源码目录](notes/note-25.md) |
+| 第 26 期 | 12-08 | [**一颗开关的 10 种性格**](notes/note-26.md)<br><sub>极简苹果、果冻、昼夜、液态玻璃、金属、拉绳台灯、粗野、像素、翻牌与赛博 10 款可手玩开关</sub> | 10 组（含 10 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=26) · [源码目录](notes/note-26.md) |
+| 第 25 期 | 12-04 | [**VibeCoding 前端动效 8 神器**](notes/note-25.md)<br><sub>Motion、Lenis、GSAP、Rive、Spline、Paper Shaders、NumberFlow、Sonner+Vaul 8 款开源动效交互示范与 AI 指令词</sub> | 8 组（含 8 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=25) · [源码目录](notes/note-25.md) |
 | 第 24 期 | 11-30 | [**纯代码像素打斗 · 月影霜镰**](notes/note-24.md)<br><sub>35.5 秒全片浏览器逐像素实时渲染引擎 + 视频制作全部提示词</sub> | 1 组（含 1 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=24) · [源码目录](notes/note-24.md) |
 | 第 23 期 | 11-30 | [**6 种卡片 UI 动效**](notes/note-23.md)<br><sub>弧形画廊、3D 环形、聚光轮播、堆叠换卡、液态玻璃与科技扫描</sub> | 6 组（含 6 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=23) · [源码目录](notes/note-23.md) |
 | 第 22 期 | 11-27 | [**5 种创意键盘 UI**](notes/note-22.md)<br><sub>打字机、小猫拍键、字母花园、旋律与激光键盘</sub> | 5 组（含 5 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=22) · [源码目录](notes/note-22.md) |
@@ -55,9 +56,9 @@
 
 ## 仓库目录说明
 
-- [`notes/`](notes/)：全部 25 期中文说明页、每组原片提示词与下载入口
-- [`zips/`](zips/)：全部 228 组开箱即用独立离线源码 ZIP 包
-- [`source/`](source/)：全部 228 组核心源码文件（可直接在线浏览代码）
+- [`notes/`](notes/)：全部 26 期中文说明页、每组原片提示词与下载入口
+- [`zips/`](zips/)：全部 236 组开箱即用独立离线源码 ZIP 包
+- [`source/`](source/)：全部 236 组核心源码文件（可直接在线浏览代码）
 - [`TECHNICAL.md`](TECHNICAL.md)：运行环境、时间线控制与技术栈说明
 - [`catalog.json`](catalog.json)：机器可读完整目录索引
 - [`LICENSE`](LICENSE)：原创代码 MIT 开源许可

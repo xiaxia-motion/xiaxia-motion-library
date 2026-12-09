@@ -1,4 +1,4 @@
-// 夏夏的AI灵感 · 第 25 期《一颗开关的 10 种性格》· 05 金属拨杆开关（CNC Brushed Metal）
+// 夏夏的AI灵感 · 第 26 期《一颗开关的 10 种性格》· 05 金属拨杆开关（CNC Brushed Metal）
 // 纯 HTML5 Canvas 2D 原片同源渲染器，零外部框架与图片依赖，MIT 开源。
 (() => {
   'use strict';
@@ -414,7 +414,7 @@
     c.restore();
   }
 
-  const CONFIG = {"id": "25-switch-metal", "kind": "metal", "order": "05", "name": "金属拨杆开关", "shortTitle": "金属拨杆", "enName": "CNC Brushed Metal", "dark": true, "duration": 2.15, "demoEvents": [{"press": 0.33, "snap": 0.469, "to": 1}, {"press": 0.8, "snap": 0.938, "to": 0}, {"press": 1.27, "snap": 1.406, "to": 1}]};
+  const CONFIG = {"id": "26-switch-metal", "kind": "metal", "order": "05", "name": "金属拨杆开关", "shortTitle": "金属拨杆", "enName": "CNC Brushed Metal", "dark": true, "duration": 2.15, "demoEvents": [{"press": 0.33, "snap": 0.469, "to": 1}, {"press": 0.8, "snap": 0.938, "to": 0}, {"press": 1.27, "snap": 1.406, "to": 1}]};
 
   window.SwitchEffect = {
     config: CONFIG,
