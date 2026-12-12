@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>横向抽拉卡片 · 墨晶 UI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#030405;color:#f6f7f7;font:15px/1.4 "Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;display:grid;place-items:center;min-height:100svh}
+main{width:min(94vw,870px);padding:16px 0}
+header{display:flex;align-items:center;gap:16px;margin:0 3% 12px;border-bottom:1px solid #ffffff20;padding-bottom:18px}
+h1{font-size:clamp(18px,3vw,25px);margin:0;font-weight:550;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+header:before{content:"";display:block;width:10px;height:10px;border-radius:50%;background:#82fabb;box-shadow:0 0 17px #64f79daf}
+output{margin-left:auto;color:#a1afaa;font-variant-numeric:tabular-nums;font-size:14px;white-space:nowrap}
+ink-deck{height:clamp(255px,min(50vw,73vh),438px)}
+@media(max-width:480px){header{gap:9px}output{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+  <header><h1>项目文档</h1><output aria-live="polite"></output></header>
+  <ink-deck></ink-deck>
+</main>
+<script src="kit/deck.js"></script>
+<script>
+  // 接入自己的页面时，只需要上面的组件脚本和下方的初始化。
+  const deck=document.querySelector('ink-deck');
+  const items=[
+    ['用户调研',100,3],['竞品分析',95,2],['产品规划',80,4],['项目文档',87,4],
+    ['需求评审',75,5],['交互流程',68,3],['视觉规范',57,2],['组件开发',45,6],
+    ['接口联调',38,3],['性能测试',26,3],['产品验收',12,4],['项目复盘',0,5]
+  ].map(([title,progress,members])=>({title,meta:'2026 · Q4',progress,members}));
+  function display(item){
+    document.querySelector('h1').textContent=item.title;
+    document.querySelector('output').textContent=item.members+' 人协作　·　'+item.progress+'% 完成';
+  }
+  deck.addEventListener('deck-change',e=>display(e.detail.item));
+  deck.setItems(items,3);
+  display(items[3]);
+  deck.open();
+</script>
+</body>
+</html>

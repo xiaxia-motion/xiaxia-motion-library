@@ -1,0 +1,48 @@
+/* 共用墨晶材质。将 .ink 加在界面外层即可。 */
+.ink{--bg:#050607;--paper:#f5f6f8;--muted:#a3a7ad;--mint:#98f7c4;--red:#ff8889;--line:#ffffff21;--edge:linear-gradient(124deg,#ffffff72,#ffffff27 21%,#ffffff16 43%,#ffffff2b 82%,#ffffff68);--face:linear-gradient(124deg,#ffffff0b,#ffffff01 36%,#ffffff04),#121416;color:var(--paper);font:14px/1.5 "Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;color-scheme:dark;-webkit-font-smoothing:antialiased}
+.ink *,.ink *:before,.ink *:after{box-sizing:border-box}
+.ink :is(button,input,select,textarea){font:inherit;letter-spacing:inherit;color:inherit}
+.ink button{border:none;cursor:pointer;padding:0;background:none;white-space:nowrap;-webkit-tap-highlight-color:transparent;transition:filter .17s,background-color .17s,color .17s,scale .17s}
+.ink button:hover{filter:brightness(1.22);color:white}
+.ink button:active{scale:.97}
+.ink button:disabled{cursor:default;opacity:.5}
+.ink :focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+.ink h1,.ink h2,.ink h3,.ink p{margin:0}
+.ink svg{display:block;flex:none}
+.ink .ink-glass,.ink .ink-btn,.ink .ink-tabs,.ink .orb,.ink .ink-tool.tinted{position:relative;background:var(--face);box-shadow:inset 0 0 8px #ffffff05,0 6px 12px #0002;border-radius:var(--r,18px)}
+.ink :is(.ink-glass,.ink-btn,.ink-tabs,.orb,.ink-tool.tinted):before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:var(--edge);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.ink .ink-btn,.ink .ink-tool,.ink .orb{display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.ink .ink-tool{width:32px;height:32px;flex:none;border-radius:50%;color:inherit}
+.ink .ink-tool:hover{background-color:#ffffff12}
+.ink .ink-btn{--r:30px;--face:linear-gradient(148deg,#ffffff1a,#ffffff05 50%,#ffffff15),#0a0b0c;min-height:34px;padding:0 14px;font-size:13px;font-weight:500}
+.ink .ink-btn.primary{--face:linear-gradient(120deg,#a7ffd8,#69f99d);color:#071c10;box-shadow:inset 0 1px 2px #ffffff96,0 3px 19px #65ffa71a}
+.ink .ink-btn.primary:hover{color:#011b0a;filter:brightness(1.06)}
+.ink .ink-btn.green{--face:linear-gradient(136deg,#04482c,#041912);--edge:linear-gradient(110deg,#84f6bf93,#20764955,#87f8bd63)}
+.ink .ink-tabs{--r:24px;--face:linear-gradient(135deg,#ffffff0b,#ffffff05);--edge:linear-gradient(140deg,#ffffff36,#ffffff0d 50%,#ffffff25);display:inline-flex;height:31px;padding:1px;font-size:12px;white-space:nowrap;isolation:isolate}
+.ink .ink-tabs button{padding:0 14px;border-radius:inherit;position:relative;color:#c1c5c9}
+.ink .ink-tabs button[aria-pressed=true]{color:white;background:radial-gradient(ellipse 55% 12% at 50% 100%,#a1ffdb8f,transparent),linear-gradient(128deg,#ffffff1f,#ffffff09),#171b1c;box-shadow:inset 0 1px 1px #ffffff59,inset 0 -1px 2px #ffffff21,0 1px 8px #0003}
+.ink .orb{--r:50%;--face:linear-gradient(133deg,#ffffff08,#ffffff16 65%,#ffffff34);height:40px;width:40px;box-shadow:0 4px 14px #0003,inset 1px 2px 6px #ffffff0c}
+.ink .ink-metric{--face:radial-gradient(ellipse at 108% 120%,#d9e3f875,transparent 36%),linear-gradient(131deg,#ffffff24,transparent 24%,#17191f59 70%,#ffffff09),#0c0d0f;display:flex;align-items:flex-start;flex-direction:column;justify-content:space-between;padding:15px 19px;overflow:hidden;text-align:left;isolation:isolate;min-width:0}
+.ink .ink-metric:nth-child(2){--face:radial-gradient(ellipse at 111% 116%,#dde9ea88,transparent 34%),linear-gradient(122deg,#ffffff1d,transparent 22%,#18252647 75%,#ffffff0e),#0b0e0e}
+.ink .ink-metric[aria-pressed=true]{--edge:linear-gradient(128deg,#adffde,#57887355,#98f7c4cf);box-shadow:inset 0 0 29px #38ff9430}
+.ink .ink-metric .orb{position:absolute;right:13px;top:13px;width:clamp(34px,3.2vw,50px);height:clamp(34px,3.2vw,50px)}
+.ink .metric-name{font-size:14px;font-weight:500}
+.ink .metric-value{font-size:clamp(27px,2.15vw,37px);line-height:1.15;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.ink .metric-value small,.ink .metric-delta{font-size:12px;letter-spacing:0;color:#d9dbdb}
+.ink .metric-value small{margin-left:6px}
+.ink .metric-delta,.ink .metric-delta b{display:flex;align-items:center}
+.ink .metric-delta b{margin-left:5px;gap:2px;color:var(--mint);font-weight:450}
+.ink .negative .metric-delta b,.ink .negative .orb{color:var(--red)}
+.ink .negative .metric-delta svg,.ink .neg svg{transform:rotate(180deg)}
+.ink .filament{position:absolute;right:-9%;bottom:-22%;width:65%;height:40%;transform:rotate(11deg);border-radius:50%;background:linear-gradient(transparent,#ffffff1c);box-shadow:0 -1px 4px #ffffff19;mask-image:linear-gradient(90deg,transparent 3%,black 80%)}
+.ink .filament:after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 -1px 1px #fffb,0 -4px 18px #ffffff29}
+.ink .ink-stat{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(17px,1.6vw,28px);font-weight:550;font-size:clamp(15px,1.21vw,20px);min-width:0}
+.ink .ink-stat>span{display:flex;align-items:center;width:100%;gap:10px}
+.ink .ink-stat .orb,.ink .ink-stat small{margin-left:auto}
+.ink .token{display:grid;place-items:center;width:clamp(36px,3.1vw,52px);aspect-ratio:1;border-radius:29%;font:bold 23px/1 Arial;background:linear-gradient(130deg,#ffffff54,transparent),var(--token);color:#100d11;box-shadow:inset 0 1px 3px #fffb,0 4px 12px #0004}
+.ink .stat-num{font-size:clamp(22px,2vw,33px);font-weight:400;letter-spacing:-.035em;white-space:nowrap}
+.ink .stat-num em{font-style:normal;color:#d7dce0;font-weight:300}
+.ink .ink-delta{display:flex;align-items:center;gap:5px;color:var(--mint);font-weight:450}
+.ink .ink-delta svg{background:var(--mint);stroke-width:2.7;color:#0d2b20;border-radius:50%;padding:2px}
+.ink .ink-delta.neg{color:var(--red)}.ink .neg svg{background:var(--red);color:#390d0f}
+@media(prefers-reduced-motion:reduce){.ink *{transition:none!important;animation:none!important}}
