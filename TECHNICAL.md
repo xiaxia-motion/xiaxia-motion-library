@@ -71,6 +71,10 @@ settings.js 中 start、end 使用秒，fps 为取样频率，speed 为播放倍
 
 10 组独立按钮复用定稿的 Canvas 2D 绘制逻辑，使用 Pointer Events 接收鼠标与触屏输入，支持键盘操作。演示模式按 128 BPM 原片节奏推进，手动模式由按压时间、连击次数或拖动位移控制。声音由 Web Audio 实时合成，不包含配乐或录音。[试玩、下载与原片提示词](notes/note-29.md)
 
+## 一个加载的 10 种耐心（10 种加载 UI）
+
+每款独立包都提供可直接引用的 effect.js。调用 drawLoading(canvas, position, options) 即可按位置绘制，position 从 0 到 1，最后四分之一是完成动作。传入 { labels: false, transparent: true } 可单独绘制控件。原片节奏为 128 BPM，每款四拍。鼠标与触屏使用 Pointer Events，键盘支持逐拍操作，音效由 Web Audio 实时合成。[试玩、下载与原片提示词](notes/note-30.md)
+
 ## 许可
 
 夏夏的AI灵感的原创代码采用 MIT。可以修改、分享和商用。再分发需保留版权及许可文本。第三方代码保留各自许可；独立素材的交付范围见各组件说明。
