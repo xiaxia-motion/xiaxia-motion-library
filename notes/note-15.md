@@ -1,4 +1,4 @@
-# 复古橡皮管 UI
+# 复古橡皮管动画UI
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=15) · [← 返回全库首页](../README.md)
 

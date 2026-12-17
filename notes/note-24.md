@@ -1,4 +1,4 @@
-# 纯代码像素打斗（月影霜镰 · 四象破阵）· 实时引擎源码与全部提示词
+# 像素打斗动画
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=24) · [← 返回全库首页](../README.md)
 

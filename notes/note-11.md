@@ -1,4 +1,4 @@
-# 十二种设计风格
+# 12种UI设计风格
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=11) · [← 返回全库首页](../README.md)
 

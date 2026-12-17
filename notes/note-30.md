@@ -1,8 +1,6 @@
-# 一个加载的 10 种耐心（10 种加载 UI）
+# 10种加载UI
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=30) · [← 返回全库首页](../README.md)
-
-> [在线试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=30) · [返回全库首页](../README.md)
 
 **哪款加载最解压？** 点三下喂饱果冻，向上拖动给玻璃球注水，或者按住画面，等最后一枚火箭升空。
 

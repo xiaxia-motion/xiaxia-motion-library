@@ -1,4 +1,4 @@
-# 一颗开关的 10 种性格（10 种开关 UI 动效）· 可交互源码合集
+# 10种开关UI
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=26) · [← 返回全库首页](../README.md)
 

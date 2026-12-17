@@ -1,4 +1,4 @@
-# 一格音量的 10 种响法（10 种音量 UI）· 可交互源码合集
+# 10种音量UI
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=28) · [← 返回全库首页](../README.md)
 

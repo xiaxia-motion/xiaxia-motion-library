@@ -1,4 +1,4 @@
-# 一条进度条的 10 种等法（10 种进度条 UI）· 可交互源码合集
+# 10种进度条UI
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=27) · [← 返回全库首页](../README.md)
 

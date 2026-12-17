@@ -1,4 +1,4 @@
-# 滑杆调节
+# 4种滑杆UI
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=7) · [← 返回全库首页](../README.md)
 

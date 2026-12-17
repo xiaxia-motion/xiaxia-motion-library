@@ -1,4 +1,4 @@
-# 6 种卡片 UI 动效 · 可交互源码合集
+# 6种卡片UI
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=23) · [← 返回全库首页](../README.md)
 

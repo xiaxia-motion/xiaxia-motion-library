@@ -1,4 +1,4 @@
-# 蒲公英烟花
+# 蒲公英烟花动画
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=12) · [← 返回全库首页](../README.md)
 

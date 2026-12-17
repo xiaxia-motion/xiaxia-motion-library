@@ -1,4 +1,4 @@
-# 一颗按钮的 10 种手感（10 种按钮 UI）
+# 10种按钮UI
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=29) · [← 返回全库首页](../README.md)
 

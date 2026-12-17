@@ -1,4 +1,4 @@
-# VibeCoding 八工具
+# 8款AI编程工具
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=14) · [← 返回全库首页](../README.md)
 

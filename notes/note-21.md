@@ -1,4 +1,4 @@
-# 弥散光 UI · 9 款可操作组件
+# 9种弥散光UI
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=21) · [← 返回全库首页](../README.md)
 

@@ -1,4 +1,4 @@
-# VibeCoding 前端动效 8 神器 · 可交互演示与 AI 速查提示词合集
+# 8款前端动效工具
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=25) · [← 返回全库首页](../README.md)
 

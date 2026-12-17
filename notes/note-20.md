@@ -1,4 +1,4 @@
-# UI 美学深度讲解 01 · 新粗野主义 UI
+# 新粗野主义UI教程
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=20) · [← 返回全库首页](../README.md)
 

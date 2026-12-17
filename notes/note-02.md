@@ -1,4 +1,4 @@
-# 四种空间动效
+# 4种空间粒子动效
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=2) · [← 返回全库首页](../README.md)
 

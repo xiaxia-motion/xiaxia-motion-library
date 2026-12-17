@@ -1,4 +1,4 @@
-# 表现几何 UI · 15 种独立动效
+# 15种几何风UI
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=16) · [← 返回全库首页](../README.md)
 

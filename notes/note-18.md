@@ -1,4 +1,4 @@
-# 黑白极简 UI · 14 组独立动效
+# 14种黑白极简UI
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=18) · [← 返回全库首页](../README.md)
 

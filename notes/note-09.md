@@ -1,4 +1,4 @@
-# 多光标并行绘制
+# 多光标协作动画
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=9) · [← 返回全库首页](../README.md)
 

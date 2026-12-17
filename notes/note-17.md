@@ -1,4 +1,4 @@
-# 冰蓝拟物 UI · 16 组独立动效
+# 16种冰蓝拟物UI
 
 > [✨ 在线展馆试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=17) · [← 返回全库首页](../README.md)
 
