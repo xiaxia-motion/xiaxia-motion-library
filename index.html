@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>夏夏的AI灵感 · 暖纸交互动效画刊</title>
+<title>夏夏的AI灵感 · 动效在线展馆</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F5EFE4' stroke='%23CC371F' stroke-width='2'/%3E%3Crect x='7' y='7' width='18' height='3' rx='1' fill='%23CC371F'/%3E%3Crect x='7' y='14' width='18' height='11' rx='3' fill='%231C1A17'/%3E%3C/svg%3E">
-<meta name="description" content="夏夏的AI灵感公开动效画刊：30 期往期视频主题、276 组开源独立动效，一屏免滑直接试玩、支持打汉字与开启音效、一键复制提示词与下载源码 ZIP。">
+<meta name="description" content="夏夏的AI灵感动效在线展馆，31 期往期视频主题、286 组开源独立动效，一屏免滑直接试玩、支持打汉字与开启音效、一键复制提示词与下载源码 ZIP。">
 <style>
   /* 夏夏的AI灵感 · 官方 A 版「暖纸刊物」视觉系统（同一刊物里的不同世界） */
   :root {
@@ -453,7 +453,12 @@
     margin: 0;
   }
 
-  /* 往期视频合集目录区（22 期策展式可展开卷宗，告别 211 张卡片瀑布墙） */
+  /* 按期浏览 */
+  /* 搜索时直接露出结果，点清空后恢复精选。 */
+  .page.searching .editorial-head, .page.searching .showcase { display: none; }
+  .page.searching .archive-title { font-size: 22px; }
+  .page.searching .archive-title-group { gap: 6px; }
+  .page.searching .archive-head { gap: 10px; }
   .archive-head {
     display: flex;
     align-items: flex-end;
@@ -511,7 +516,7 @@
     box-shadow: 0 1px 2px rgba(28, 26, 23, 0.08);
   }
 
-  /* 22 期卷宗条列表 */
+  /* 分期标题 */
   .issue-list {
     display: flex;
     flex-direction: column;
@@ -1019,11 +1024,11 @@
   <div class="masthead-inner">
     <a class="brand" href="#top" id="brandHome">
       <span class="brand-name">夏夏的AI灵感</span>
-      <span class="brand-tag">开源互动动效画刊</span>
+      <span class="brand-tag">动效在线展馆</span>
     </a>
     <div class="search-wrap">
       <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="searchInput" class="search-input" type="search" placeholder="搜期号、视频主题、组件名或提示词…" autocomplete="off" aria-label="搜索动效">
+      <input id="searchInput" class="search-input" type="search" placeholder="搜时钟、加载、期号或提示词…" autocomplete="off" aria-label="搜索动效">
       <button id="searchClear" class="search-clear" type="button" aria-label="清空搜索">×</button>
     </div>
     <a class="repo-btn" id="repoTopLink" href="https://github.com/xiaxia-motion/xiaxia-motion-library" target="_blank" rel="noopener">
@@ -1056,7 +1061,7 @@
       </div>
       <aside class="placard">
         <div class="placard-meta">
-          <span class="issue-chip" id="heroIssueChip">第 30 期</span>
+          <span class="issue-chip" id="heroIssueChip">第 31 期</span>
           <span id="heroTools">Canvas</span>
         </div>
         <h2 class="placard-title" id="heroTitle">加载展品中…</h2>
@@ -1083,12 +1088,12 @@
     </div>
   </section>
 
-  <!-- 往期视频合集（按 22 期主题折叠目录，清晰可扩展） -->
+  <!-- 按主题折叠的分期目录 -->
   <section aria-label="往期视频合集目录">
     <div class="archive-head">
       <div class="archive-title-group">
         <h2 class="archive-title">往期视频合集</h2>
-        <span class="archive-sub" id="archiveMeta">按往期视频主题整理 · 点击任意一期展开挑选组件</span>
+        <span class="archive-sub" id="archiveMeta" role="status">按往期视频主题整理 · 点击任意一期展开挑选组件</span>
       </div>
       <div class="archive-tools">
         <div class="seg" role="tablist" aria-label="筛选期数类型">
@@ -1103,12 +1108,12 @@
     <div id="issueList" class="issue-list"></div>
     <div id="emptyBox" class="empty-box" hidden>
       <p>没有找到匹配的期数或动效组件。</p>
-      <button id="resetSearchBtn" class="btn btn-primary btn-sm" type="button">恢复查看全部 30 期</button>
+      <button id="resetSearchBtn" class="btn btn-primary btn-sm" type="button">恢复查看全部 31 期</button>
     </div>
   </section>
 
   <footer class="colophon-footer">
-    <span>夏夏的AI灵感 · 开源互动动效画刊 · 全部独立源码采用 MIT 协议</span>
+    <span>夏夏的AI灵感 · 动效在线展馆 · 全部独立源码采用 MIT 协议</span>
     <a id="footerRepoLink" href="https://github.com/xiaxia-motion/xiaxia-motion-library" target="_blank" rel="noopener" class="tray-link">前往 GitHub 完整仓库</a>
   </footer>
 </main>
@@ -1118,7 +1123,7 @@
   <div class="modal">
     <div class="modal-head">
       <div class="modal-title-wrap">
-        <span class="modal-sub" id="modalSub">第 30 期</span>
+        <span class="modal-sub" id="modalSub">第 31 期</span>
         <h2 class="modal-title" id="modalTitle">展品标题</h2>
       </div>
       <div class="modal-controls">
@@ -1172,6 +1177,7 @@
     filterMode: 'all', // all | interactive | visual
     query: '',
     expandedNotes: new Set(),
+    searchExpanded: new Set(),
     issueInterOnly: new Set(),
     heroId: null,
     heroSubpageMode: 'demo', // 用于含 interactive/index.html 子页的组件
@@ -1332,14 +1338,23 @@
   }
 
   /* ================= 按期折叠目录 ================= */
+  // 忽略全角、大小写和空格，优先显示主题匹配的期次。
+  const forSearch = value => String(value || '').normalize('NFKC').toLowerCase().replace(/\s+/g, '');
+  const textIndex = new WeakMap();
   function matchesQuery(item, note, q) {
     if (!q) return true;
-    const hay = `${item.name} ${item.summary} ${item.prompt} ${item.tools} ${note.title} ${note.desc} 第${note.note}期 ${note.note}`.toLowerCase();
-    return hay.includes(q);
+    const issue = /^(?:第)?0*(\d{1,2})(?:期)?$/.exec(q);
+    if (issue && Number(issue[1]) <= state.data.totalNotes && Number(issue[1]) > 0)
+      return note.note === Number(issue[1]);
+    if (!textIndex.has(item)) {
+      textIndex.set(item, [note.title, note.aliases, note.desc, item.name, item.summary,
+        item.prompt, item.tools, '第'+note.note+'期'].map(forSearch).join('|'));
+    }
+    return textIndex.get(item).includes(q);
   }
 
   function getFilteredArchive() {
-    const q = state.query.trim().toLowerCase();
+    const q = forSearch(state.query);
     const res = [];
     state.data.notes.forEach((note) => {
       if (state.filterMode === 'interactive' && note.interactiveCount === 0) return;
@@ -1355,23 +1370,31 @@
       if (!q && matched.length === 0) return;
       res.push({ note, items: matched, totalInNote: allItems.length });
     });
+    if (q) {
+      const rank = ({note}) => forSearch(note.title) === q ? 0 :
+        forSearch(note.title).includes(q) ? 1 : forSearch(note.aliases).includes(q) ? 2 : 3;
+      res.sort((a, b) => rank(a) - rank(b));
+    }
     return res;
   }
 
+  const visibleNotes = () => state.query.trim() ? state.searchExpanded : state.expandedNotes;
   function renderArchive() {
     const entries = getFilteredArchive();
     const q = state.query.trim();
+    $('top').classList.toggle('searching', Boolean(q));
+    document.querySelector('.archive-title').textContent = q ? '搜索结果' : '往期视频合集';
     const list = $('issueList');
     const empty = $('emptyBox');
 
     const totalMatchedItems = entries.reduce((acc, e) => acc + e.items.length, 0);
     if (q) {
-      $('archiveMeta').textContent = `搜索「${q}」命中 ${entries.length} 期 · 共 ${totalMatchedItems} 组动效`;
+      $('archiveMeta').textContent = `「${q}」共找到 ${entries.length} 期 · 共 ${totalMatchedItems} 组动效`;
     } else {
       $('archiveMeta').textContent = `当前显示 ${entries.length} 期视频主题（共 ${totalMatchedItems} 组）· 点击任意一期展开挑选`;
     }
 
-    const allOpen = entries.length > 0 && entries.every((e) => state.expandedNotes.has(e.note.note));
+    const allOpen = entries.length > 0 && entries.every((e) => visibleNotes().has(e.note.note));
     $('toggleAllBtn').textContent = allOpen ? '全部收起' : '全部展开';
 
     list.innerHTML = '';
@@ -1383,8 +1406,8 @@
 
     const frag = document.createDocumentFragment();
     entries.forEach(({ note, items }) => {
-      const isOpen = Boolean(q) || state.expandedNotes.has(note.note);
-      const onlyInterInTray = state.issueInterOnly.has(note.note);
+      const isOpen = visibleNotes().has(note.note);
+      const onlyInterInTray = !q && state.filterMode === 'all' && state.issueInterOnly.has(note.note);
       const shownItems = onlyInterInTray ? items.filter((x) => x.interactive) : items;
 
       const row = document.createElement('article');
@@ -1437,15 +1460,16 @@
 
       const rightCol = document.createElement('div');
       rightCol.className = 'issue-right-col';
-      const countText = note.interactiveCount > 0
-        ? (note.interactiveCount === note.count ? `${items.length} 组 · 全部可互动` : `${items.length} 组 · 含 ${note.interactiveCount} 组可互动`)
+      const canPlay = items.filter(it => it.interactive).length;
+      const countText = canPlay > 0
+        ? (canPlay === items.length ? `${items.length} 组 · 全部可互动` : `${items.length} 组 · 含 ${canPlay} 组可互动`)
         : `${items.length} 组动效`;
       rightCol.innerHTML = `<span class="count-pill ${note.interactiveCount > 0 ? 'has-inter' : ''}">${countText}</span><span class="expand-cue">${isOpen ? '收起 ▴' : '展开挑选 ▾'}</span>`;
 
       trigger.append(numCol, mainCol, rightCol);
       trigger.onclick = () => {
-        if (state.expandedNotes.has(note.note)) state.expandedNotes.delete(note.note);
-        else state.expandedNotes.add(note.note);
+        if (visibleNotes().has(note.note)) visibleNotes().delete(note.note);
+        else visibleNotes().add(note.note);
         renderArchive();
       };
 
@@ -1466,7 +1490,7 @@
 
         const links = document.createElement('div');
         links.className = 'tray-links';
-        if (note.interactiveCount > 0 && note.interactiveCount < note.count && state.filterMode === 'all') {
+        if (!q && note.interactiveCount > 0 && note.interactiveCount < note.count && state.filterMode === 'all') {
           const toggleInter = document.createElement('button');
           toggleInter.type = 'button';
           toggleInter.className = 'btn btn-soft btn-sm';
@@ -1694,13 +1718,16 @@
         state.expandedNotes.add(num);
         renderArchive();
         const row = document.querySelector(`.issue-row[data-note="${num}"]`);
-        if (row) row.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (row) {
+          row.style.scrollMarginTop = (document.querySelector('.masthead-bar').offsetHeight + 8) + 'px';
+          row.scrollIntoView({ behavior: 'instant', block: 'start' });
+        }
       }
     }
   }
 
   async function init() {
-    const resp = await fetch('gallery-data.json?v=30');
+    const resp = await fetch('gallery-data.json?v=31');
     if (!resp.ok) throw new Error('展馆数据加载失败');
     state.data = await resp.json();
 
@@ -1768,6 +1795,8 @@
     const searchClear = $('searchClear');
     searchInput.addEventListener('input', () => {
       state.query = searchInput.value;
+      state.searchExpanded = new Set(state.data.notes.map(n => n.note));
+      window.scrollTo(0, 0);
       searchClear.classList.toggle('visible', Boolean(state.query));
       renderArchive();
     });
@@ -1776,8 +1805,16 @@
       searchInput.value = '';
       searchClear.classList.remove('visible');
       renderArchive();
-      searchInput.focus();
+      window.scrollTo(0, 0);
+      searchInput.focus({preventScroll:true});
     };
+    $('brandHome').addEventListener('click', () => {
+      if (!state.query) return;
+      state.query = '';
+      searchInput.value = '';
+      searchClear.classList.remove('visible');
+      renderArchive();
+    });
     $('resetSearchBtn').onclick = () => {
       state.query = '';
       state.filterMode = 'all';
@@ -1797,11 +1834,11 @@
 
     $('toggleAllBtn').onclick = () => {
       const entries = getFilteredArchive();
-      const allOpen = entries.length > 0 && entries.every((e) => state.expandedNotes.has(e.note.note));
+      const allOpen = entries.length > 0 && entries.every((e) => visibleNotes().has(e.note.note));
       if (allOpen) {
-        state.expandedNotes.clear();
+        visibleNotes().clear();
       } else {
-        entries.forEach((e) => state.expandedNotes.add(e.note.note));
+        entries.forEach((e) => visibleNotes().add(e.note.note));
       }
       renderArchive();
     };
