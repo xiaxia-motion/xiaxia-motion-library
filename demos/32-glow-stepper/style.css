@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+:root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#f8f7fb;background:#050408;--accent:#ff76b9;color-scheme:dark}
+body{margin:0;min-width:0;background:radial-gradient(ellipse 56% 80% at 50% 60%,#100e1888,transparent),#040307}
+main{margin:auto;width:min(100%,948px);min-height:100vh;min-height:100dvh;padding:clamp(20px,5vw,56px);display:grid;grid-template-rows:auto minmax(310px,1fr) auto;gap:10px}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+h1{font-weight:575;font-size:clamp(25px,4.6vw,40px);line-height:1.22;margin:.25em 0;letter-spacing:-.03em}
+small{color:var(--accent);font:550 11px/18px ui-monospace,monospace;letter-spacing:.16em}
+#stage{position:relative;isolation:isolate;display:grid;place-items:center;width:100%;min-height:320px;max-height:760px;align-self:stretch;min-width:0;z-index:1}
+#stage:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle,rgba(211,204,237,.184) .8px,transparent 1.4px) 50% 50%/21px 21px;mask-image:radial-gradient(ellipse at center,#0009 5%,transparent 75%);pointer-events:none}
+#surface{display:block;width:min(80%,440px);margin:auto}
+#surface>*{display:block;margin:0 auto;width:100%!important}
+#surface>*:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:6px}
+button{background:#ffffff09;border:1px solid #ffffff26;padding:0 14px;min-height:38px;border-radius:24px;font:inherit;font-size:13px;font-weight:500;color:inherit;transition:background .2s;cursor:pointer;touch-action:manipulation}
+button:hover{background:#ffffff17}button:active{background:#ffffff22}
+button#sound[aria-pressed="true"],button#mode[aria-pressed="false"]{color:var(--accent);border-color:var(--accent)}
+.tones,.bar,.ops{display:flex;align-items:center;gap:8px;justify-content:center}
+.tones{gap:2px}.tones button{padding:0;width:36px;height:38px;border:0;background:none;display:grid;place-items:center}
+.tones button:after{content:'';width:14px;height:14px;border-radius:50%;background:var(--glow);box-shadow:0 0 15px var(--glow)}
+.tones button[aria-pressed="true"]:after{outline:1px solid #fff;outline-offset:5px}
+footer{display:grid;justify-items:center;gap:14px;position:relative}
+#hint{margin:0;text-align:center;font-size:14px;line-height:1.65;color:#c6c1cf;text-wrap:pretty}
+#message{color:var(--accent);text-align:center;font-size:13px;font-weight:500;max-width:100%;overflow-wrap:anywhere}
+#message:empty{display:none}
+.bar{gap:24px;flex-wrap:wrap}
+.credits{font-size:12px;color:#a5a0b3;letter-spacing:.12em}
+html.xiaxia-embed .credits,html.xiaxia-embed .ops{display:none}
+html.xiaxia-embed .tones button{height:32px;min-height:32px}
+html.xiaxia-embed #hint{font-size:12.5px;line-height:1.4}
+html.xiaxia-embed footer{gap:3px}
+@media(max-width:620px){main{padding:24px 16px 32px}.bar{gap:12px;flex-direction:column}.ops{gap:6px}.ops button{padding:0 11px}.credits{font-size:10px}}
+@media(max-height:350px){html.xiaxia-embed #hint{display:none}html.xiaxia-embed .tones button{height:28px;min-height:28px}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}

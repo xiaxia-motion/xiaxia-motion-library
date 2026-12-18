@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>下拉选择 · 16种浮光UI</title>
+  <link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F5EFE4' stroke='%23CC371F' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../embed-stage.css">
+</head>
+<body data-item="select" data-tone="iris" data-width="480">
+  <main>
+    <header>
+      <div><small>AFTERGLOW　16 / 16</small><h1>下拉选择</h1></div>
+      <span class="credits">夏夏的AI灵感　/　16种浮光UI</span>
+    </header>
+    <div id="stage">
+      <ag-stage id="surface" palette="iris">
+        <ag-select style="width:min(100%,360px)" value="Poland"></ag-select>
+      </ag-stage>
+    </div>
+    <footer>
+      <p id="hint">打开菜单选一个地区，或用方向键定位并按回车。</p>
+      <output id="message" aria-live="polite"></output>
+      <div class="bar">
+        <div class="tones" role="group" aria-label="光色"><button data-tone="rose" type="button" aria-label="玫瑰" aria-pressed="false" style="--glow:#ff76b9"></button><button data-tone="iris" type="button" aria-label="鸢尾" aria-pressed="false" style="--glow:#ae8aff"></button><button data-tone="ice" type="button" aria-label="冰川" aria-pressed="false" style="--glow:#66ddf5"></button><button data-tone="gold" type="button" aria-label="琥珀" aria-pressed="false" style="--glow:#ffa964"></button></div>
+        <div class="ops">
+          <button type="button" id="mode" aria-pressed="true">循环演示</button>
+          <button type="button" id="restart">复位</button>
+          <button type="button" id="sound" aria-pressed="false">开启触音</button>
+        </div>
+      </div>
+    </footer>
+  </main>
+  <script src="effect.js"></script>
+  <script src="viewer.js"></script>
+<script src="../../embed-stage.js" defer></script>
+</body>
+</html>
