@@ -82,3 +82,9 @@ settings.js 中 start、end 使用秒，fps 为取样频率，speed 为播放倍
 ## 许可
 
 夏夏的AI灵感的原创代码采用 MIT。可以修改、分享和商用。再分发需保留版权及许可文本。第三方代码保留各自许可；独立素材的交付范围见各组件说明。
+
+## 第 32 期 · 16种浮光UI
+
+使用原生 Web Components。每个组件的 effect.js 内含可独立加载的自定义元素、样式和渲染代码。用一层 ag-stage 统一控制舞台上的光色、亮度和触音。玻璃由 WebGL 绘制，光丝与山峦使用 Canvas 2D。无 WebGL 时回落为 CSS 渐变。播放音乐和导出壁纸都在浏览器里完成。
+
+单个组件可从 index.html 直接操作。完整的 afterglow.js 和模块源码在[整套下载](zips/32-afterglow.zip)中，接入参数和每组提示词见[第 32 期](notes/note-32.md)。

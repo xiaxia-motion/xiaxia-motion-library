@@ -1,13 +1,13 @@
 # 夏夏的AI灵感 · 动效源码库
 
-收录 **31 期视频主题、286 组独立动效**（其中 **189 组支持鼠标 / 键盘 / 触屏真实交互**）。全部开源、零后端依赖、MIT 协议可自由二创。
+收录 **32 期视频主题、302 组独立动效**（其中 **205 组支持鼠标 / 键盘 / 触屏真实交互**）。全部开源、零后端依赖、MIT 协议可自由二创。
 
 > ### [打开「夏夏动效在线展馆」](https://xiaxia-motion.github.io/xiaxia-motion-library/)
 > 手机和电脑都能直接试玩。搜控件名或期号，复制提示词，下载单个动效的源码。
 
-> ### 🔥 本期最新更新（第 31 期 · 12-17）
-> **[10种时钟UI](notes/note-31.md)** — 拨动秒针、翻动数字、拖出日出、给腕表上弦、听布谷鸟报时
-> [立刻在线试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=31) · [查看本期全部源码与提示词](notes/note-31.md)
+> ### 🔥 本期最新更新（第 32 期 · 12-18）
+> **[16种浮光UI](notes/note-32.md)** — 拖动亮度滑杆、播放光丝乐曲、切换山谷昼夜、导出蝶翼壁纸
+> [在线试玩本期](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=32) · [下载整套源码](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/32-afterglow.zip) · [单个组件与提示词](notes/note-32.md)
 
 ---
 
@@ -19,11 +19,12 @@
 
 ---
 
-## 全部 31 期目录（粉丝 UI 置顶）
+## 全部 32 期目录（粉丝 UI 置顶）
 
 | 期数 | 日期 | 主题与内容 | 数量与交互 | 快捷入口 |
 | :---: | :---: | :--- | :---: | :---: |
 | 📌 **置顶** | — | [**粉丝UI需求**](粉丝UI需求/)<br><sub>按粉丝需求制作的界面与交互动效，附离线演示和完整源码</sub> | 1 套 | [预览与下载](粉丝UI需求/) |
+| 第 32 期 | 12-18 | [**16种浮光UI**](notes/note-32.md)<br><sub>拖动亮度滑杆、播放光丝乐曲、切换山谷昼夜、导出蝶翼壁纸</sub> | 16 组（含 16 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=32) · [源码目录](notes/note-32.md) |
 | 第 31 期 | 12-17 | [**10种时钟UI**](notes/note-31.md)<br><sub>拨动秒针、翻动数字、拖出日出、给腕表上弦、听布谷鸟报时</sub> | 10 组（含 10 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=31) · [源码目录](notes/note-31.md) |
 | 第 30 期 | 12-16 | [**10种加载UI**](notes/note-30.md)<br><sub>喂果冻、转动流光圆环、拖动水位、蓄力发射火箭</sub> | 10 组（含 10 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=30) · [源码目录](notes/note-30.md) |
 | 第 29 期 | 12-16 | [**10种按钮UI**](notes/note-29.md)<br><sub>长按放飞纸飞机、追着领奖键跑、连点撑爆气球</sub> | 10 组（含 10 组可手玩） | [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=29) · [源码目录](notes/note-29.md) |
@@ -60,9 +61,9 @@
 
 ## 仓库目录说明
 
-- [`notes/`](notes/)：全部 31 期中文说明页、每组原片提示词与下载入口
-- [`zips/`](zips/)：全部 286 组开箱即用独立离线源码 ZIP 包
-- [`source/`](source/)：全部 286 组核心源码文件（可直接在线浏览代码）
+- [`notes/`](notes/)：全部 32 期中文说明页、每组提示词与下载入口
+- [`zips/`](zips/)：全部 302 组开箱即用独立离线源码 ZIP 包
+- [`source/`](source/)：全部 302 组核心源码文件（可直接在线浏览代码）
 - [`TECHNICAL.md`](TECHNICAL.md)：运行环境、时间线控制与技术栈说明
 - [`catalog.json`](catalog.json)：机器可读完整目录索引
 - [`LICENSE`](LICENSE)：原创代码 MIT 开源许可
