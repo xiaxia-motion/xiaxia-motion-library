@@ -2,23 +2,23 @@
 
 # 夏夏的AI灵感 · 动效源码库
 
-**33 期视频主题** &nbsp;·&nbsp; **312 组独立动效** &nbsp;·&nbsp; **215 组真实交互**
+**34 期视频主题** &nbsp;·&nbsp; **322 组独立动效** &nbsp;·&nbsp; **225 组真实交互**
 
 <sub>全部开源 · 零后端依赖 · MIT 协议可自由二创</sub>
 
 <br>
 
-[**在线展馆**](https://xiaxia-motion.github.io/xiaxia-motion-library/) &nbsp;·&nbsp; [**动效官网**](https://xiaxialab.com/) &nbsp;·&nbsp; [**最新第 33 期**](notes/note-33.md) &nbsp;·&nbsp; [**粉丝 UI**](粉丝UI需求/) &nbsp;·&nbsp; [**微信交流**](#contact)
+[**在线展馆**](https://xiaxia-motion.github.io/xiaxia-motion-library/) &nbsp;·&nbsp; [**动效官网**](https://xiaxialab.com/) &nbsp;·&nbsp; [**最新第 34 期**](notes/note-34.md) &nbsp;·&nbsp; [**粉丝 UI**](粉丝UI需求/) &nbsp;·&nbsp; [**微信交流**](#contact)
 
 </div>
 
 ## 最新更新
 
-> **第 33 期 · [10种滑块UI](notes/note-33.md)** &nbsp;`12-20`
+> **第 34 期 · [10种旋钮UI](notes/note-34.md)** &nbsp;`12-20`
 >
-> 拉伸橡皮筋、放大刻度、拨动倍速档，拖动双环选价格区间。
+> 拧动磁吸旋钮、放开惯性飞轮、来回搓动黑胶唱片，转一圈掉出扭蛋。
 >
-> [下载整套源码](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/33-sliders.zip) &nbsp;·&nbsp; [单个组件与提示词](notes/note-33.md)
+> [下载整套源码](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/34-knobs.zip) &nbsp;·&nbsp; [单个组件与提示词](notes/note-34.md)
 
 ## 快速上手
 
@@ -36,11 +36,12 @@
 
 添加请备注「**进群 / 离线包 / 求复刻 / 合作**」——备注「进群」拉你进 **夏夏的 AI 灵感粉丝群**。
 
-## 全部 33 期目录
+## 全部 34 期目录
 
 | 期数 | 日期 | 主题 | 规模 | 入口 |
 | :---: | :---: | :--- | :---: | :---: |
 | 📌 | — | [**粉丝UI需求**](粉丝UI需求/)<br><sub>按粉丝需求制作的界面与交互动效，附离线演示和完整源码</sub> | 1 套 · 置顶 | [预览与下载](粉丝UI需求/) |
+| `34` | 12-20 | [**10种旋钮UI**](notes/note-34.md)<br><sub>拧动磁吸旋钮、放开惯性飞轮、来回搓动黑胶唱片，转一圈掉出扭蛋</sub> | 10 组 · 全交互 | [整套下载](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/34-knobs.zip) · [源码](notes/note-34.md) |
 | `33` | 12-20 | [**10种滑块UI**](notes/note-33.md)<br><sub>拉伸橡皮筋、放大刻度、拨动倍速档，拖动双环选价格区间</sub> | 10 组 · 全交互 | [整套下载](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/33-sliders.zip) · [源码](notes/note-33.md) |
 | `32` | 12-18 | [**16种浮光UI**](notes/note-32.md)<br><sub>拖动亮度滑杆、播放光丝乐曲、切换山谷昼夜、导出蝶翼壁纸</sub> | 16 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=32) · [源码](notes/note-32.md) |
 | `31` | 12-17 | [**10种时钟UI**](notes/note-31.md)<br><sub>拨动秒针、翻动数字、拖出日出、给腕表上弦、听布谷鸟报时</sub> | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=31) · [源码](notes/note-31.md) |
@@ -79,9 +80,9 @@
 
 | 路径 | 说明 |
 | :--- | :--- |
-| [`notes/`](notes/) | 全部 33 期中文说明页、每组提示词与下载入口 |
-| [`zips/`](zips/) | 全部 312 组开箱即用独立离线源码 ZIP 包 |
-| [`source/`](source/) | 全部 312 组核心源码文件，支持在线直接浏览 |
+| [`notes/`](notes/) | 全部 34 期中文说明页、每组提示词与下载入口 |
+| [`zips/`](zips/) | 全部 322 组开箱即用独立离线源码 ZIP 包 |
+| [`source/`](source/) | 全部 322 组核心源码文件，支持在线直接浏览 |
 | [`粉丝UI需求/`](粉丝UI需求/) | 按粉丝需求定制的界面与交互动效合集 |
 | [`TECHNICAL.md`](TECHNICAL.md) | 运行环境、时间线控制与技术栈说明 |
 | [`catalog.json`](catalog.json) · [`LICENSE`](LICENSE) | 机器可读目录索引与原创代码 MIT 开源许可 |

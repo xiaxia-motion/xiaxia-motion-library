@@ -94,3 +94,9 @@ settings.js 中 start、end 使用秒，fps 为取样频率，speed 为播放倍
 每款的 effect.js 都能单独加载。用 XiaxiaSliders.wave.mount(canvas, { value: 0.72 }) 接入音浪滑块，双头款改用 XiaxiaSliders.range 和 [0.2, 0.8]。支持触屏、鼠标、方向键、Home 和 End。每款 README.md 都有可复制的接入示例。演示和交互共用 Canvas 2D 绘制，操作声由 Web Audio 合成。
 
 [单款源码和提示词](notes/note-33.md) · [整套下载](zips/33-sliders.zip)
+
+## 第 34 期 · 10种旋钮UI
+
+只需引入对应的 effect.js。用 XiaxiaKnobs.detent.mount(canvas, { value: 6 / 9 }) 显示 7 档的磁吸旋钮。画布使用 4∶3 最合适。接口支持圆周拖动、轴心拖动、轻点与键盘。可用 onInput 接收 0 到 1 的数值，卸载时调用返回对象的 destroy()。演示与手势共用 Canvas 2D 材质，浏览器合成操作音。
+
+[十款源码、参数与提示词](notes/note-34.md) · [整套下载](zips/34-knobs.zip)
