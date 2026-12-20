@@ -88,3 +88,9 @@ settings.js 中 start、end 使用秒，fps 为取样频率，speed 为播放倍
 使用原生 Web Components。每个组件的 effect.js 内含可独立加载的自定义元素、样式和渲染代码。用一层 ag-stage 统一控制舞台上的光色、亮度和触音。玻璃由 WebGL 绘制，光丝与山峦使用 Canvas 2D。无 WebGL 时回落为 CSS 渐变。播放音乐和导出壁纸都在浏览器里完成。
 
 单个组件可从 index.html 直接操作。完整的 afterglow.js 和模块源码在[整套下载](zips/32-afterglow.zip)中，接入参数和每组提示词见[第 32 期](notes/note-32.md)。
+
+## 第 33 期 · 10种滑块UI
+
+每款的 effect.js 都能单独加载。用 XiaxiaSliders.wave.mount(canvas, { value: 0.72 }) 接入音浪滑块，双头款改用 XiaxiaSliders.range 和 [0.2, 0.8]。支持触屏、鼠标、方向键、Home 和 End。每款 README.md 都有可复制的接入示例。演示和交互共用 Canvas 2D 绘制，操作声由 Web Audio 合成。
+
+[单款源码和提示词](notes/note-33.md) · [整套下载](zips/33-sliders.zip)
