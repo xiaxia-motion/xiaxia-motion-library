@@ -4878,7 +4878,8 @@
     "zip": "zips/35-like-jelly.zip",
     "interaction": true,
     "notePage": "notes/note-35.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-jelly"
   },
   {
     "note": 35,
@@ -4893,7 +4894,8 @@
     "zip": "zips/35-like-pixel.zip",
     "interaction": true,
     "notePage": "notes/note-35.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-pixel"
   },
   {
     "note": 35,
@@ -4908,7 +4910,8 @@
     "zip": "zips/35-like-paw.zip",
     "interaction": true,
     "notePage": "notes/note-35.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-paw"
   },
   {
     "note": 35,
@@ -4923,7 +4926,8 @@
     "zip": "zips/35-like-neon.zip",
     "interaction": true,
     "notePage": "notes/note-35.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-neon"
   },
   {
     "note": 35,
@@ -4938,7 +4942,8 @@
     "zip": "zips/35-like-flip.zip",
     "interaction": true,
     "notePage": "notes/note-35.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-flip"
   },
   {
     "note": 35,
@@ -4953,7 +4958,8 @@
     "zip": "zips/35-like-water.zip",
     "interaction": true,
     "notePage": "notes/note-35.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-water"
   },
   {
     "note": 35,
@@ -4968,7 +4974,8 @@
     "zip": "zips/35-like-spring.zip",
     "interaction": true,
     "notePage": "notes/note-35.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-spring"
   },
   {
     "note": 35,
@@ -4983,7 +4990,8 @@
     "zip": "zips/35-like-arrow.zip",
     "interaction": true,
     "notePage": "notes/note-35.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-arrow"
   },
   {
     "note": 35,
@@ -4998,7 +5006,8 @@
     "zip": "zips/35-like-beads.zip",
     "interaction": true,
     "notePage": "notes/note-35.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-beads"
   },
   {
     "note": 35,
@@ -5013,6 +5022,7 @@
     "zip": "zips/35-like-hold.zip",
     "interaction": true,
     "notePage": "notes/note-35.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-hold"
   }
 ]

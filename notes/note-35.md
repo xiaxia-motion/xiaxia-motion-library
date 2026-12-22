@@ -1,6 +1,6 @@
 # 10种点赞UI
 
-> [下载十款合集](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-likes.zip) · [返回全库首页](../README.md)
+> [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=35) · [下载十款合集](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-likes.zip) · [返回全库首页](../README.md)
 
 第 520 个赞点亮整颗霓虹心。想听机械声，可以把翻牌机从 9997 按到 10000。想试试手感，按住弓箭，松手让它穿心。
 
@@ -10,16 +10,16 @@
 
 | 编号 | 点赞 | 怎么玩 | 入口 |
 | --- | --- | --- | --- |
-| 01 | [果冻爆赞](#effect-35-like-jelly) | 连按三下，等果冻心冲破一千。 | [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-jelly.zip) · [读源码](../source/35-like-jelly.js) |
-| 02 | [像素暴击](#effect-35-like-pixel) | 点三下，把像素心一层层点亮。 | [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-pixel.zip) · [读源码](../source/35-like-pixel.js) |
-| 03 | [猫爪盖章](#effect-35-like-paw) | 点两下，盖一轻一重两枚爪印。 | [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-paw.zip) · [读源码](../source/35-like-paw.js) |
-| 04 | [霓虹通电](#effect-35-like-neon) | 点三下，让霓虹心亮到 520。 | [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-neon.zip) · [读源码](../source/35-like-neon.js) |
-| 05 | [翻牌破万](#effect-35-like-flip) | 连按三下，翻过 9999。 | [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-flip.zip) · [读源码](../source/35-like-flip.js) |
-| 06 | [水滴灌心](#effect-35-like-water) | 点三下，用三滴水灌满爱心。 | [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-water.zip) · [读源码](../source/35-like-water.js) |
-| 07 | [弹簧拇指](#effect-35-like-spring) | 连续按压三次，看拇指弹高。 | [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-spring.zip) · [读源码](../source/35-like-spring.js) |
-| 08 | [一箭穿心](#effect-35-like-arrow) | 按住拉弓，松手射出一箭。 | [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-arrow.zip) · [读源码](../source/35-like-arrow.js) |
-| 09 | [磁珠聚心](#effect-35-like-beads) | 点三下，把三波磁珠吸成一颗心。 | [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-beads.zip) · [读源码](../source/35-like-beads.js) |
-| 10 | [长按连赞](#effect-35-like-hold) | 长按连赞，松手暂停，再按继续。 | [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-hold.zip) · [读源码](../source/35-like-hold.js) |
+| 01 | [果冻爆赞](#effect-35-like-jelly) | 连按三下，等果冻心冲破一千。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-jelly) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-jelly.zip) · [读源码](../source/35-like-jelly.js) |
+| 02 | [像素暴击](#effect-35-like-pixel) | 点三下，把像素心一层层点亮。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-pixel) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-pixel.zip) · [读源码](../source/35-like-pixel.js) |
+| 03 | [猫爪盖章](#effect-35-like-paw) | 点两下，盖一轻一重两枚爪印。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-paw) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-paw.zip) · [读源码](../source/35-like-paw.js) |
+| 04 | [霓虹通电](#effect-35-like-neon) | 点三下，让霓虹心亮到 520。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-neon) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-neon.zip) · [读源码](../source/35-like-neon.js) |
+| 05 | [翻牌破万](#effect-35-like-flip) | 连按三下，翻过 9999。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-flip) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-flip.zip) · [读源码](../source/35-like-flip.js) |
+| 06 | [水滴灌心](#effect-35-like-water) | 点三下，用三滴水灌满爱心。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-water) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-water.zip) · [读源码](../source/35-like-water.js) |
+| 07 | [弹簧拇指](#effect-35-like-spring) | 连续按压三次，看拇指弹高。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-spring) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-spring.zip) · [读源码](../source/35-like-spring.js) |
+| 08 | [一箭穿心](#effect-35-like-arrow) | 按住拉弓，松手射出一箭。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-arrow) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-arrow.zip) · [读源码](../source/35-like-arrow.js) |
+| 09 | [磁珠聚心](#effect-35-like-beads) | 点三下，把三波磁珠吸成一颗心。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-beads) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-beads.zip) · [读源码](../source/35-like-beads.js) |
+| 10 | [长按连赞](#effect-35-like-hold) | 长按连赞，松手暂停，再按继续。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-hold) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-hold.zip) · [读源码](../source/35-like-hold.js) |
 
 ## 原片提示词
 
@@ -31,7 +31,7 @@
 
 第一帧给出片名、按钮和 996。三次轻按让心形果冻逐渐充红，数字走到 999，第四拍飞出 1000。爱心回落后拆成像素。
 
-[下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-jelly.zip) · [读源码](../source/35-like-jelly.js)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-jelly) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-jelly.zip) · [读源码](../source/35-like-jelly.js)
 
 <a id="effect-35-like-pixel"></a>
 
@@ -39,7 +39,7 @@
 
 按动掌机，像素心分三轮亮起，96 变 99。下一幕的爪子滑进来推走掌机。
 
-[下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-pixel.zip) · [读源码](../source/35-like-pixel.js)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-pixel) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-pixel.zip) · [读源码](../source/35-like-pixel.js)
 
 <a id="effect-35-like-paw"></a>
 
@@ -47,7 +47,7 @@
 
 由轻到重印两下，爪背朝向观众，肉垫接触后再释放，607 变 609。小心眨眼，印迹延伸出灯管。
 
-[下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-paw.zip) · [读源码](../source/35-like-paw.js)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-paw) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-paw.zip) · [读源码](../source/35-like-paw.js)
 
 <a id="effect-35-like-neon"></a>
 
@@ -55,7 +55,7 @@
 
 深色金属面板、螺钉、导线和半透明灯管。三次按压分段通电，由 517 点到 520，让光在管壁及底板上分层晕开。灯管收成翻牌机按键。
 
-[下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-neon.zip) · [读源码](../source/35-like-neon.js)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-neon) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-neon.zip) · [读源码](../source/35-like-neon.js)
 
 <a id="effect-35-like-flip"></a>
 
@@ -63,7 +63,7 @@
 
 9997 连翻三下跨过 10000。数字过中轴时遮挡相邻牌片，翻面有短促惯性，四个零变成气泡。
 
-[下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-flip.zip) · [读源码](../source/35-like-flip.js)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-flip) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-flip.zip) · [读源码](../source/35-like-flip.js)
 
 <a id="effect-35-like-water"></a>
 
@@ -71,7 +71,7 @@
 
 三滴水逐次注入透明心形容器，液面起伏随碰撞衰减，96 到 99。水面收成底座。
 
-[下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-water.zip) · [读源码](../source/35-like-water.js)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-water) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-water.zip) · [读源码](../source/35-like-water.js)
 
 <a id="effect-35-like-spring"></a>
 
@@ -79,7 +79,7 @@
 
 三次压下托盘，弹簧挤密并带拇指弹起，显示 +1、+2、+3。加号的两翼变成箭头。
 
-[下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-spring.zip) · [读源码](../source/35-like-spring.js)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-spring) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-spring.zip) · [读源码](../source/35-like-spring.js)
 
 <a id="effect-35-like-arrow"></a>
 
@@ -87,7 +87,7 @@
 
 按住蓄力，向心形轮廓外后拉，松手射中，箭羽短暂震颤。只计一次，从 76 到 77，心面化作小磁珠。
 
-[下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-arrow.zip) · [读源码](../source/35-like-arrow.js)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-arrow) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-arrow.zip) · [读源码](../source/35-like-arrow.js)
 
 <a id="effect-35-like-beads"></a>
 
@@ -95,7 +95,7 @@
 
 点三次，三波带有高光的金属珠由散到聚，读数由 85 到 88。磁珠向下收进长按键。
 
-[下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-beads.zip) · [读源码](../source/35-like-beads.js)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-beads) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-beads.zip) · [读源码](../source/35-like-beads.js)
 
 <a id="effect-35-like-hold"></a>
 
@@ -103,4 +103,4 @@
 
 按住后连续 15 次加分，从 201 连到 216，飞出的爱心分散成十张卡片。
 
-[下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-hold.zip) · [读源码](../source/35-like-hold.js)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=35-like-hold) · [下载源码 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-like-hold.zip) · [读源码](../source/35-like-hold.js)
