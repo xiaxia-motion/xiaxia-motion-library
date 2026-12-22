@@ -8,7 +8,7 @@
 
 <br>
 
-[**在线展馆**](https://xiaxia-motion.github.io/xiaxia-motion-library/) &nbsp;·&nbsp; [**动效官网**](https://xiaxialab.com/) &nbsp;·&nbsp; [**最新第 34 期**](notes/note-34.md) &nbsp;·&nbsp; [**粉丝 UI**](粉丝UI需求/) &nbsp;·&nbsp; [**微信交流**](#contact)
+[**在线展馆**](https://xiaxia-motion.github.io/xiaxia-motion-library/) &nbsp;·&nbsp; [**免费领个人网站**](#contact) &nbsp;·&nbsp; [**最新第 34 期**](notes/note-34.md) &nbsp;·&nbsp; [**粉丝 UI**](粉丝UI需求/) &nbsp;·&nbsp; [**微信交流**](#contact)
 
 </div>
 
@@ -24,17 +24,19 @@
 
 | 步骤 | 说明 |
 | :--- | :--- |
-| **01 · 在线试玩** | 打开 [在线展馆](https://xiaxia-motion.github.io/xiaxia-motion-library/) 按关键词或期号试玩并复制提示词；国内直连也可访问 [动效官网](https://xiaxialab.com/)。 |
+| **01 · 在线试玩** | 打开 [在线展馆](https://xiaxia-motion.github.io/xiaxia-motion-library/) 按关键词或期号试玩并复制提示词；如需国内直连访问 4,818 件动效与 323 个 UI 词条，请[加微信免费领个人网站](#contact)。 |
 | **02 · 本地运行** | 在下表进入对应「源码」页，下载单个动效 ZIP，解压后双击 `index.html` 即可断网体验。 |
 | **03 · AI 二创** | 用任意 AI 编程工具打开解压后的文件夹，把包内 `提示词.txt` 发给 AI，说明要改的配色或交互。 |
 
 <a id="contact"></a>
 
-## 联系与交流
+## 领取个人网站 & 联系交流
+
+如需**国内直连免费访问个人动效网站**（收录 **4,818 件**可互动 UI 动效组件 + **323 个** UI 图解词条，悬停即试玩、一键下载离线源码包与复制提示词），或 GitHub 打不开要离线包、进群同步更新、求复刻/合作，欢迎加微信联系：
 
 微信号：**`xiaxia4154`**
 
-添加请备注「**进群 / 离线包 / 求复刻 / 合作**」——备注「进群」拉你进 **夏夏的 AI 灵感粉丝群**。
+添加请备注「**网站 / 进群 / 离线包 / 求复刻 / 合作**」——备注「**网站**」免费领个人网站入口，备注「**进群**」拉你进 **夏夏的 AI 灵感粉丝群**。
 
 ## 全部 34 期目录
 
