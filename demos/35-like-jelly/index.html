@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>果冻爆赞 · 10种点赞UI · 夏夏的AI灵感</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F5EFE4' stroke='%23CC371F' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../embed-stage.css"><style>
+html.xiaxia-embed main > #stageWrap{container-type:size;width:100%!important;display:grid;place-items:center;grid-template:minmax(0,1fr)/minmax(0,1fr);background:transparent;box-shadow:none;border-radius:0;overflow:visible}
+html.xiaxia-embed #stageWrap>canvas{width:auto;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:16px;box-shadow:0 4px 12px #0b183414}
+@supports (width:1cqw){html.xiaxia-embed #stageWrap>canvas{width:min(100cqw,calc(400cqh / 3));height:auto}}
+html.xiaxia-embed #stageWrap:has(:focus-visible){outline:none}
+html.xiaxia-embed #stageWrap>canvas:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style><style>
+/* 展馆已有切换和声音按钮，保留画面内的复位、操作提示与读数。 */
+html.xiaxia-embed #panel > #mode,html.xiaxia-embed #panel > #sound,html.xiaxia-embed #status{display:none!important}
+html.xiaxia-embed #panel{width:100%;flex-wrap:nowrap;gap:8px;padding:6px}
+html.xiaxia-embed #panel #restart{flex:0 0 auto;min-width:58px}
+html.xiaxia-embed #panel #gesture{font-size:clamp(12px,3.2vw,14px);margin:0}
+html.xiaxia-embed #panel #value{min-width:0}
+html.xiaxia-embed #panel #actions,html.xiaxia-embed #panel #timeline{flex:1 1 auto;gap:6px}
+@media (max-width:360px){html.xiaxia-embed #panel #play{padding:6px}}
+</style>
+</head>
+<body class="light">
+<main>
+  <header><h1>果冻爆赞</h1><span>10种点赞UI　/　夏夏的AI灵感</span></header>
+  <div class="stage" id="stageWrap">
+    <canvas id="stage" width="1440" height="1080" aria-describedby="status">连按三下，等果冻心冲破一千。</canvas>
+  </div>
+  <fieldset id="panel" aria-label="演示和操作">
+    <button type="button" id="mode" aria-pressed="false">自己操作</button>
+    <button type="button" id="restart">重播</button>
+    <button type="button" id="sound" aria-pressed="false">开启声音</button>
+    <div id="timeline">
+      <button type="button" id="play" aria-label="暂停演示">暂停</button>
+      <input type="range" id="time" min="0" max="2" step=".001" aria-label="演示时间">
+      <output id="readout" for="time" aria-live="off"></output>
+    </div>
+    <div id="actions" hidden><span id="gesture">连按三下，等果冻心冲破一千。</span><output id="value" aria-live="off"></output></div>
+  </fieldset>
+  <p id="status">连按三下，等果冻心冲破一千。</p>
+</main>
+<script src="settings.js"></script>
+<script src="sound.js"></script>
+<script src="effect.js"></script>
+<script src="viewer.js"></script>
+<script src="../../embed-stage.js" defer></script>
+</body>
+</html>
