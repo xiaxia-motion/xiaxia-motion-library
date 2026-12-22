@@ -100,3 +100,9 @@ settings.js 中 start、end 使用秒，fps 为取样频率，speed 为播放倍
 只需引入对应的 effect.js。用 XiaxiaKnobs.detent.mount(canvas, { value: 6 / 9 }) 显示 7 档的磁吸旋钮。画布使用 4∶3 最合适。接口支持圆周拖动、轴心拖动、轻点与键盘。可用 onInput 接收 0 到 1 的数值，卸载时调用返回对象的 destroy()。演示与手势共用 Canvas 2D 材质，浏览器合成操作音。
 
 [十款源码、参数与提示词](notes/note-34.md) · [整套下载](zips/34-knobs.zip)
+
+## 第 35 期 · 10种点赞UI
+
+引入单款 effect.js 后，用 XiaxiaLikes.neon.mount(canvas) 绑定霓虹通电。建议使用 4∶3 画布。支持点按、连按、按住蓄力和松手续按，每一款均可单独运行。用 onChange 读取计数，卸载时调用返回对象的 destroy()。
+
+[十款源码、用法与提示词](notes/note-35.md) · [整套下载](zips/35-likes.zip)
