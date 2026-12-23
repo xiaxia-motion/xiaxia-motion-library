@@ -5038,7 +5038,8 @@
     "zip": "zips/36-pull-jelly.zip",
     "interaction": true,
     "notePage": "notes/note-36.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=36-pull-jelly"
   },
   {
     "note": 36,
@@ -5053,7 +5054,8 @@
     "zip": "zips/36-pull-duck.zip",
     "interaction": true,
     "notePage": "notes/note-36.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=36-pull-duck"
   },
   {
     "note": 36,
@@ -5068,7 +5070,8 @@
     "zip": "zips/36-pull-cat.zip",
     "interaction": true,
     "notePage": "notes/note-36.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=36-pull-cat"
   },
   {
     "note": 36,
@@ -5083,7 +5086,8 @@
     "zip": "zips/36-pull-lamp.zip",
     "interaction": true,
     "notePage": "notes/note-36.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=36-pull-lamp"
   },
   {
     "note": 36,
@@ -5098,7 +5102,8 @@
     "zip": "zips/36-pull-capsule.zip",
     "interaction": true,
     "notePage": "notes/note-36.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=36-pull-capsule"
   },
   {
     "note": 36,
@@ -5113,7 +5118,8 @@
     "zip": "zips/36-pull-coffee.zip",
     "interaction": true,
     "notePage": "notes/note-36.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=36-pull-coffee"
   },
   {
     "note": 36,
@@ -5128,7 +5134,8 @@
     "zip": "zips/36-pull-rocket.zip",
     "interaction": true,
     "notePage": "notes/note-36.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=36-pull-rocket"
   },
   {
     "note": 36,
@@ -5143,7 +5150,8 @@
     "zip": "zips/36-pull-rainbow.zip",
     "interaction": true,
     "notePage": "notes/note-36.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=36-pull-rainbow"
   },
   {
     "note": 36,
@@ -5158,7 +5166,8 @@
     "zip": "zips/36-pull-vinyl.zip",
     "interaction": true,
     "notePage": "notes/note-36.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=36-pull-vinyl"
   },
   {
     "note": 36,
@@ -5173,6 +5182,7 @@
     "zip": "zips/36-pull-frog.zip",
     "interaction": true,
     "notePage": "notes/note-36.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=36-pull-frog"
   }
 ]
