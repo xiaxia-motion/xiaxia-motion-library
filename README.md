@@ -2,23 +2,23 @@
 
 # 夏夏的AI灵感 · 动效源码库
 
-**35 期视频主题** &nbsp;·&nbsp; **332 组独立动效** &nbsp;·&nbsp; **235 组真实交互**
+**36 期视频主题** &nbsp;·&nbsp; **342 组独立动效** &nbsp;·&nbsp; **245 组真实交互**
 
 <sub>全部开源 · 零后端依赖 · MIT 协议可自由二创</sub>
 
 <br>
 
-[**在线展馆**](https://xiaxia-motion.github.io/xiaxia-motion-library/) &nbsp;·&nbsp; [**免费领个人网站**](#contact) &nbsp;·&nbsp; [**最新第 35 期**](notes/note-35.md) &nbsp;·&nbsp; [**粉丝 UI**](粉丝UI需求/) &nbsp;·&nbsp; [**微信交流**](#contact)
+[**在线展馆**](https://xiaxia-motion.github.io/xiaxia-motion-library/) &nbsp;·&nbsp; [**免费领个人网站**](#contact) &nbsp;·&nbsp; [**最新第 36 期**](notes/note-36.md) &nbsp;·&nbsp; [**粉丝 UI**](粉丝UI需求/) &nbsp;·&nbsp; [**微信交流**](#contact)
 
 </div>
 
 ## 最新更新
 
-> **第 35 期 · [10种点赞UI](notes/note-35.md)** &nbsp;`12-22`
+> **第 36 期 · [10种下拉刷新UI](notes/note-36.md)** &nbsp;`12-23`
 >
-> 把霓虹爱心点到 520，连按三下翻到一万，按住再松手让一箭穿心。
+> 往下拉一把，松手点亮玻璃灯、发射弹弓火箭，或让青蛙跳起来吃金币。
 >
-> [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=35) &nbsp;·&nbsp; [下载整套源码](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/35-likes.zip) &nbsp;·&nbsp; [单个组件与提示词](notes/note-35.md)
+> [下载整套源码](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/36-pull-refresh.zip) &nbsp;·&nbsp; [单个组件与提示词](notes/note-36.md)
 
 ## 快速上手
 
@@ -38,11 +38,12 @@
 
 添加请备注「**网站 / 进群 / 离线包 / 求复刻 / 合作**」——备注「**网站**」免费领个人网站入口，备注「**进群**」拉你进 **夏夏的 AI 灵感粉丝群**。
 
-## 全部 35 期目录
+## 全部 36 期目录
 
 | 期数 | 日期 | 主题 | 规模 | 入口 |
 | :---: | :---: | :--- | :---: | :---: |
 | 📌 | — | [**粉丝UI需求**](粉丝UI需求/)<br><sub>按粉丝需求制作的界面与交互动效，附离线演示和完整源码</sub> | 1 套 · 置顶 | [预览与下载](粉丝UI需求/) |
+| `36` | 12-23 | [**10种下拉刷新UI**](notes/note-36.md)<br><sub>往下拉一把，松手点亮玻璃灯、发射弹弓火箭，或让青蛙跳起来吃金币</sub> | 10 组 · 全交互 | [整套下载](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/36-pull-refresh.zip) · [源码](notes/note-36.md) |
 | `35` | 12-22 | [**10种点赞UI**](notes/note-35.md)<br><sub>把霓虹爱心点到 520，连按三下翻到一万，按住再松手让一箭穿心</sub> | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=35) · [源码](notes/note-35.md) |
 | `34` | 12-20 | [**10种旋钮UI**](notes/note-34.md)<br><sub>拧动磁吸旋钮、放开惯性飞轮、来回搓动黑胶唱片，转一圈掉出扭蛋</sub> | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=34) · [源码](notes/note-34.md) |
 | `33` | 12-20 | [**10种滑块UI**](notes/note-33.md)<br><sub>拉伸橡皮筋、放大刻度、拨动倍速档，拖动双环选价格区间</sub> | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=33) · [源码](notes/note-33.md) |
@@ -83,9 +84,9 @@
 
 | 路径 | 说明 |
 | :--- | :--- |
-| [`notes/`](notes/) | 全部 35 期中文说明页、每组提示词与下载入口 |
-| [`zips/`](zips/) | 全部 332 组开箱即用独立离线源码 ZIP 包 |
-| [`source/`](source/) | 全部 332 组核心源码文件，支持在线直接浏览 |
+| [`notes/`](notes/) | 全部 36 期中文说明页、每组提示词与下载入口 |
+| [`zips/`](zips/) | 全部 342 组开箱即用独立离线源码 ZIP 包 |
+| [`source/`](source/) | 全部 342 组核心源码文件，支持在线直接浏览 |
 | [`粉丝UI需求/`](粉丝UI需求/) | 按粉丝需求定制的界面与交互动效合集 |
 | [`TECHNICAL.md`](TECHNICAL.md) | 运行环境、时间线控制与技术栈说明 |
 | [`catalog.json`](catalog.json) · [`LICENSE`](LICENSE) | 机器可读目录索引与原创代码 MIT 开源许可 |

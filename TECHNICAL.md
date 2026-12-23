@@ -106,3 +106,9 @@ settings.js 中 start、end 使用秒，fps 为取样频率，speed 为播放倍
 引入单款 effect.js 后，用 XiaxiaLikes.neon.mount(canvas) 绑定霓虹通电。建议使用 4∶3 画布。支持点按、连按、按住蓄力和松手续按，每一款均可单独运行。用 onChange 读取计数，卸载时调用返回对象的 destroy()。
 
 [十款源码、用法与提示词](notes/note-35.md) · [整套下载](zips/35-likes.zip)
+
+## 第 36 期 · 10种下拉刷新UI
+
+引入单款 effect.js 后，用 XiaxiaPull.lamp.mount(canvas, { onRefresh }) 绑定拉绳开灯。推荐 4∶3 画布。支持鼠标、触屏、键盘、短拉取消与重复刷新。onRefresh 可返回 Promise，卸载时调用返回对象的 destroy()。
+
+[十款源码、用法与提示词](notes/note-36.md) · [整套下载](zips/36-pull-refresh.zip)
