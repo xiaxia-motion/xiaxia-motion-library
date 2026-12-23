@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>夏夏的AI灵感 · 动效在线展馆</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F5EFE4' stroke='%23CC371F' stroke-width='2'/%3E%3Crect x='7' y='7' width='18' height='3' rx='1' fill='%23CC371F'/%3E%3Crect x='7' y='14' width='18' height='11' rx='3' fill='%231C1A17'/%3E%3C/svg%3E">
-<meta name="description" content="夏夏的AI灵感动效在线展馆，35 期往期视频主题、332 组开源独立动效，一屏免滑直接试玩、支持打汉字与开启音效、一键复制提示词与下载源码 ZIP。">
+<meta name="description" content="夏夏的AI灵感动效在线展馆，36 期往期视频主题、342 组开源独立动效，一屏免滑直接试玩、支持打汉字与开启音效、一键复制提示词与下载源码 ZIP。">
 <style>
   /* 夏夏的AI灵感 · 官方 A 版「暖纸刊物」视觉系统（同一刊物里的不同世界） */
   :root {
@@ -1014,8 +1014,8 @@
     .modal-backdrop { padding: 0; }
     .modal { height: 100dvh; max-height: 100dvh; border-radius: 0; border: 0; }
     .modal-head { padding: 10px 12px; }
-    .modal:has(#modalFrame[src*="35-like-"]) .modal-controls{gap:4px;width:100%;justify-content:space-between}
-    .modal:has(#modalFrame[src*="35-like-"]) .modal-controls .btn-sm{padding:0 clamp(3px,1.8vw,10px);font-size:clamp(11px,3.15vw,12.5px);height:36px}
+    .modal:has(#modalFrame:is([src*="35-like-"],[src*="36-pull-"])) .modal-controls{gap:4px;width:100%;justify-content:space-between}
+    .modal:has(#modalFrame:is([src*="35-like-"],[src*="36-pull-"])) .modal-controls .btn-sm{padding:0 clamp(3px,1.8vw,10px);font-size:clamp(11px,3.15vw,12.5px);height:36px}
 
     .modal-stage-wrap { height: 56dvh; min-height: 360px; }
   }
@@ -1064,7 +1064,7 @@
       </div>
       <aside class="placard">
         <div class="placard-meta">
-          <span class="issue-chip" id="heroIssueChip">第 35 期</span>
+          <span class="issue-chip" id="heroIssueChip">第 36 期</span>
           <span id="heroTools">Canvas</span>
         </div>
         <h2 class="placard-title" id="heroTitle">加载展品中…</h2>
@@ -1111,7 +1111,7 @@
     <div id="issueList" class="issue-list"></div>
     <div id="emptyBox" class="empty-box" hidden>
       <p>没有找到匹配的期数或动效组件。</p>
-      <button id="resetSearchBtn" class="btn btn-primary btn-sm" type="button">恢复查看全部 35 期</button>
+      <button id="resetSearchBtn" class="btn btn-primary btn-sm" type="button">恢复查看全部 36 期</button>
     </div>
   </section>
 
@@ -1126,7 +1126,7 @@
   <div class="modal">
     <div class="modal-head">
       <div class="modal-title-wrap">
-        <span class="modal-sub" id="modalSub">第 35 期</span>
+        <span class="modal-sub" id="modalSub">第 36 期</span>
         <h2 class="modal-title" id="modalTitle">展品标题</h2>
       </div>
       <div class="modal-controls">
@@ -1274,7 +1274,7 @@
     $('heroTheaterBtn').style.gridColumn = showSound ? '' : '1 / -1';
     updateScrollCue($('heroScrollCue'), live);
 
-    if (item.note===35) {
+    if (item.note===35 || item.note===36) {
       $('heroHint').textContent = item.summary + ' 开启声音可听到每次操作的反馈。';
     } else if (item.note===33 || item.note===34) {
       $('heroHint').textContent = item.note===34 ? '按住旋钮转一圈，或从中心向上拖动。开启声音可听到每一档的反馈。' : '直接拖动滑块，或用方向键微调。开启声音可听到滑动反馈。';
@@ -1518,7 +1518,7 @@
         ghLink.target = '_blank';
         ghLink.rel = 'noopener';
         ghLink.textContent = 'GitHub 本期目录';
-        const bundles = {32:'32-afterglow.zip',33:'33-sliders.zip',34:'34-knobs.zip',35:'35-likes.zip'};
+        const bundles = {32:'32-afterglow.zip',33:'33-sliders.zip',34:'34-knobs.zip',35:'35-likes.zip',36:'36-pull-refresh.zip'};
         if (bundles[note.note]) {
           const all = document.createElement('a');
           all.className = 'tray-link';
@@ -1640,7 +1640,7 @@
     state.modalSubpageMode = item.hasInteractiveSubpage ? 'interactive' : 'demo';
     state.modalLive = {
       hasMode: item.interactive && !item.hasInteractiveSubpage,
-      mode: (item.supportsChinese || [33,34,35].includes(item.note)) ? 'live' : 'demo',
+      mode: (item.supportsChinese || [33,34,35,36].includes(item.note)) ? 'live' : 'demo',
       hasSound: item.hasSound,
       soundOn: false,
       supportsChinese: item.supportsChinese,
@@ -1674,10 +1674,16 @@
 
     const targetUrl = item.hasInteractiveSubpage
       ? withEmbed(item.interactiveUrl)
-      : withEmbed(item.demoUrl, (item.supportsChinese || [33,34,35].includes(item.note)) ? 'mode=live' : '');
+      : withEmbed(item.demoUrl, (item.supportsChinese || [33,34,35,36].includes(item.note)) ? 'mode=live' : '');
     $('modalFrame').src = targetUrl;
 
     $('modalBackdrop').classList.add('open');
+    // 下拉刷新在手机上需保留完整的拖动空间，复制提示词后切款回到舞台。
+    if (item.note===36) {
+      $('modalBackdrop').querySelector('.modal-body').scrollTop=0;
+      $('modalBackdrop').querySelector('.modal-side').scrollTop=0;
+      $('modalPrompt').scrollTop=0;
+    }
     document.body.style.overflow = 'hidden';
     syncModalControls();
 
@@ -1745,7 +1751,7 @@
   }
 
   async function init() {
-    const resp = await fetch('gallery-data.json?v=35');
+    const resp = await fetch('gallery-data.json?v=36');
     if (!resp.ok) throw new Error('展馆数据加载失败');
     state.data = await resp.json();
 
