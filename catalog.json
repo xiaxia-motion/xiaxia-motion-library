@@ -5198,7 +5198,8 @@
     "zip": "zips/37-nav-label.zip",
     "interaction": true,
     "notePage": "notes/note-37.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=37-nav-label"
   },
   {
     "note": 37,
@@ -5213,7 +5214,8 @@
     "zip": "zips/37-nav-island.zip",
     "interaction": true,
     "notePage": "notes/note-37.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=37-nav-island"
   },
   {
     "note": 37,
@@ -5228,7 +5230,8 @@
     "zip": "zips/37-nav-spring.zip",
     "interaction": true,
     "notePage": "notes/note-37.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=37-nav-spring"
   },
   {
     "note": 37,
@@ -5243,7 +5246,8 @@
     "zip": "zips/37-nav-lens.zip",
     "interaction": true,
     "notePage": "notes/note-37.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=37-nav-lens"
   },
   {
     "note": 37,
@@ -5258,7 +5262,8 @@
     "zip": "zips/37-nav-flip.zip",
     "interaction": true,
     "notePage": "notes/note-37.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=37-nav-flip"
   },
   {
     "note": 37,
@@ -5273,7 +5278,8 @@
     "zip": "zips/37-nav-orbit.zip",
     "interaction": true,
     "notePage": "notes/note-37.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=37-nav-orbit"
   },
   {
     "note": 37,
@@ -5288,7 +5294,8 @@
     "zip": "zips/37-nav-bookmark.zip",
     "interaction": true,
     "notePage": "notes/note-37.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=37-nav-bookmark"
   },
   {
     "note": 37,
@@ -5303,7 +5310,8 @@
     "zip": "zips/37-nav-spotlight.zip",
     "interaction": true,
     "notePage": "notes/note-37.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=37-nav-spotlight"
   },
   {
     "note": 37,
@@ -5318,7 +5326,8 @@
     "zip": "zips/37-nav-split.zip",
     "interaction": true,
     "notePage": "notes/note-37.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=37-nav-split"
   },
   {
     "note": 37,
@@ -5333,6 +5342,7 @@
     "zip": "zips/37-nav-ink.zip",
     "interaction": true,
     "notePage": "notes/note-37.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=37-nav-ink"
   }
 ]
