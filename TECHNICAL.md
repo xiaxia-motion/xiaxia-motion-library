@@ -112,3 +112,9 @@ settings.js 中 start、end 使用秒，fps 为取样频率，speed 为播放倍
 引入单款 effect.js 后，用 XiaxiaPull.lamp.mount(canvas, { onRefresh }) 绑定拉绳开灯。推荐 4∶3 画布。支持鼠标、触屏、键盘、短拉取消与重复刷新。onRefresh 可返回 Promise，卸载时调用返回对象的 destroy()。
 
 [十款源码、用法与提示词](notes/note-36.md) · [整套下载](zips/36-pull-refresh.zip)
+
+## 第 37 期 · 10种底部导航UI
+
+引入单款 effect.js 后，用 XiaxiaNav.bookmark.mount(canvas, { onChange }) 绑定抽屉书签。onChange(index, item) 返回选中的页面索引和名称，重复点按触发 onReselect。完整画布为 1440×1080，也可用 1440×600 搭配 compact 和 transparent。卸载时调用返回对象的 destroy()。
+
+[十款源码、用法与提示词](notes/note-37.md) · [整套下载](zips/37-bottom-nav.zip)
