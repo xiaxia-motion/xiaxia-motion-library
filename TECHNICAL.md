@@ -118,3 +118,9 @@ settings.js 中 start、end 使用秒，fps 为取样频率，speed 为播放倍
 引入单款 effect.js 后，用 XiaxiaNav.bookmark.mount(canvas, { onChange }) 绑定抽屉书签。onChange(index, item) 返回选中的页面索引和名称，重复点按触发 onReselect。完整画布为 1440×1080，也可用 1440×600 搭配 compact 和 transparent。卸载时调用返回对象的 destroy()。
 
 [十款源码、用法与提示词](notes/note-37.md) · [整套下载](zips/37-bottom-nav.zip)
+
+## 第 38 期 · 10种计数UI
+
+引入单款 effect.js 后，用 XiaxiaCount.flip.mount(canvas, { initial: 7, onChange }) 绑定机械翻页。onChange(value, info) 返回数量、前值和操作来源。用返回对象的 setValue 更新数量，reset 复位。完整画布为 1440×1080，也可用 1440×680 搭配 compact 和 transparent。卸载时调用返回对象的 destroy()。
+
+[十款源码、用法与提示词](notes/note-38.md) · [整套下载](zips/38-counters.zip)
