@@ -5358,7 +5358,8 @@
     "zip": "zips/38-count-roll.zip",
     "interaction": true,
     "notePage": "notes/note-38.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=38-count-roll"
   },
   {
     "note": 38,
@@ -5373,7 +5374,8 @@
     "zip": "zips/38-count-drop.zip",
     "interaction": true,
     "notePage": "notes/note-38.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=38-count-drop"
   },
   {
     "note": 38,
@@ -5388,7 +5390,8 @@
     "zip": "zips/38-count-flip.zip",
     "interaction": true,
     "notePage": "notes/note-38.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=38-count-flip"
   },
   {
     "note": 38,
@@ -5403,7 +5406,8 @@
     "zip": "zips/38-count-drag.zip",
     "interaction": true,
     "notePage": "notes/note-38.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=38-count-drag"
   },
   {
     "note": 38,
@@ -5418,7 +5422,8 @@
     "zip": "zips/38-count-hold.zip",
     "interaction": true,
     "notePage": "notes/note-38.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=38-count-hold"
   },
   {
     "note": 38,
@@ -5433,7 +5438,8 @@
     "zip": "zips/38-count-rocker.zip",
     "interaction": true,
     "notePage": "notes/note-38.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=38-count-rocker"
   },
   {
     "note": 38,
@@ -5448,7 +5454,8 @@
     "zip": "zips/38-count-stack.zip",
     "interaction": true,
     "notePage": "notes/note-38.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=38-count-stack"
   },
   {
     "note": 38,
@@ -5463,7 +5470,8 @@
     "zip": "zips/38-count-matrix.zip",
     "interaction": true,
     "notePage": "notes/note-38.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=38-count-matrix"
   },
   {
     "note": 38,
@@ -5478,7 +5486,8 @@
     "zip": "zips/38-count-capsule.zip",
     "interaction": true,
     "notePage": "notes/note-38.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=38-count-capsule"
   },
   {
     "note": 38,
@@ -5493,6 +5502,7 @@
     "zip": "zips/38-count-glass.zip",
     "interaction": true,
     "notePage": "notes/note-38.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=38-count-glass"
   }
 ]

@@ -18,7 +18,7 @@
 >
 > 看 09 翻到 10，横拉把手改数，长按减号加速，再把胶囊收成一个加号。
 >
-> [下载整套源码](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/38-counters.zip) &nbsp;·&nbsp; [单个组件与提示词](notes/note-38.md)
+> [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=38) &nbsp;·&nbsp; [下载整套源码](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/38-counters.zip) &nbsp;·&nbsp; [单个组件与提示词](notes/note-38.md)
 
 ## 快速上手
 
@@ -43,7 +43,7 @@
 | 期数 | 日期 | 主题 | 规模 | 入口 |
 | :---: | :---: | :--- | :---: | :---: |
 | 📌 | — | [**粉丝UI需求**](粉丝UI需求/)<br><sub>按粉丝需求制作的界面与交互动效，附离线演示和完整源码</sub> | 1 套 · 置顶 | [预览与下载](粉丝UI需求/) |
-| `38` | 12-26 | [**10种计数UI**](notes/note-38.md)<br><sub>看 09 翻到 10，横拉把手改数，长按减号加速，再把胶囊收成一个加号</sub> | 10 组 · 全交互 | [整套下载](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/38-counters.zip) · [源码](notes/note-38.md) |
+| `38` | 12-26 | [**10种计数UI**](notes/note-38.md)<br><sub>看 09 翻到 10，横拉把手改数，长按减号加速，再把胶囊收成一个加号</sub> | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=38) · [源码](notes/note-38.md) |
 | `37` | 12-25 | [**10种底部导航UI**](notes/note-37.md)<br><sub>点按抽出彩色书签，横拖一颗墨滴，看它在五个入口之间拉伸、收拢</sub> | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=37) · [源码](notes/note-37.md) |
 | `36` | 12-23 | [**10种下拉刷新UI**](notes/note-36.md)<br><sub>往下拉一把，松手点亮玻璃灯、发射弹弓火箭，或让青蛙跳起来吃金币</sub> | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=36) · [源码](notes/note-36.md) |
 | `35` | 12-22 | [**10种点赞UI**](notes/note-35.md)<br><sub>把霓虹爱心点到 520，连按三下翻到一万，按住再松手让一箭穿心</sub> | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=35) · [源码](notes/note-35.md) |
