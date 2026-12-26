@@ -1653,7 +1653,7 @@
     $('modalTitle').textContent = item.name;
     $('modalPromptHeading').textContent = item.note===32 ? '组件复刻提示词' : '原片中文提示词';
     $('modalPrompt').textContent = item.prompt || '（暂无独立提示词）';
-    const dur = item.duration ? `${item.duration} 秒循环` : '实时交互';
+    const dur = item.duration ? `${item.note===38 ? Number(item.duration).toFixed(2) : item.duration} 秒循环` : '实时交互';
     $('modalTech').textContent = `实现技术：${item.tools || '纯前端'} · 形态：${dur} · 解压 ZIP 后双击 index.html 即可断网运行。`;
     $('modalZipBtn').href = item.zipUrl;
     $('modalSrcBtn').href = item.sourceUrl;
