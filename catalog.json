@@ -5518,7 +5518,8 @@
     "zip": "zips/39-color-beads.zip",
     "interaction": true,
     "notePage": "notes/note-39.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=39-color-beads"
   },
   {
     "note": 39,
@@ -5533,7 +5534,8 @@
     "zip": "zips/39-color-spectrum.zip",
     "interaction": true,
     "notePage": "notes/note-39.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=39-color-spectrum"
   },
   {
     "note": 39,
@@ -5548,7 +5550,8 @@
     "zip": "zips/39-color-fan.zip",
     "interaction": true,
     "notePage": "notes/note-39.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=39-color-fan"
   },
   {
     "note": 39,
@@ -5563,7 +5566,8 @@
     "zip": "zips/39-color-wheel.zip",
     "interaction": true,
     "notePage": "notes/note-39.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=39-color-wheel"
   },
   {
     "note": 39,
@@ -5578,7 +5582,8 @@
     "zip": "zips/39-color-grid.zip",
     "interaction": true,
     "notePage": "notes/note-39.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=39-color-grid"
   },
   {
     "note": 39,
@@ -5593,7 +5598,8 @@
     "zip": "zips/39-color-loupe.zip",
     "interaction": true,
     "notePage": "notes/note-39.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=39-color-loupe"
   },
   {
     "note": 39,
@@ -5608,7 +5614,8 @@
     "zip": "zips/39-color-tone.zip",
     "interaction": true,
     "notePage": "notes/note-39.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=39-color-tone"
   },
   {
     "note": 39,
@@ -5623,7 +5630,8 @@
     "zip": "zips/39-color-strips.zip",
     "interaction": true,
     "notePage": "notes/note-39.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=39-color-strips"
   },
   {
     "note": 39,
@@ -5638,7 +5646,8 @@
     "zip": "zips/39-color-rgb.zip",
     "interaction": true,
     "notePage": "notes/note-39.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=39-color-rgb"
   },
   {
     "note": 39,
@@ -5653,6 +5662,7 @@
     "zip": "zips/39-color-book.zip",
     "interaction": true,
     "notePage": "notes/note-39.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=39-color-book"
   }
 ]
