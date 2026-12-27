@@ -124,3 +124,9 @@ settings.js 中 start、end 使用秒，fps 为取样频率，speed 为播放倍
 引入单款 effect.js 后，用 XiaxiaCount.flip.mount(canvas, { initial: 7, onChange }) 绑定机械翻页。onChange(value, info) 返回数量、前值和操作来源。用返回对象的 setValue 更新数量，reset 复位。完整画布为 1440×1080，也可用 1440×680 搭配 compact 和 transparent。卸载时调用返回对象的 destroy()。
 
 [十款源码、用法与提示词](notes/note-38.md) · [整套下载](zips/38-counters.zip)
+
+## 第 39 期 · 10种选色UI
+
+单独引入 effect.js。使用 XiaxiaColor.fan.mount(canvas, { initial: 4, onChange }) 绑定纸扇选色器。onChange(hex, info) 返回目标色、选值、前值和操作来源，onPreview 可跟随过渡色。用 player.setValue(2) 选中第三张卡，player.reset() 复位，player.destroy() 卸载。色相、取样坐标、明暗和 RGB 的输入格式分别见单款 README。
+
+[十款源码、用法与提示词](notes/note-39.md) · [整套下载](zips/39-color-pickers.zip)
