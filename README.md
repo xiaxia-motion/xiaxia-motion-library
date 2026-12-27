@@ -8,7 +8,7 @@
 
 <br>
 
-[**在线展馆**](https://xiaxia-motion.github.io/xiaxia-motion-library/) &nbsp;·&nbsp; [**免费领个人网站**](#contact) &nbsp;·&nbsp; [**最新第 39 期**](notes/note-39.md) &nbsp;·&nbsp; [**粉丝 UI**](粉丝UI需求/) &nbsp;·&nbsp; [**微信交流**](#contact)
+[**在线展馆**](https://xiaxia-motion.github.io/xiaxia-motion-library/) &nbsp;·&nbsp; [**免费领个人网站**](#contact) &nbsp;·&nbsp; [**最新第 39 期**](notes/note-39.md) &nbsp;·&nbsp; [**粉丝 UI**](粉丝UI需求/) &nbsp;·&nbsp; [**微信交流**](#contact) &nbsp;·&nbsp; [**贡献者**](#project-contributors)
 
 </div>
 
@@ -93,6 +93,14 @@
 | [`粉丝UI需求/`](粉丝UI需求/) | 按粉丝需求定制的界面与交互动效合集 |
 | [`TECHNICAL.md`](TECHNICAL.md) | 运行环境、时间线控制与技术栈说明 |
 | [`catalog.json`](catalog.json) · [`LICENSE`](LICENSE) | 机器可读目录索引与原创代码 MIT 开源许可 |
+
+<a id="project-contributors"></a>
+
+## 贡献者
+
+<a href="https://github.com/XIaoyangneoxjyy"><img src="https://avatars.githubusercontent.com/u/350222567?v=4" width="48" height="48" align="middle" alt="小杨同学的 GitHub 头像"></a> &nbsp; [**小杨同学** · @XIaoyangneoxjyy](https://github.com/XIaoyangneoxjyy)
+
+感谢小杨同学通过 [PR #1](https://github.com/xiaxia-motion/xiaxia-motion-library/pull/1) 贡献[本地展厅与 MCP 服务](xiaxia-studio/)。现在可以在电脑上预览动效，也可以让 AI 助手直接查找组件、读取源码和提示词。
 
 <br>
 
