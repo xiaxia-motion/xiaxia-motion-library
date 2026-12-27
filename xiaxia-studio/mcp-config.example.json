@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "xiaxia-motion-library": {
+      "command": "REPLACE_WITH_FULL_PATH_TO_PYTHON",
+      "args": [
+        "REPLACE_WITH_FULL_PATH_TO_XIAXIA_STUDIO/server/mcp_server.py",
+        "--repo",
+        "REPLACE_WITH_FULL_PATH_TO_XIAXIA_MOTION_LIBRARY"
+      ]
+    }
+  }
+}
