@@ -2,13 +2,13 @@
 
 <a id="nordic-top"></a>
 
-> [下载整套 72 件](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic.zip) · [全库首页](../README.md)
+> [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=40) · [下载整套 72 件](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic.zip) · [全库首页](../README.md)
 
 **找片中的控件**　按出场顺序点下面的名字。短片对造型和转场做了改编，这里可以逐个操作原型。
 
-[02 晨光拨动开关](../source/40-nordic-02-organic-toggle.html) · [53 五项浮动工具坞](../source/40-nordic-53-floating-dock.html) · [13 滑动提示胶囊](../source/40-nordic-13-quiet-tooltip.html) · [04 采光亮度滑尺](../source/40-nordic-04-quiet-slider.html) · [38 色温亮度滑盘](../source/40-nordic-38-color-temp-pad.html)
+[02 晨光拨动开关](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-02-organic-toggle) · [53 五项浮动工具坞](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-53-floating-dock) · [13 滑动提示胶囊](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-13-quiet-tooltip) · [04 采光亮度滑尺](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-04-quiet-slider) · [38 色温亮度滑盘](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-38-color-temp-pad)
 
-[27 六色材质色票](../source/40-nordic-27-material-swatches.html) · [46 波形播放器示意](../source/40-nordic-46-soundscape-player.html) · [47 专注倒计时环](../source/40-nordic-47-focus-timer-ring.html) · [45 四维环境雷达图](../source/40-nordic-45-air-radar.html) · [20 五叶评级](../source/40-nordic-20-leaf-rating.html)
+[27 六色材质色票](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-27-material-swatches) · [46 波形播放器示意](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-46-soundscape-player) · [47 专注倒计时环](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-47-focus-timer-ring) · [45 四维环境雷达图](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-45-air-radar) · [20 五叶评级](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-20-leaf-rating)
 
 **离线用**　解压 40-nordic.zip，打开 index.html，从封面同款的 46 波形播放器开始。点「片中 10 件」可按短片出场顺序查看，点「全部 72 件」返回完整目录。可按编号、名称或动作搜索。每件都有独立 HTML 页面和提示词，整套可断网运行。
 
@@ -21,98 +21,98 @@
 
 | 编号 | 组件与提示词 | 怎么玩 | 入口 |
 | --- | --- | --- | --- |
-| 01 | [胶囊保存键](#effect-40-nordic-01-calm-button) | 把指针移到保存键上，点击确认，再点一次回到待保存状态。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-01-calm-button.zip) · [源码](../source/40-nordic-01-calm-button.html) |
-| 02 | [晨光拨动开关](#effect-40-nordic-02-organic-toggle) | 点一下右侧开关开启晨间柔光，再点一次，观察白色圆珠和下方状态变化。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-02-organic-toggle.zip) · [源码](../source/40-nordic-02-organic-toggle.html) |
-| 03 | [四时段分段选择](#effect-40-nordic-03-air-tabs) | 从晨间切到黄昏，再用方向键换到静夜，查看各时段的照明建议。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-03-air-tabs.zip) · [源码](../source/40-nordic-03-air-tabs.html) |
-| 04 | [采光亮度滑尺](#effect-40-nordic-04-quiet-slider) | 拖动空心圆环从微暗滑到明亮，松手后用方向键微调照度。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-04-quiet-slider.zip) · [源码](../source/40-nordic-04-quiet-slider.html) |
-| 05 | [月信邮箱输入框](#effect-40-nordic-05-clean-input) | 先输入一段不完整的邮箱再移开焦点，补全后点清空键重试。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-05-clean-input.zip) · [源码](../source/40-nordic-05-clean-input.html) |
-| 06 | [日常待办清单](#effect-40-nordic-06-minimal-checkboxes) | 勾选剩余两项日常待办，看看全部完成的提示，再取消其中一项。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-06-minimal-checkboxes.zip) · [源码](../source/40-nordic-06-minimal-checkboxes.html) |
-| 07 | [折叠问答](#effect-40-nordic-07-whisper-accordion) | 点开第二个问题看答案，再点同一行收起，也可以直接换到下一题。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-07-whisper-accordion.zip) · [源码](../source/40-nordic-07-whisper-accordion.html) |
-| 08 | [双色浮动提示](#effect-40-nordic-08-calm-toast) | 分别点两种通知，把指针停在提示条上暂停计时，移开后继续。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-08-calm-toast.zip) · [源码](../source/40-nordic-08-calm-toast.html) |
+| 01 | [胶囊保存键](#effect-40-nordic-01-calm-button) | 把指针移到保存键上，点击确认，再点一次回到待保存状态。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-01-calm-button) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-01-calm-button.zip) · [源码](../source/40-nordic-01-calm-button.html) |
+| 02 | [晨光拨动开关](#effect-40-nordic-02-organic-toggle) | 点一下右侧开关开启晨间柔光，再点一次，观察白色圆珠和下方状态变化。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-02-organic-toggle) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-02-organic-toggle.zip) · [源码](../source/40-nordic-02-organic-toggle.html) |
+| 03 | [四时段分段选择](#effect-40-nordic-03-air-tabs) | 从晨间切到黄昏，再用方向键换到静夜，查看各时段的照明建议。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-03-air-tabs) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-03-air-tabs.zip) · [源码](../source/40-nordic-03-air-tabs.html) |
+| 04 | [采光亮度滑尺](#effect-40-nordic-04-quiet-slider) | 拖动空心圆环从微暗滑到明亮，松手后用方向键微调照度。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-04-quiet-slider) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-04-quiet-slider.zip) · [源码](../source/40-nordic-04-quiet-slider.html) |
+| 05 | [月信邮箱输入框](#effect-40-nordic-05-clean-input) | 先输入一段不完整的邮箱再移开焦点，补全后点清空键重试。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-05-clean-input) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-05-clean-input.zip) · [源码](../source/40-nordic-05-clean-input.html) |
+| 06 | [日常待办清单](#effect-40-nordic-06-minimal-checkboxes) | 勾选剩余两项日常待办，看看全部完成的提示，再取消其中一项。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-06-minimal-checkboxes) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-06-minimal-checkboxes.zip) · [源码](../source/40-nordic-06-minimal-checkboxes.html) |
+| 07 | [折叠问答](#effect-40-nordic-07-whisper-accordion) | 点开第二个问题看答案，再点同一行收起，也可以直接换到下一题。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-07-whisper-accordion) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-07-whisper-accordion.zip) · [源码](../source/40-nordic-07-whisper-accordion.html) |
+| 08 | [双色浮动提示](#effect-40-nordic-08-calm-toast) | 分别点两种通知，把指针停在提示条上暂停计时，移开后继续。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-08-calm-toast) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-08-calm-toast.zip) · [源码](../source/40-nordic-08-calm-toast.html) |
 
 ## 表单与浮层
 
 | 编号 | 组件与提示词 | 怎么玩 | 入口 |
 | --- | --- | --- | --- |
-| 09 | [新风模式单选](#effect-40-nordic-09-calm-radio) | 点选晨风、午暖或夜息，观察圆点和下方当前偏好如何切换。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-09-calm-radio.zip) · [源码](../source/40-nordic-09-calm-radio.html) |
-| 10 | [材质下拉选单](#effect-40-nordic-10-air-select) | 展开材质选单，用上下键移到原色亚麻，按回车确认选择。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-10-air-select.zip) · [源码](../source/40-nordic-10-air-select.html) |
-| 11 | [六格验证码](#effect-40-nordic-11-otp-pills) | 粘贴一串六位数字，按退格逐格退回，再试试一次清空。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-11-otp-pills.zip) · [源码](../source/40-nordic-11-otp-pills.html) |
-| 12 | [双端温区滑尺](#effect-40-nordic-12-range-breath) | 拖动左右圆环设置舒适温区，继续推近两端，观察另一端如何跟随。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-12-range-breath.zip) · [源码](../source/40-nordic-12-range-breath.html) |
-| 13 | [滑动提示胶囊](#effect-40-nordic-13-quiet-tooltip) | 把指针从日照图标移到清风和湿度图标，观察上方提示跟随移动。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-13-quiet-tooltip.zip) · [源码](../source/40-nordic-13-quiet-tooltip.html) |
-| 14 | [雾面归档确认框](#effect-40-nordic-14-calm-dialog) | 打开归档确认框，先选暂不归档，再次打开后确认并查看结果。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-14-calm-dialog.zip) · [源码](../source/40-nordic-14-calm-dialog.html) |
-| 15 | [底部空间抽屉](#effect-40-nordic-15-gentle-drawer) | 按住底部细条向上拖出空间简注，再往下拉，松手让抽屉归位。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-15-gentle-drawer.zip) · [源码](../source/40-nordic-15-gentle-drawer.html) |
-| 16 | [材质多选标签](#effect-40-nordic-16-stone-tags) | 点选陶土和白桦，再输入一个新材质按回车，留意已选总数。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-16-stone-tags.zip) · [源码](../source/40-nordic-16-stone-tags.html) |
-| 17 | [四步布置进度线](#effect-40-nordic-17-step-progress) | 沿进度线点选采光、选材和留白，再用下一步进入最后一站。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-17-step-progress.zip) · [源码](../source/40-nordic-17-step-progress.html) |
-| 18 | [器皿数量调节器](#effect-40-nordic-18-quiet-stepper) | 连点加号把器皿增至八件，再按减号退至一件，观察边界提示。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-18-quiet-stepper.zip) · [源码](../source/40-nordic-18-quiet-stepper.html) |
-| 19 | [折叠路径导航](#effect-40-nordic-19-air-breadcrumb) | 点开路径中间的省略号，选中靠窗区，再试着跳转到下一级。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-19-air-breadcrumb.zip) · [源码](../source/40-nordic-19-air-breadcrumb.html) |
-| 20 | [五叶评级](#effect-40-nordic-20-leaf-rating) | 先在五片叶子上来回滑过，再点击锁定分数，移开指针查看结果。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-20-leaf-rating.zip) · [源码](../source/40-nordic-20-leaf-rating.html) |
+| 09 | [新风模式单选](#effect-40-nordic-09-calm-radio) | 点选晨风、午暖或夜息，观察圆点和下方当前偏好如何切换。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-09-calm-radio) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-09-calm-radio.zip) · [源码](../source/40-nordic-09-calm-radio.html) |
+| 10 | [材质下拉选单](#effect-40-nordic-10-air-select) | 展开材质选单，用上下键移到原色亚麻，按回车确认选择。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-10-air-select) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-10-air-select.zip) · [源码](../source/40-nordic-10-air-select.html) |
+| 11 | [六格验证码](#effect-40-nordic-11-otp-pills) | 粘贴一串六位数字，按退格逐格退回，再试试一次清空。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-11-otp-pills) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-11-otp-pills.zip) · [源码](../source/40-nordic-11-otp-pills.html) |
+| 12 | [双端温区滑尺](#effect-40-nordic-12-range-breath) | 拖动左右圆环设置舒适温区，继续推近两端，观察另一端如何跟随。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-12-range-breath) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-12-range-breath.zip) · [源码](../source/40-nordic-12-range-breath.html) |
+| 13 | [滑动提示胶囊](#effect-40-nordic-13-quiet-tooltip) | 把指针从日照图标移到清风和湿度图标，观察上方提示跟随移动。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-13-quiet-tooltip) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-13-quiet-tooltip.zip) · [源码](../source/40-nordic-13-quiet-tooltip.html) |
+| 14 | [雾面归档确认框](#effect-40-nordic-14-calm-dialog) | 打开归档确认框，先选暂不归档，再次打开后确认并查看结果。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-14-calm-dialog) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-14-calm-dialog.zip) · [源码](../source/40-nordic-14-calm-dialog.html) |
+| 15 | [底部空间抽屉](#effect-40-nordic-15-gentle-drawer) | 按住底部细条向上拖出空间简注，再往下拉，松手让抽屉归位。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-15-gentle-drawer) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-15-gentle-drawer.zip) · [源码](../source/40-nordic-15-gentle-drawer.html) |
+| 16 | [材质多选标签](#effect-40-nordic-16-stone-tags) | 点选陶土和白桦，再输入一个新材质按回车，留意已选总数。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-16-stone-tags) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-16-stone-tags.zip) · [源码](../source/40-nordic-16-stone-tags.html) |
+| 17 | [四步布置进度线](#effect-40-nordic-17-step-progress) | 沿进度线点选采光、选材和留白，再用下一步进入最后一站。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-17-step-progress) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-17-step-progress.zip) · [源码](../source/40-nordic-17-step-progress.html) |
+| 18 | [器皿数量调节器](#effect-40-nordic-18-quiet-stepper) | 连点加号把器皿增至八件，再按减号退至一件，观察边界提示。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-18-quiet-stepper) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-18-quiet-stepper.zip) · [源码](../source/40-nordic-18-quiet-stepper.html) |
+| 19 | [折叠路径导航](#effect-40-nordic-19-air-breadcrumb) | 点开路径中间的省略号，选中靠窗区，再试着跳转到下一级。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-19-air-breadcrumb) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-19-air-breadcrumb.zip) · [源码](../source/40-nordic-19-air-breadcrumb.html) |
+| 20 | [五叶评级](#effect-40-nordic-20-leaf-rating) | 先在五片叶子上来回滑过，再点击锁定分数，移开指针查看结果。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-20-leaf-rating) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-20-leaf-rating.zip) · [源码](../source/40-nordic-20-leaf-rating.html) |
 
 ## 时间与工作流
 
 | 编号 | 组件与提示词 | 怎么玩 | 入口 |
 | --- | --- | --- | --- |
-| 21 | [月历区间选择](#effect-40-nordic-21-quiet-calendar) | 先点一天作为起始日，再点另一天设定结束日，查看共选了几天。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-21-quiet-calendar.zip) · [源码](../source/40-nordic-21-quiet-calendar.html) |
-| 22 | [唤醒时间微调器](#effect-40-nordic-22-calm-time-picker) | 点小时栏的上下箭头调时，再到分钟栏以五分钟为单位微调。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-22-calm-time-picker.zip) · [源码](../source/40-nordic-22-calm-time-picker.html) |
-| 23 | [样稿拖放区](#effect-40-nordic-23-air-dropzone) | 点虚线框模拟载入样稿，或拖入本地文件，再点撤回移除一份。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-23-air-dropzone.zip) · [源码](../source/40-nordic-23-air-dropzone.html) |
-| 24 | [提案状态徽标](#effect-40-nordic-24-status-badges) | 在筹备中、已落定和待复核之间切换，看看每个节点的具体说明。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-24-status-badges.zip) · [源码](../source/40-nordic-24-status-badges.html) |
-| 25 | [空间采样排序表](#effect-40-nordic-25-quiet-data-table) | 点面积表头查看排序，再点一次反转顺序，也可改按采光排序。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-25-quiet-data-table.zip) · [源码](../source/40-nordic-25-quiet-data-table.html) |
-| 26 | [空间档案目录树](#effect-40-nordic-26-hairline-tree) | 展开材质样本，选择其中一份切片，再试试用方向键在树中移动。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-26-hairline-tree.zip) · [源码](../source/40-nordic-26-hairline-tree.html) |
-| 27 | [六色材质色票](#effect-40-nordic-27-material-swatches) | 点选鼠尾草或暖砂色票，核对选中的材质名和色值，再点击复制。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-27-material-swatches.zip) · [源码](../source/40-nordic-27-material-swatches.html) |
-| 28 | [七日湿度折线](#effect-40-nordic-28-breath-sparkline) | 沿折线左右移动指针查看每日湿度，再用方向键逐日比较。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-28-breath-sparkline.zip) · [源码](../source/40-nordic-28-breath-sparkline.html) |
-| 29 | [文章骨架切换](#effect-40-nordic-29-skeleton-switch) | 点击切换成文查看完整手记，再回到占位状态比较标题和正文位置。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-29-skeleton-switch.zip) · [源码](../source/40-nordic-29-skeleton-switch.html) |
-| 30 | [双栏宽度调节](#effect-40-nordic-30-split-resizer) | 拖动中间细线改变主栏宽度，用左右键微调，双击分隔线恢复默认。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-30-split-resizer.zip) · [源码](../source/40-nordic-30-split-resizer.html) |
-| 31 | [晨间任务排序](#effect-40-nordic-31-task-reorder) | 按住左侧握柄拖动任务换位，或点击上下箭头，把开窗通风移到末尾。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-31-task-reorder.zip) · [源码](../source/40-nordic-31-task-reorder.html) |
-| 32 | [快捷键录制框](#effect-40-nordic-32-shortcut-recorder) | 点击录制框，按住修饰键再敲一个字母，试试清除后重新录制。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-32-shortcut-recorder.zip) · [源码](../source/40-nordic-32-shortcut-recorder.html) |
-| 33 | [编号与色板复制条](#effect-40-nordic-33-command-copy) | 从方案编号切到雾白或夜杉色板，查看内容变化后点击复制。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-33-command-copy.zip) · [源码](../source/40-nordic-33-command-copy.html) |
-| 34 | [双区保存按钮](#effect-40-nordic-34-split-capsule) | 点击左侧保存方案，再点右侧箭头，从菜单中选择另存草稿。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-34-split-capsule.zip) · [源码](../source/40-nordic-34-split-capsule.html) |
-| 35 | [采光时长统计](#effect-40-nordic-35-quiet-kpi) | 在本周、本月和本季之间切换，对比采光总时长与细柱走势。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-35-quiet-kpi.zip) · [源码](../source/40-nordic-35-quiet-kpi.html) |
-| 36 | [空间素材筛选](#effect-40-nordic-36-filter-pills) | 先点材质查看匹配项，再换成声景，最后按复位恢复完整清单。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-36-filter-pills.zip) · [源码](../source/40-nordic-36-filter-pills.html) |
+| 21 | [月历区间选择](#effect-40-nordic-21-quiet-calendar) | 先点一天作为起始日，再点另一天设定结束日，查看共选了几天。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-21-quiet-calendar) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-21-quiet-calendar.zip) · [源码](../source/40-nordic-21-quiet-calendar.html) |
+| 22 | [唤醒时间微调器](#effect-40-nordic-22-calm-time-picker) | 点小时栏的上下箭头调时，再到分钟栏以五分钟为单位微调。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-22-calm-time-picker) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-22-calm-time-picker.zip) · [源码](../source/40-nordic-22-calm-time-picker.html) |
+| 23 | [样稿拖放区](#effect-40-nordic-23-air-dropzone) | 点虚线框模拟载入样稿，或拖入本地文件，再点撤回移除一份。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-23-air-dropzone) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-23-air-dropzone.zip) · [源码](../source/40-nordic-23-air-dropzone.html) |
+| 24 | [提案状态徽标](#effect-40-nordic-24-status-badges) | 在筹备中、已落定和待复核之间切换，看看每个节点的具体说明。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-24-status-badges) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-24-status-badges.zip) · [源码](../source/40-nordic-24-status-badges.html) |
+| 25 | [空间采样排序表](#effect-40-nordic-25-quiet-data-table) | 点面积表头查看排序，再点一次反转顺序，也可改按采光排序。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-25-quiet-data-table) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-25-quiet-data-table.zip) · [源码](../source/40-nordic-25-quiet-data-table.html) |
+| 26 | [空间档案目录树](#effect-40-nordic-26-hairline-tree) | 展开材质样本，选择其中一份切片，再试试用方向键在树中移动。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-26-hairline-tree) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-26-hairline-tree.zip) · [源码](../source/40-nordic-26-hairline-tree.html) |
+| 27 | [六色材质色票](#effect-40-nordic-27-material-swatches) | 点选鼠尾草或暖砂色票，核对选中的材质名和色值，再点击复制。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-27-material-swatches) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-27-material-swatches.zip) · [源码](../source/40-nordic-27-material-swatches.html) |
+| 28 | [七日湿度折线](#effect-40-nordic-28-breath-sparkline) | 沿折线左右移动指针查看每日湿度，再用方向键逐日比较。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-28-breath-sparkline) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-28-breath-sparkline.zip) · [源码](../source/40-nordic-28-breath-sparkline.html) |
+| 29 | [文章骨架切换](#effect-40-nordic-29-skeleton-switch) | 点击切换成文查看完整手记，再回到占位状态比较标题和正文位置。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-29-skeleton-switch) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-29-skeleton-switch.zip) · [源码](../source/40-nordic-29-skeleton-switch.html) |
+| 30 | [双栏宽度调节](#effect-40-nordic-30-split-resizer) | 拖动中间细线改变主栏宽度，用左右键微调，双击分隔线恢复默认。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-30-split-resizer) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-30-split-resizer.zip) · [源码](../source/40-nordic-30-split-resizer.html) |
+| 31 | [晨间任务排序](#effect-40-nordic-31-task-reorder) | 按住左侧握柄拖动任务换位，或点击上下箭头，把开窗通风移到末尾。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-31-task-reorder) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-31-task-reorder.zip) · [源码](../source/40-nordic-31-task-reorder.html) |
+| 32 | [快捷键录制框](#effect-40-nordic-32-shortcut-recorder) | 点击录制框，按住修饰键再敲一个字母，试试清除后重新录制。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-32-shortcut-recorder) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-32-shortcut-recorder.zip) · [源码](../source/40-nordic-32-shortcut-recorder.html) |
+| 33 | [编号与色板复制条](#effect-40-nordic-33-command-copy) | 从方案编号切到雾白或夜杉色板，查看内容变化后点击复制。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-33-command-copy) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-33-command-copy.zip) · [源码](../source/40-nordic-33-command-copy.html) |
+| 34 | [双区保存按钮](#effect-40-nordic-34-split-capsule) | 点击左侧保存方案，再点右侧箭头，从菜单中选择另存草稿。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-34-split-capsule) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-34-split-capsule.zip) · [源码](../source/40-nordic-34-split-capsule.html) |
+| 35 | [采光时长统计](#effect-40-nordic-35-quiet-kpi) | 在本周、本月和本季之间切换，对比采光总时长与细柱走势。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-35-quiet-kpi) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-35-quiet-kpi.zip) · [源码](../source/40-nordic-35-quiet-kpi.html) |
+| 36 | [空间素材筛选](#effect-40-nordic-36-filter-pills) | 先点材质查看匹配项，再换成声景，最后按复位恢复完整清单。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-36-filter-pills) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-36-filter-pills.zip) · [源码](../source/40-nordic-36-filter-pills.html) |
 
 ## 工作台
 
 | 编号 | 组件与提示词 | 怎么玩 | 入口 |
 | --- | --- | --- | --- |
-| 37 | [命令检索面板](#effect-40-nordic-37-command-palette) | 输入采光缩小结果范围，用上下键选择指令后回车，再按 Esc 清空。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-37-command-palette.zip) · [源码](../source/40-nordic-37-command-palette.html) |
-| 38 | [色温亮度滑盘](#effect-40-nordic-38-color-temp-pad) | 在四色盘里左右拖动圆环调节冷暖，再上下移动观察亮度变化。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-38-color-temp-pad.zip) · [源码](../source/40-nordic-38-color-temp-pad.html) |
-| 39 | [文稿修订对比](#effect-40-nordic-39-text-diff-view) | 先看行内标出的删改，再点并排对比，逐句核对初稿和定稿。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-39-text-diff-view.zip) · [源码](../source/40-nordic-39-text-diff-view.html) |
-| 40 | [五日计划甘特图](#effect-40-nordic-40-week-gantt) | 依次点选三条横向排期，查看各项工作的起止日期和具体安排。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-40-week-gantt.zip) · [源码](../source/40-nordic-40-week-gantt.html) |
-| 41 | [三列任务看板](#effect-40-nordic-41-mini-kanban) | 点击任务卡上的左右箭头，在待办、进行和已成之间转移任务。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-41-mini-kanban.zip) · [源码](../source/40-nordic-41-mini-kanban.html) |
-| 42 | [折叠通知栈](#effect-40-nordic-42-notice-stack) | 展开全部通知，逐条点已阅，清空后再点重新载入恢复示例。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-42-notice-stack.zip) · [源码](../source/40-nordic-42-notice-stack.html) |
-| 43 | [双档方案对比](#effect-40-nordic-43-plan-compare) | 把计费周期从按月切到按年，再对比两档权益，选择其中一档。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-43-plan-compare.zip) · [源码](../source/40-nordic-43-plan-compare.html) |
-| 44 | [批注跟进列表](#effect-40-nordic-44-annotation-feed) | 在原批注下输入一条简短意见，按回车追加，再查看跟进总数。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-44-annotation-feed.zip) · [源码](../source/40-nordic-44-annotation-feed.html) |
-| 45 | [四维环境雷达图](#effect-40-nordic-45-air-radar) | 在晨间、午后和深夜之间来回切换，对比采光与静谧度的变化。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-45-air-radar.zip) · [源码](../source/40-nordic-45-air-radar.html) |
-| 46 | [波形播放器示意](#effect-40-nordic-46-soundscape-player) | 点击播放键启动进度演示，拖动波形条跳转，再点击暂停。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-46-soundscape-player.zip) · [源码](../source/40-nordic-46-soundscape-player.html) |
-| 47 | [专注倒计时环](#effect-40-nordic-47-focus-timer-ring) | 选择十五分钟开始倒计时，暂停后继续，再点击重置恢复预设。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-47-focus-timer-ring.zip) · [源码](../source/40-nordic-47-focus-timer-ring.html) |
-| 48 | [材质多选下拉框](#effect-40-nordic-48-multi-material-select) | 展开下拉框，同时勾选陶土与浅石膏，取消其中一项查看汇总。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-48-multi-material-select.zip) · [源码](../source/40-nordic-48-multi-material-select.html) |
-| 49 | [两级文稿目录](#effect-40-nordic-49-anchor-toc) | 点选采光基线下的北向窗影，再换到材质章节，查看对应摘要。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-49-anchor-toc.zip) · [源码](../source/40-nordic-49-anchor-toc.html) |
-| 50 | [单日记录时间线](#effect-40-nordic-50-vertical-timeline) | 依次点击晨间采光、材质复核和归档三个节点，展开当天的记录。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-50-vertical-timeline.zip) · [源码](../source/40-nordic-50-vertical-timeline.html) |
-| 51 | [快捷键速查表](#effect-40-nordic-51-shortcut-cheatsheet) | 在搜索框输入主题或按键名称，观察匹配项，再清空恢复整张表。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-51-shortcut-cheatsheet.zip) · [源码](../source/40-nordic-51-shortcut-cheatsheet.html) |
-| 52 | [设备运行状态条](#effect-40-nordic-52-device-health-bar) | 切换新风主机和调光面板，再指向某一天的细条查看运行状态。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-52-device-health-bar.zip) · [源码](../source/40-nordic-52-device-health-bar.html) |
-| 53 | [五项浮动工具坞](#effect-40-nordic-53-floating-dock) | 依次点击光照、材质和笔记图标，查看当前视图介绍如何跟着切换。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-53-floating-dock.zip) · [源码](../source/40-nordic-53-floating-dock.html) |
-| 54 | [分页与快速跳页](#effect-40-nordic-54-quiet-pagination) | 点页码前后翻页，再输入 12 跳到末页，试试超出范围的数字。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-54-quiet-pagination.zip) · [源码](../source/40-nordic-54-quiet-pagination.html) |
+| 37 | [命令检索面板](#effect-40-nordic-37-command-palette) | 输入采光缩小结果范围，用上下键选择指令后回车，再按 Esc 清空。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-37-command-palette) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-37-command-palette.zip) · [源码](../source/40-nordic-37-command-palette.html) |
+| 38 | [色温亮度滑盘](#effect-40-nordic-38-color-temp-pad) | 在四色盘里左右拖动圆环调节冷暖，再上下移动观察亮度变化。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-38-color-temp-pad) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-38-color-temp-pad.zip) · [源码](../source/40-nordic-38-color-temp-pad.html) |
+| 39 | [文稿修订对比](#effect-40-nordic-39-text-diff-view) | 先看行内标出的删改，再点并排对比，逐句核对初稿和定稿。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-39-text-diff-view) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-39-text-diff-view.zip) · [源码](../source/40-nordic-39-text-diff-view.html) |
+| 40 | [五日计划甘特图](#effect-40-nordic-40-week-gantt) | 依次点选三条横向排期，查看各项工作的起止日期和具体安排。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-40-week-gantt) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-40-week-gantt.zip) · [源码](../source/40-nordic-40-week-gantt.html) |
+| 41 | [三列任务看板](#effect-40-nordic-41-mini-kanban) | 点击任务卡上的左右箭头，在待办、进行和已成之间转移任务。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-41-mini-kanban) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-41-mini-kanban.zip) · [源码](../source/40-nordic-41-mini-kanban.html) |
+| 42 | [折叠通知栈](#effect-40-nordic-42-notice-stack) | 展开全部通知，逐条点已阅，清空后再点重新载入恢复示例。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-42-notice-stack) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-42-notice-stack.zip) · [源码](../source/40-nordic-42-notice-stack.html) |
+| 43 | [双档方案对比](#effect-40-nordic-43-plan-compare) | 把计费周期从按月切到按年，再对比两档权益，选择其中一档。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-43-plan-compare) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-43-plan-compare.zip) · [源码](../source/40-nordic-43-plan-compare.html) |
+| 44 | [批注跟进列表](#effect-40-nordic-44-annotation-feed) | 在原批注下输入一条简短意见，按回车追加，再查看跟进总数。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-44-annotation-feed) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-44-annotation-feed.zip) · [源码](../source/40-nordic-44-annotation-feed.html) |
+| 45 | [四维环境雷达图](#effect-40-nordic-45-air-radar) | 在晨间、午后和深夜之间来回切换，对比采光与静谧度的变化。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-45-air-radar) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-45-air-radar.zip) · [源码](../source/40-nordic-45-air-radar.html) |
+| 46 | [波形播放器示意](#effect-40-nordic-46-soundscape-player) | 点击播放键启动进度演示，拖动波形条跳转，再点击暂停。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-46-soundscape-player) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-46-soundscape-player.zip) · [源码](../source/40-nordic-46-soundscape-player.html) |
+| 47 | [专注倒计时环](#effect-40-nordic-47-focus-timer-ring) | 选择十五分钟开始倒计时，暂停后继续，再点击重置恢复预设。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-47-focus-timer-ring) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-47-focus-timer-ring.zip) · [源码](../source/40-nordic-47-focus-timer-ring.html) |
+| 48 | [材质多选下拉框](#effect-40-nordic-48-multi-material-select) | 展开下拉框，同时勾选陶土与浅石膏，取消其中一项查看汇总。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-48-multi-material-select) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-48-multi-material-select.zip) · [源码](../source/40-nordic-48-multi-material-select.html) |
+| 49 | [两级文稿目录](#effect-40-nordic-49-anchor-toc) | 点选采光基线下的北向窗影，再换到材质章节，查看对应摘要。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-49-anchor-toc) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-49-anchor-toc.zip) · [源码](../source/40-nordic-49-anchor-toc.html) |
+| 50 | [单日记录时间线](#effect-40-nordic-50-vertical-timeline) | 依次点击晨间采光、材质复核和归档三个节点，展开当天的记录。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-50-vertical-timeline) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-50-vertical-timeline.zip) · [源码](../source/40-nordic-50-vertical-timeline.html) |
+| 51 | [快捷键速查表](#effect-40-nordic-51-shortcut-cheatsheet) | 在搜索框输入主题或按键名称，观察匹配项，再清空恢复整张表。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-51-shortcut-cheatsheet) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-51-shortcut-cheatsheet.zip) · [源码](../source/40-nordic-51-shortcut-cheatsheet.html) |
+| 52 | [设备运行状态条](#effect-40-nordic-52-device-health-bar) | 切换新风主机和调光面板，再指向某一天的细条查看运行状态。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-52-device-health-bar) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-52-device-health-bar.zip) · [源码](../source/40-nordic-52-device-health-bar.html) |
+| 53 | [五项浮动工具坞](#effect-40-nordic-53-floating-dock) | 依次点击光照、材质和笔记图标，查看当前视图介绍如何跟着切换。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-53-floating-dock) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-53-floating-dock.zip) · [源码](../source/40-nordic-53-floating-dock.html) |
+| 54 | [分页与快速跳页](#effect-40-nordic-54-quiet-pagination) | 点页码前后翻页，再输入 12 跳到末页，试试超出范围的数字。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-54-quiet-pagination) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-54-quiet-pagination.zip) · [源码](../source/40-nordic-54-quiet-pagination.html) |
 
 ## 工具与管理
 
 | 编号 | 组件与提示词 | 怎么玩 | 入口 |
 | --- | --- | --- | --- |
-| 55 | [数据导出预览](#effect-40-nordic-55-data-export) | 选择文件格式和记录范围，比较预估体积，再点生成导出查看进度。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-55-data-export.zip) · [源码](../source/40-nordic-55-data-export.html) |
-| 56 | [双栏清单移选器](#effect-40-nordic-56-transfer-list) | 在左栏勾选两件物品，按中间箭头移到右栏，再选择其中一件退回。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-56-transfer-list.zip) · [源码](../source/40-nordic-56-transfer-list.html) |
-| 57 | [建筑线稿灯箱](#effect-40-nordic-57-gallery-lightbox) | 用左右箭头切换三幅线稿，点画面放大，再点击遮罩返回图册。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-57-gallery-lightbox.zip) · [源码](../source/40-nordic-57-gallery-lightbox.html) |
-| 58 | [星级评分分布](#effect-40-nordic-58-rating-distribution) | 点击其中一档星级查看记录数和占比，再点同一档恢复总览。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-58-rating-distribution.zip) · [源码](../source/40-nordic-58-rating-distribution.html) |
-| 59 | [可排序工作区标签](#effect-40-nordic-59-reorder-tabs) | 选中采光标签，拖到概览前面，或用下方左右箭头调整次序。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-59-reorder-tabs.zip) · [源码](../source/40-nordic-59-reorder-tabs.html) |
-| 60 | [协作成员头像组](#effect-40-nordic-60-avatar-ring-group) | 点击不同姓氏的圆形头像，或用左右键轮换查看成员分工与在线状态。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-60-avatar-ring-group.zip) · [源码](../source/40-nordic-60-avatar-ring-group.html) |
-| 61 | [嵌套批注回复树](#effect-40-nordic-61-nested-comments) | 先收起已有回复，再点回复此条输入意见，提交后查看新增内容。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-61-nested-comments.zip) · [源码](../source/40-nordic-61-nested-comments.html) |
-| 62 | [口令强度指示条](#effect-40-nordic-62-password-strength) | 输入一组测试字符，逐次加入大写字母和数字，查看四段提示变化。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-62-password-strength.zip) · [源码](../source/40-nordic-62-password-strength.html) |
-| 63 | [双向单位换算](#effect-40-nordic-63-unit-converter) | 输入厘米数查看对应英寸，再反向修改英寸，或切换到色温和温度。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-63-unit-converter.zip) · [源码](../source/40-nordic-63-unit-converter.html) |
-| 64 | [剪贴记录栈](#effect-40-nordic-64-clipboard-history) | 点一条记录的抄录键将它置顶，再清空列表，试试恢复常用片段。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-64-clipboard-history.zip) · [源码](../source/40-nordic-64-clipboard-history.html) |
-| 65 | [空间偏好问卷](#effect-40-nordic-65-quiet-wizard) | 依次选择采光朝向和表面材质，查看汇总后返回上一步修改选择。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-65-quiet-wizard.zip) · [源码](../source/40-nordic-65-quiet-wizard.html) |
-| 66 | [角色权限矩阵](#effect-40-nordic-66-permission-matrix) | 点选单个权限格，再点批注列头批量切换，观察已授权数量。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-66-permission-matrix.zip) · [源码](../source/40-nordic-66-permission-matrix.html) |
-| 67 | [存储配额条](#effect-40-nordic-67-storage-quota) | 点分段容量条查看影像占用，再点可用空间图例核对剩余容量。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-67-storage-quota.zip) · [源码](../source/40-nordic-67-storage-quota.html) |
-| 68 | [文稿高亮检索](#effect-40-nordic-68-highlight-search) | 在搜索框输入「光」或「亚麻」，核对正文高亮位置和命中数，再点清空。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-68-highlight-search.zip) · [源码](../source/40-nordic-68-highlight-search.html) |
-| 69 | [器物档案凭证](#effect-40-nordic-69-artifact-spec-card) | 在陶瓶和木椅间切换，核对材质、照度和归档年份，再复制编号。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-69-artifact-spec-card.zip) · [源码](../source/40-nordic-69-artifact-spec-card.html) |
-| 70 | [空档案引导卡](#effect-40-nordic-70-empty-guide-switch) | 点击载入示例档案查看两份手记，再点清空重来，回到空白档案架。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-70-empty-guide-switch.zip) · [源码](../source/40-nordic-70-empty-guide-switch.html) |
-| 71 | [居家场景预设](#effect-40-nordic-71-scene-preset-bar) | 从晨光切换到夜息，再手动拨动任一开关，观察当前模式名称。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-71-scene-preset-bar.zip) · [源码](../source/40-nordic-71-scene-preset-bar.html) |
-| 72 | [画幅构图参考板](#effect-40-nordic-72-ratio-grid-board) | 选择横幅或正方形，再轮换三分法、黄金格和留白框比较构图。 | [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-72-ratio-grid-board.zip) · [源码](../source/40-nordic-72-ratio-grid-board.html) |
+| 55 | [数据导出预览](#effect-40-nordic-55-data-export) | 选择文件格式和记录范围，比较预估体积，再点生成导出查看进度。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-55-data-export) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-55-data-export.zip) · [源码](../source/40-nordic-55-data-export.html) |
+| 56 | [双栏清单移选器](#effect-40-nordic-56-transfer-list) | 在左栏勾选两件物品，按中间箭头移到右栏，再选择其中一件退回。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-56-transfer-list) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-56-transfer-list.zip) · [源码](../source/40-nordic-56-transfer-list.html) |
+| 57 | [建筑线稿灯箱](#effect-40-nordic-57-gallery-lightbox) | 用左右箭头切换三幅线稿，点画面放大，再点击遮罩返回图册。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-57-gallery-lightbox) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-57-gallery-lightbox.zip) · [源码](../source/40-nordic-57-gallery-lightbox.html) |
+| 58 | [星级评分分布](#effect-40-nordic-58-rating-distribution) | 点击其中一档星级查看记录数和占比，再点同一档恢复总览。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-58-rating-distribution) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-58-rating-distribution.zip) · [源码](../source/40-nordic-58-rating-distribution.html) |
+| 59 | [可排序工作区标签](#effect-40-nordic-59-reorder-tabs) | 选中采光标签，拖到概览前面，或用下方左右箭头调整次序。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-59-reorder-tabs) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-59-reorder-tabs.zip) · [源码](../source/40-nordic-59-reorder-tabs.html) |
+| 60 | [协作成员头像组](#effect-40-nordic-60-avatar-ring-group) | 点击不同姓氏的圆形头像，或用左右键轮换查看成员分工与在线状态。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-60-avatar-ring-group) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-60-avatar-ring-group.zip) · [源码](../source/40-nordic-60-avatar-ring-group.html) |
+| 61 | [嵌套批注回复树](#effect-40-nordic-61-nested-comments) | 先收起已有回复，再点回复此条输入意见，提交后查看新增内容。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-61-nested-comments) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-61-nested-comments.zip) · [源码](../source/40-nordic-61-nested-comments.html) |
+| 62 | [口令强度指示条](#effect-40-nordic-62-password-strength) | 输入一组测试字符，逐次加入大写字母和数字，查看四段提示变化。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-62-password-strength) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-62-password-strength.zip) · [源码](../source/40-nordic-62-password-strength.html) |
+| 63 | [双向单位换算](#effect-40-nordic-63-unit-converter) | 输入厘米数查看对应英寸，再反向修改英寸，或切换到色温和温度。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-63-unit-converter) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-63-unit-converter.zip) · [源码](../source/40-nordic-63-unit-converter.html) |
+| 64 | [剪贴记录栈](#effect-40-nordic-64-clipboard-history) | 点一条记录的抄录键将它置顶，再清空列表，试试恢复常用片段。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-64-clipboard-history) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-64-clipboard-history.zip) · [源码](../source/40-nordic-64-clipboard-history.html) |
+| 65 | [空间偏好问卷](#effect-40-nordic-65-quiet-wizard) | 依次选择采光朝向和表面材质，查看汇总后返回上一步修改选择。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-65-quiet-wizard) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-65-quiet-wizard.zip) · [源码](../source/40-nordic-65-quiet-wizard.html) |
+| 66 | [角色权限矩阵](#effect-40-nordic-66-permission-matrix) | 点选单个权限格，再点批注列头批量切换，观察已授权数量。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-66-permission-matrix) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-66-permission-matrix.zip) · [源码](../source/40-nordic-66-permission-matrix.html) |
+| 67 | [存储配额条](#effect-40-nordic-67-storage-quota) | 点分段容量条查看影像占用，再点可用空间图例核对剩余容量。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-67-storage-quota) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-67-storage-quota.zip) · [源码](../source/40-nordic-67-storage-quota.html) |
+| 68 | [文稿高亮检索](#effect-40-nordic-68-highlight-search) | 在搜索框输入「光」或「亚麻」，核对正文高亮位置和命中数，再点清空。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-68-highlight-search) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-68-highlight-search.zip) · [源码](../source/40-nordic-68-highlight-search.html) |
+| 69 | [器物档案凭证](#effect-40-nordic-69-artifact-spec-card) | 在陶瓶和木椅间切换，核对材质、照度和归档年份，再复制编号。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-69-artifact-spec-card) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-69-artifact-spec-card.zip) · [源码](../source/40-nordic-69-artifact-spec-card.html) |
+| 70 | [空档案引导卡](#effect-40-nordic-70-empty-guide-switch) | 点击载入示例档案查看两份手记，再点清空重来，回到空白档案架。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-70-empty-guide-switch) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-70-empty-guide-switch.zip) · [源码](../source/40-nordic-70-empty-guide-switch.html) |
+| 71 | [居家场景预设](#effect-40-nordic-71-scene-preset-bar) | 从晨光切换到夜息，再手动拨动任一开关，观察当前模式名称。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-71-scene-preset-bar) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-71-scene-preset-bar.zip) · [源码](../source/40-nordic-71-scene-preset-bar.html) |
+| 72 | [画幅构图参考板](#effect-40-nordic-72-ratio-grid-board) | 选择横幅或正方形，再轮换三分法、黄金格和留白框比较构图。 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-72-ratio-grid-board) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-72-ratio-grid-board.zip) · [源码](../source/40-nordic-72-ratio-grid-board.html) |
 
 ## 组件复刻提示词
 
@@ -124,7 +124,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-01-calm-button.zip) · [源码](../source/40-nordic-01-calm-button.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-01-calm-button) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-01-calm-button.zip) · [源码](../source/40-nordic-01-calm-button.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-02-organic-toggle"></a>
 
@@ -134,7 +134,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-02-organic-toggle.zip) · [源码](../source/40-nordic-02-organic-toggle.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-02-organic-toggle) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-02-organic-toggle.zip) · [源码](../source/40-nordic-02-organic-toggle.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-03-air-tabs"></a>
 
@@ -144,7 +144,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-03-air-tabs.zip) · [源码](../source/40-nordic-03-air-tabs.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-03-air-tabs) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-03-air-tabs.zip) · [源码](../source/40-nordic-03-air-tabs.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-04-quiet-slider"></a>
 
@@ -154,7 +154,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-04-quiet-slider.zip) · [源码](../source/40-nordic-04-quiet-slider.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-04-quiet-slider) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-04-quiet-slider.zip) · [源码](../source/40-nordic-04-quiet-slider.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-05-clean-input"></a>
 
@@ -164,7 +164,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-05-clean-input.zip) · [源码](../source/40-nordic-05-clean-input.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-05-clean-input) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-05-clean-input.zip) · [源码](../source/40-nordic-05-clean-input.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-06-minimal-checkboxes"></a>
 
@@ -174,7 +174,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-06-minimal-checkboxes.zip) · [源码](../source/40-nordic-06-minimal-checkboxes.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-06-minimal-checkboxes) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-06-minimal-checkboxes.zip) · [源码](../source/40-nordic-06-minimal-checkboxes.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-07-whisper-accordion"></a>
 
@@ -184,7 +184,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-07-whisper-accordion.zip) · [源码](../source/40-nordic-07-whisper-accordion.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-07-whisper-accordion) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-07-whisper-accordion.zip) · [源码](../source/40-nordic-07-whisper-accordion.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-08-calm-toast"></a>
 
@@ -194,7 +194,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-08-calm-toast.zip) · [源码](../source/40-nordic-08-calm-toast.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-08-calm-toast) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-08-calm-toast.zip) · [源码](../source/40-nordic-08-calm-toast.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-09-calm-radio"></a>
 
@@ -204,7 +204,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-09-calm-radio.zip) · [源码](../source/40-nordic-09-calm-radio.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-09-calm-radio) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-09-calm-radio.zip) · [源码](../source/40-nordic-09-calm-radio.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-10-air-select"></a>
 
@@ -214,7 +214,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-10-air-select.zip) · [源码](../source/40-nordic-10-air-select.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-10-air-select) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-10-air-select.zip) · [源码](../source/40-nordic-10-air-select.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-11-otp-pills"></a>
 
@@ -225,7 +225,7 @@
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 只用虚构数据在本地演示，不存储、不发送输入内容。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-11-otp-pills.zip) · [源码](../source/40-nordic-11-otp-pills.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-11-otp-pills) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-11-otp-pills.zip) · [源码](../source/40-nordic-11-otp-pills.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-12-range-breath"></a>
 
@@ -235,7 +235,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-12-range-breath.zip) · [源码](../source/40-nordic-12-range-breath.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-12-range-breath) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-12-range-breath.zip) · [源码](../source/40-nordic-12-range-breath.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-13-quiet-tooltip"></a>
 
@@ -245,7 +245,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-13-quiet-tooltip.zip) · [源码](../source/40-nordic-13-quiet-tooltip.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-13-quiet-tooltip) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-13-quiet-tooltip.zip) · [源码](../source/40-nordic-13-quiet-tooltip.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-14-calm-dialog"></a>
 
@@ -255,7 +255,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-14-calm-dialog.zip) · [源码](../source/40-nordic-14-calm-dialog.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-14-calm-dialog) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-14-calm-dialog.zip) · [源码](../source/40-nordic-14-calm-dialog.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-15-gentle-drawer"></a>
 
@@ -265,7 +265,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-15-gentle-drawer.zip) · [源码](../source/40-nordic-15-gentle-drawer.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-15-gentle-drawer) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-15-gentle-drawer.zip) · [源码](../source/40-nordic-15-gentle-drawer.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-16-stone-tags"></a>
 
@@ -275,7 +275,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-16-stone-tags.zip) · [源码](../source/40-nordic-16-stone-tags.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-16-stone-tags) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-16-stone-tags.zip) · [源码](../source/40-nordic-16-stone-tags.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-17-step-progress"></a>
 
@@ -285,7 +285,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-17-step-progress.zip) · [源码](../source/40-nordic-17-step-progress.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-17-step-progress) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-17-step-progress.zip) · [源码](../source/40-nordic-17-step-progress.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-18-quiet-stepper"></a>
 
@@ -295,7 +295,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-18-quiet-stepper.zip) · [源码](../source/40-nordic-18-quiet-stepper.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-18-quiet-stepper) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-18-quiet-stepper.zip) · [源码](../source/40-nordic-18-quiet-stepper.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-19-air-breadcrumb"></a>
 
@@ -305,7 +305,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-19-air-breadcrumb.zip) · [源码](../source/40-nordic-19-air-breadcrumb.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-19-air-breadcrumb) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-19-air-breadcrumb.zip) · [源码](../source/40-nordic-19-air-breadcrumb.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-20-leaf-rating"></a>
 
@@ -315,7 +315,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-20-leaf-rating.zip) · [源码](../source/40-nordic-20-leaf-rating.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-20-leaf-rating) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-20-leaf-rating.zip) · [源码](../source/40-nordic-20-leaf-rating.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-21-quiet-calendar"></a>
 
@@ -325,7 +325,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-21-quiet-calendar.zip) · [源码](../source/40-nordic-21-quiet-calendar.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-21-quiet-calendar) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-21-quiet-calendar.zip) · [源码](../source/40-nordic-21-quiet-calendar.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-22-calm-time-picker"></a>
 
@@ -335,7 +335,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-22-calm-time-picker.zip) · [源码](../source/40-nordic-22-calm-time-picker.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-22-calm-time-picker) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-22-calm-time-picker.zip) · [源码](../source/40-nordic-22-calm-time-picker.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-23-air-dropzone"></a>
 
@@ -345,7 +345,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-23-air-dropzone.zip) · [源码](../source/40-nordic-23-air-dropzone.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-23-air-dropzone) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-23-air-dropzone.zip) · [源码](../source/40-nordic-23-air-dropzone.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-24-status-badges"></a>
 
@@ -355,7 +355,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-24-status-badges.zip) · [源码](../source/40-nordic-24-status-badges.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-24-status-badges) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-24-status-badges.zip) · [源码](../source/40-nordic-24-status-badges.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-25-quiet-data-table"></a>
 
@@ -365,7 +365,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-25-quiet-data-table.zip) · [源码](../source/40-nordic-25-quiet-data-table.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-25-quiet-data-table) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-25-quiet-data-table.zip) · [源码](../source/40-nordic-25-quiet-data-table.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-26-hairline-tree"></a>
 
@@ -375,7 +375,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-26-hairline-tree.zip) · [源码](../source/40-nordic-26-hairline-tree.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-26-hairline-tree) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-26-hairline-tree.zip) · [源码](../source/40-nordic-26-hairline-tree.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-27-material-swatches"></a>
 
@@ -385,7 +385,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-27-material-swatches.zip) · [源码](../source/40-nordic-27-material-swatches.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-27-material-swatches) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-27-material-swatches.zip) · [源码](../source/40-nordic-27-material-swatches.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-28-breath-sparkline"></a>
 
@@ -395,7 +395,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-28-breath-sparkline.zip) · [源码](../source/40-nordic-28-breath-sparkline.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-28-breath-sparkline) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-28-breath-sparkline.zip) · [源码](../source/40-nordic-28-breath-sparkline.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-29-skeleton-switch"></a>
 
@@ -405,7 +405,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-29-skeleton-switch.zip) · [源码](../source/40-nordic-29-skeleton-switch.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-29-skeleton-switch) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-29-skeleton-switch.zip) · [源码](../source/40-nordic-29-skeleton-switch.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-30-split-resizer"></a>
 
@@ -415,7 +415,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-30-split-resizer.zip) · [源码](../source/40-nordic-30-split-resizer.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-30-split-resizer) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-30-split-resizer.zip) · [源码](../source/40-nordic-30-split-resizer.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-31-task-reorder"></a>
 
@@ -425,7 +425,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-31-task-reorder.zip) · [源码](../source/40-nordic-31-task-reorder.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-31-task-reorder) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-31-task-reorder.zip) · [源码](../source/40-nordic-31-task-reorder.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-32-shortcut-recorder"></a>
 
@@ -435,7 +435,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-32-shortcut-recorder.zip) · [源码](../source/40-nordic-32-shortcut-recorder.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-32-shortcut-recorder) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-32-shortcut-recorder.zip) · [源码](../source/40-nordic-32-shortcut-recorder.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-33-command-copy"></a>
 
@@ -445,7 +445,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-33-command-copy.zip) · [源码](../source/40-nordic-33-command-copy.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-33-command-copy) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-33-command-copy.zip) · [源码](../source/40-nordic-33-command-copy.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-34-split-capsule"></a>
 
@@ -455,7 +455,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-34-split-capsule.zip) · [源码](../source/40-nordic-34-split-capsule.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-34-split-capsule) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-34-split-capsule.zip) · [源码](../source/40-nordic-34-split-capsule.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-35-quiet-kpi"></a>
 
@@ -465,7 +465,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-35-quiet-kpi.zip) · [源码](../source/40-nordic-35-quiet-kpi.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-35-quiet-kpi) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-35-quiet-kpi.zip) · [源码](../source/40-nordic-35-quiet-kpi.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-36-filter-pills"></a>
 
@@ -475,7 +475,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-36-filter-pills.zip) · [源码](../source/40-nordic-36-filter-pills.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-36-filter-pills) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-36-filter-pills.zip) · [源码](../source/40-nordic-36-filter-pills.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-37-command-palette"></a>
 
@@ -485,7 +485,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-37-command-palette.zip) · [源码](../source/40-nordic-37-command-palette.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-37-command-palette) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-37-command-palette.zip) · [源码](../source/40-nordic-37-command-palette.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-38-color-temp-pad"></a>
 
@@ -495,7 +495,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-38-color-temp-pad.zip) · [源码](../source/40-nordic-38-color-temp-pad.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-38-color-temp-pad) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-38-color-temp-pad.zip) · [源码](../source/40-nordic-38-color-temp-pad.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-39-text-diff-view"></a>
 
@@ -505,7 +505,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-39-text-diff-view.zip) · [源码](../source/40-nordic-39-text-diff-view.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-39-text-diff-view) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-39-text-diff-view.zip) · [源码](../source/40-nordic-39-text-diff-view.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-40-week-gantt"></a>
 
@@ -515,7 +515,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-40-week-gantt.zip) · [源码](../source/40-nordic-40-week-gantt.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-40-week-gantt) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-40-week-gantt.zip) · [源码](../source/40-nordic-40-week-gantt.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-41-mini-kanban"></a>
 
@@ -525,7 +525,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-41-mini-kanban.zip) · [源码](../source/40-nordic-41-mini-kanban.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-41-mini-kanban) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-41-mini-kanban.zip) · [源码](../source/40-nordic-41-mini-kanban.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-42-notice-stack"></a>
 
@@ -535,7 +535,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-42-notice-stack.zip) · [源码](../source/40-nordic-42-notice-stack.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-42-notice-stack) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-42-notice-stack.zip) · [源码](../source/40-nordic-42-notice-stack.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-43-plan-compare"></a>
 
@@ -545,7 +545,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-43-plan-compare.zip) · [源码](../source/40-nordic-43-plan-compare.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-43-plan-compare) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-43-plan-compare.zip) · [源码](../source/40-nordic-43-plan-compare.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-44-annotation-feed"></a>
 
@@ -555,7 +555,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-44-annotation-feed.zip) · [源码](../source/40-nordic-44-annotation-feed.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-44-annotation-feed) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-44-annotation-feed.zip) · [源码](../source/40-nordic-44-annotation-feed.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-45-air-radar"></a>
 
@@ -565,7 +565,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-45-air-radar.zip) · [源码](../source/40-nordic-45-air-radar.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-45-air-radar) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-45-air-radar.zip) · [源码](../source/40-nordic-45-air-radar.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-46-soundscape-player"></a>
 
@@ -575,7 +575,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-46-soundscape-player.zip) · [源码](../source/40-nordic-46-soundscape-player.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-46-soundscape-player) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-46-soundscape-player.zip) · [源码](../source/40-nordic-46-soundscape-player.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-47-focus-timer-ring"></a>
 
@@ -585,7 +585,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-47-focus-timer-ring.zip) · [源码](../source/40-nordic-47-focus-timer-ring.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-47-focus-timer-ring) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-47-focus-timer-ring.zip) · [源码](../source/40-nordic-47-focus-timer-ring.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-48-multi-material-select"></a>
 
@@ -595,7 +595,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-48-multi-material-select.zip) · [源码](../source/40-nordic-48-multi-material-select.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-48-multi-material-select) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-48-multi-material-select.zip) · [源码](../source/40-nordic-48-multi-material-select.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-49-anchor-toc"></a>
 
@@ -605,7 +605,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-49-anchor-toc.zip) · [源码](../source/40-nordic-49-anchor-toc.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-49-anchor-toc) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-49-anchor-toc.zip) · [源码](../source/40-nordic-49-anchor-toc.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-50-vertical-timeline"></a>
 
@@ -615,7 +615,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-50-vertical-timeline.zip) · [源码](../source/40-nordic-50-vertical-timeline.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-50-vertical-timeline) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-50-vertical-timeline.zip) · [源码](../source/40-nordic-50-vertical-timeline.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-51-shortcut-cheatsheet"></a>
 
@@ -625,7 +625,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-51-shortcut-cheatsheet.zip) · [源码](../source/40-nordic-51-shortcut-cheatsheet.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-51-shortcut-cheatsheet) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-51-shortcut-cheatsheet.zip) · [源码](../source/40-nordic-51-shortcut-cheatsheet.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-52-device-health-bar"></a>
 
@@ -635,7 +635,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-52-device-health-bar.zip) · [源码](../source/40-nordic-52-device-health-bar.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-52-device-health-bar) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-52-device-health-bar.zip) · [源码](../source/40-nordic-52-device-health-bar.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-53-floating-dock"></a>
 
@@ -645,7 +645,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-53-floating-dock.zip) · [源码](../source/40-nordic-53-floating-dock.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-53-floating-dock) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-53-floating-dock.zip) · [源码](../source/40-nordic-53-floating-dock.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-54-quiet-pagination"></a>
 
@@ -655,7 +655,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-54-quiet-pagination.zip) · [源码](../source/40-nordic-54-quiet-pagination.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-54-quiet-pagination) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-54-quiet-pagination.zip) · [源码](../source/40-nordic-54-quiet-pagination.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-55-data-export"></a>
 
@@ -665,7 +665,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-55-data-export.zip) · [源码](../source/40-nordic-55-data-export.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-55-data-export) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-55-data-export.zip) · [源码](../source/40-nordic-55-data-export.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-56-transfer-list"></a>
 
@@ -675,7 +675,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-56-transfer-list.zip) · [源码](../source/40-nordic-56-transfer-list.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-56-transfer-list) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-56-transfer-list.zip) · [源码](../source/40-nordic-56-transfer-list.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-57-gallery-lightbox"></a>
 
@@ -685,7 +685,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-57-gallery-lightbox.zip) · [源码](../source/40-nordic-57-gallery-lightbox.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-57-gallery-lightbox) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-57-gallery-lightbox.zip) · [源码](../source/40-nordic-57-gallery-lightbox.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-58-rating-distribution"></a>
 
@@ -695,7 +695,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-58-rating-distribution.zip) · [源码](../source/40-nordic-58-rating-distribution.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-58-rating-distribution) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-58-rating-distribution.zip) · [源码](../source/40-nordic-58-rating-distribution.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-59-reorder-tabs"></a>
 
@@ -705,7 +705,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-59-reorder-tabs.zip) · [源码](../source/40-nordic-59-reorder-tabs.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-59-reorder-tabs) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-59-reorder-tabs.zip) · [源码](../source/40-nordic-59-reorder-tabs.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-60-avatar-ring-group"></a>
 
@@ -715,7 +715,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-60-avatar-ring-group.zip) · [源码](../source/40-nordic-60-avatar-ring-group.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-60-avatar-ring-group) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-60-avatar-ring-group.zip) · [源码](../source/40-nordic-60-avatar-ring-group.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-61-nested-comments"></a>
 
@@ -725,7 +725,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-61-nested-comments.zip) · [源码](../source/40-nordic-61-nested-comments.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-61-nested-comments) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-61-nested-comments.zip) · [源码](../source/40-nordic-61-nested-comments.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-62-password-strength"></a>
 
@@ -736,7 +736,7 @@
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 只用虚构数据在本地演示，不存储、不发送输入内容。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-62-password-strength.zip) · [源码](../source/40-nordic-62-password-strength.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-62-password-strength) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-62-password-strength.zip) · [源码](../source/40-nordic-62-password-strength.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-63-unit-converter"></a>
 
@@ -746,7 +746,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-63-unit-converter.zip) · [源码](../source/40-nordic-63-unit-converter.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-63-unit-converter) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-63-unit-converter.zip) · [源码](../source/40-nordic-63-unit-converter.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-64-clipboard-history"></a>
 
@@ -756,7 +756,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-64-clipboard-history.zip) · [源码](../source/40-nordic-64-clipboard-history.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-64-clipboard-history) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-64-clipboard-history.zip) · [源码](../source/40-nordic-64-clipboard-history.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-65-quiet-wizard"></a>
 
@@ -766,7 +766,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-65-quiet-wizard.zip) · [源码](../source/40-nordic-65-quiet-wizard.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-65-quiet-wizard) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-65-quiet-wizard.zip) · [源码](../source/40-nordic-65-quiet-wizard.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-66-permission-matrix"></a>
 
@@ -776,7 +776,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-66-permission-matrix.zip) · [源码](../source/40-nordic-66-permission-matrix.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-66-permission-matrix) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-66-permission-matrix.zip) · [源码](../source/40-nordic-66-permission-matrix.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-67-storage-quota"></a>
 
@@ -786,7 +786,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-67-storage-quota.zip) · [源码](../source/40-nordic-67-storage-quota.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-67-storage-quota) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-67-storage-quota.zip) · [源码](../source/40-nordic-67-storage-quota.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-68-highlight-search"></a>
 
@@ -796,7 +796,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-68-highlight-search.zip) · [源码](../source/40-nordic-68-highlight-search.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-68-highlight-search) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-68-highlight-search.zip) · [源码](../source/40-nordic-68-highlight-search.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-69-artifact-spec-card"></a>
 
@@ -806,7 +806,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-69-artifact-spec-card.zip) · [源码](../source/40-nordic-69-artifact-spec-card.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-69-artifact-spec-card) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-69-artifact-spec-card.zip) · [源码](../source/40-nordic-69-artifact-spec-card.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-70-empty-guide-switch"></a>
 
@@ -816,7 +816,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-70-empty-guide-switch.zip) · [源码](../source/40-nordic-70-empty-guide-switch.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-70-empty-guide-switch) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-70-empty-guide-switch.zip) · [源码](../source/40-nordic-70-empty-guide-switch.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-71-scene-preset-bar"></a>
 
@@ -826,7 +826,7 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-71-scene-preset-bar.zip) · [源码](../source/40-nordic-71-scene-preset-bar.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-71-scene-preset-bar) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-71-scene-preset-bar.zip) · [源码](../source/40-nordic-71-scene-preset-bar.html) · [回目录](#nordic-top)
 
 <a id="effect-40-nordic-72-ratio-grid-board"></a>
 
@@ -836,4 +836,4 @@
 
 雾白底 #F6F7F4 搭配鼠尾草绿 #2F6653，深色切换为夜杉 #111514 与薄荷绿 #7CC4A8。正面平视，保留留白、圆端细线和清晰的焦点轮廓。窄屏可操作，尊重系统减少动态效果的偏好。拟音默认关闭，开启后用 Web Audio 给出轻微反馈。
 
-[单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-72-ratio-grid-board.zip) · [源码](../source/40-nordic-72-ratio-grid-board.html) · [回目录](#nordic-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-72-ratio-grid-board) · [单件 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic-72-ratio-grid-board.zip) · [源码](../source/40-nordic-72-ratio-grid-board.html) · [回目录](#nordic-top)

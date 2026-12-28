@@ -5678,7 +5678,8 @@
     "zip": "zips/40-nordic-01-calm-button.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-01-calm-button"
   },
   {
     "note": 40,
@@ -5693,7 +5694,8 @@
     "zip": "zips/40-nordic-02-organic-toggle.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-02-organic-toggle"
   },
   {
     "note": 40,
@@ -5708,7 +5710,8 @@
     "zip": "zips/40-nordic-03-air-tabs.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-03-air-tabs"
   },
   {
     "note": 40,
@@ -5723,7 +5726,8 @@
     "zip": "zips/40-nordic-04-quiet-slider.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-04-quiet-slider"
   },
   {
     "note": 40,
@@ -5738,7 +5742,8 @@
     "zip": "zips/40-nordic-05-clean-input.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-05-clean-input"
   },
   {
     "note": 40,
@@ -5753,7 +5758,8 @@
     "zip": "zips/40-nordic-06-minimal-checkboxes.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-06-minimal-checkboxes"
   },
   {
     "note": 40,
@@ -5768,7 +5774,8 @@
     "zip": "zips/40-nordic-07-whisper-accordion.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-07-whisper-accordion"
   },
   {
     "note": 40,
@@ -5783,7 +5790,8 @@
     "zip": "zips/40-nordic-08-calm-toast.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-08-calm-toast"
   },
   {
     "note": 40,
@@ -5798,7 +5806,8 @@
     "zip": "zips/40-nordic-09-calm-radio.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-09-calm-radio"
   },
   {
     "note": 40,
@@ -5813,7 +5822,8 @@
     "zip": "zips/40-nordic-10-air-select.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-10-air-select"
   },
   {
     "note": 40,
@@ -5828,7 +5838,8 @@
     "zip": "zips/40-nordic-11-otp-pills.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-11-otp-pills"
   },
   {
     "note": 40,
@@ -5843,7 +5854,8 @@
     "zip": "zips/40-nordic-12-range-breath.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-12-range-breath"
   },
   {
     "note": 40,
@@ -5858,7 +5870,8 @@
     "zip": "zips/40-nordic-13-quiet-tooltip.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-13-quiet-tooltip"
   },
   {
     "note": 40,
@@ -5873,7 +5886,8 @@
     "zip": "zips/40-nordic-14-calm-dialog.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-14-calm-dialog"
   },
   {
     "note": 40,
@@ -5888,7 +5902,8 @@
     "zip": "zips/40-nordic-15-gentle-drawer.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-15-gentle-drawer"
   },
   {
     "note": 40,
@@ -5903,7 +5918,8 @@
     "zip": "zips/40-nordic-16-stone-tags.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-16-stone-tags"
   },
   {
     "note": 40,
@@ -5918,7 +5934,8 @@
     "zip": "zips/40-nordic-17-step-progress.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-17-step-progress"
   },
   {
     "note": 40,
@@ -5933,7 +5950,8 @@
     "zip": "zips/40-nordic-18-quiet-stepper.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-18-quiet-stepper"
   },
   {
     "note": 40,
@@ -5948,7 +5966,8 @@
     "zip": "zips/40-nordic-19-air-breadcrumb.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-19-air-breadcrumb"
   },
   {
     "note": 40,
@@ -5963,7 +5982,8 @@
     "zip": "zips/40-nordic-20-leaf-rating.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-20-leaf-rating"
   },
   {
     "note": 40,
@@ -5978,7 +5998,8 @@
     "zip": "zips/40-nordic-21-quiet-calendar.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-21-quiet-calendar"
   },
   {
     "note": 40,
@@ -5993,7 +6014,8 @@
     "zip": "zips/40-nordic-22-calm-time-picker.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-22-calm-time-picker"
   },
   {
     "note": 40,
@@ -6008,7 +6030,8 @@
     "zip": "zips/40-nordic-23-air-dropzone.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-23-air-dropzone"
   },
   {
     "note": 40,
@@ -6023,7 +6046,8 @@
     "zip": "zips/40-nordic-24-status-badges.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-24-status-badges"
   },
   {
     "note": 40,
@@ -6038,7 +6062,8 @@
     "zip": "zips/40-nordic-25-quiet-data-table.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-25-quiet-data-table"
   },
   {
     "note": 40,
@@ -6053,7 +6078,8 @@
     "zip": "zips/40-nordic-26-hairline-tree.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-26-hairline-tree"
   },
   {
     "note": 40,
@@ -6068,7 +6094,8 @@
     "zip": "zips/40-nordic-27-material-swatches.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-27-material-swatches"
   },
   {
     "note": 40,
@@ -6083,7 +6110,8 @@
     "zip": "zips/40-nordic-28-breath-sparkline.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-28-breath-sparkline"
   },
   {
     "note": 40,
@@ -6098,7 +6126,8 @@
     "zip": "zips/40-nordic-29-skeleton-switch.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-29-skeleton-switch"
   },
   {
     "note": 40,
@@ -6113,7 +6142,8 @@
     "zip": "zips/40-nordic-30-split-resizer.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-30-split-resizer"
   },
   {
     "note": 40,
@@ -6128,7 +6158,8 @@
     "zip": "zips/40-nordic-31-task-reorder.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-31-task-reorder"
   },
   {
     "note": 40,
@@ -6143,7 +6174,8 @@
     "zip": "zips/40-nordic-32-shortcut-recorder.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-32-shortcut-recorder"
   },
   {
     "note": 40,
@@ -6158,7 +6190,8 @@
     "zip": "zips/40-nordic-33-command-copy.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-33-command-copy"
   },
   {
     "note": 40,
@@ -6173,7 +6206,8 @@
     "zip": "zips/40-nordic-34-split-capsule.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-34-split-capsule"
   },
   {
     "note": 40,
@@ -6188,7 +6222,8 @@
     "zip": "zips/40-nordic-35-quiet-kpi.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-35-quiet-kpi"
   },
   {
     "note": 40,
@@ -6203,7 +6238,8 @@
     "zip": "zips/40-nordic-36-filter-pills.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-36-filter-pills"
   },
   {
     "note": 40,
@@ -6218,7 +6254,8 @@
     "zip": "zips/40-nordic-37-command-palette.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-37-command-palette"
   },
   {
     "note": 40,
@@ -6233,7 +6270,8 @@
     "zip": "zips/40-nordic-38-color-temp-pad.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-38-color-temp-pad"
   },
   {
     "note": 40,
@@ -6248,7 +6286,8 @@
     "zip": "zips/40-nordic-39-text-diff-view.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-39-text-diff-view"
   },
   {
     "note": 40,
@@ -6263,7 +6302,8 @@
     "zip": "zips/40-nordic-40-week-gantt.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-40-week-gantt"
   },
   {
     "note": 40,
@@ -6278,7 +6318,8 @@
     "zip": "zips/40-nordic-41-mini-kanban.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-41-mini-kanban"
   },
   {
     "note": 40,
@@ -6293,7 +6334,8 @@
     "zip": "zips/40-nordic-42-notice-stack.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-42-notice-stack"
   },
   {
     "note": 40,
@@ -6308,7 +6350,8 @@
     "zip": "zips/40-nordic-43-plan-compare.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-43-plan-compare"
   },
   {
     "note": 40,
@@ -6323,7 +6366,8 @@
     "zip": "zips/40-nordic-44-annotation-feed.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-44-annotation-feed"
   },
   {
     "note": 40,
@@ -6338,7 +6382,8 @@
     "zip": "zips/40-nordic-45-air-radar.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-45-air-radar"
   },
   {
     "note": 40,
@@ -6353,7 +6398,8 @@
     "zip": "zips/40-nordic-46-soundscape-player.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-46-soundscape-player"
   },
   {
     "note": 40,
@@ -6368,7 +6414,8 @@
     "zip": "zips/40-nordic-47-focus-timer-ring.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-47-focus-timer-ring"
   },
   {
     "note": 40,
@@ -6383,7 +6430,8 @@
     "zip": "zips/40-nordic-48-multi-material-select.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-48-multi-material-select"
   },
   {
     "note": 40,
@@ -6398,7 +6446,8 @@
     "zip": "zips/40-nordic-49-anchor-toc.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-49-anchor-toc"
   },
   {
     "note": 40,
@@ -6413,7 +6462,8 @@
     "zip": "zips/40-nordic-50-vertical-timeline.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-50-vertical-timeline"
   },
   {
     "note": 40,
@@ -6428,7 +6478,8 @@
     "zip": "zips/40-nordic-51-shortcut-cheatsheet.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-51-shortcut-cheatsheet"
   },
   {
     "note": 40,
@@ -6443,7 +6494,8 @@
     "zip": "zips/40-nordic-52-device-health-bar.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-52-device-health-bar"
   },
   {
     "note": 40,
@@ -6458,7 +6510,8 @@
     "zip": "zips/40-nordic-53-floating-dock.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-53-floating-dock"
   },
   {
     "note": 40,
@@ -6473,7 +6526,8 @@
     "zip": "zips/40-nordic-54-quiet-pagination.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-54-quiet-pagination"
   },
   {
     "note": 40,
@@ -6488,7 +6542,8 @@
     "zip": "zips/40-nordic-55-data-export.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-55-data-export"
   },
   {
     "note": 40,
@@ -6503,7 +6558,8 @@
     "zip": "zips/40-nordic-56-transfer-list.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-56-transfer-list"
   },
   {
     "note": 40,
@@ -6518,7 +6574,8 @@
     "zip": "zips/40-nordic-57-gallery-lightbox.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-57-gallery-lightbox"
   },
   {
     "note": 40,
@@ -6533,7 +6590,8 @@
     "zip": "zips/40-nordic-58-rating-distribution.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-58-rating-distribution"
   },
   {
     "note": 40,
@@ -6548,7 +6606,8 @@
     "zip": "zips/40-nordic-59-reorder-tabs.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-59-reorder-tabs"
   },
   {
     "note": 40,
@@ -6563,7 +6622,8 @@
     "zip": "zips/40-nordic-60-avatar-ring-group.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-60-avatar-ring-group"
   },
   {
     "note": 40,
@@ -6578,7 +6638,8 @@
     "zip": "zips/40-nordic-61-nested-comments.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-61-nested-comments"
   },
   {
     "note": 40,
@@ -6593,7 +6654,8 @@
     "zip": "zips/40-nordic-62-password-strength.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-62-password-strength"
   },
   {
     "note": 40,
@@ -6608,7 +6670,8 @@
     "zip": "zips/40-nordic-63-unit-converter.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-63-unit-converter"
   },
   {
     "note": 40,
@@ -6623,7 +6686,8 @@
     "zip": "zips/40-nordic-64-clipboard-history.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-64-clipboard-history"
   },
   {
     "note": 40,
@@ -6638,7 +6702,8 @@
     "zip": "zips/40-nordic-65-quiet-wizard.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-65-quiet-wizard"
   },
   {
     "note": 40,
@@ -6653,7 +6718,8 @@
     "zip": "zips/40-nordic-66-permission-matrix.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-66-permission-matrix"
   },
   {
     "note": 40,
@@ -6668,7 +6734,8 @@
     "zip": "zips/40-nordic-67-storage-quota.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-67-storage-quota"
   },
   {
     "note": 40,
@@ -6683,7 +6750,8 @@
     "zip": "zips/40-nordic-68-highlight-search.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-68-highlight-search"
   },
   {
     "note": 40,
@@ -6698,7 +6766,8 @@
     "zip": "zips/40-nordic-69-artifact-spec-card.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-69-artifact-spec-card"
   },
   {
     "note": 40,
@@ -6713,7 +6782,8 @@
     "zip": "zips/40-nordic-70-empty-guide-switch.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-70-empty-guide-switch"
   },
   {
     "note": 40,
@@ -6728,7 +6798,8 @@
     "zip": "zips/40-nordic-71-scene-preset-bar.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-71-scene-preset-bar"
   },
   {
     "note": 40,
@@ -6743,6 +6814,7 @@
     "zip": "zips/40-nordic-72-ratio-grid-board.zip",
     "interaction": true,
     "notePage": "notes/note-40.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=40-nordic-72-ratio-grid-board"
   }
 ]
