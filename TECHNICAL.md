@@ -130,3 +130,13 @@ settings.js 中 start、end 使用秒，fps 为取样频率，speed 为播放倍
 单独引入 effect.js。使用 XiaxiaColor.fan.mount(canvas, { initial: 4, onChange }) 绑定纸扇选色器。onChange(hex, info) 返回目标色、选值、前值和操作来源，onPreview 可跟随过渡色。用 player.setValue(2) 选中第三张卡，player.reset() 复位，player.destroy() 卸载。色相、取样坐标、明暗和 RGB 的输入格式分别见单款 README。
 
 [十款源码、用法与提示词](notes/note-39.md) · [整套下载](zips/39-color-pickers.zip)
+
+## 第 40 期 · 北欧极简 UI
+
+每件均为独立的 HTML 文件，样式、交互脚本与 MIT 许可已内嵌。以波形播放器为例，下载单件并解压，在同级目录的网页中用以下方式嵌入。去掉 stage=card 可显示单页工具栏。拟音默认关闭，播放器只演示进度变化。
+
+~~~html
+<iframe src="40-nordic-46-soundscape-player/index.html?stage=card&theme=dark&sound=off" title="波形播放器" style="border:0;width:100%;height:360px"></iframe>
+~~~
+
+[72 件源码、用法与提示词](notes/note-40.md) · [整套下载](zips/40-nordic.zip)

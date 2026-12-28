@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN" data-nordic="23">
+<!--
+MIT License
+
+Copyright (c) 2026 夏夏的AI灵感
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+-->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>23. 无框上传落区 · 北欧极简</title>
+  <style>
+/* x06-nordic-minimal · 公共样式基础层（北欧雾白与鼠尾草绿 / 夜杉玄武岩双态） */
+
+:root {
+  --canvas: #f6f7f4;
+  --stone: #eceee9;
+  --stone-deep: #e5e7e1;
+  --porcelain: #fcfcfb;
+
+  --ink: #1b211e;
+  --ink-secondary: #424c47;
+  --ink-muted: #525d58;
+
+  --sage: #2f6653;
+  --sage-hover: #255343;
+  --sage-deep: #1e4738;
+  --sage-tint: rgba(47, 102, 83, 0.085);
+  --sage-soft: rgba(47, 102, 83, 0.16);
+  --sage-border: rgba(47, 102, 83, 0.36);
+  --on-sage: #f6f7f4;
+
+  --sand: #7b5336;
+  --sand-tint: #f3ede6;
+  --sand-border: rgba(123, 83, 54, 0.38);
+
+  --rail: rgba(27, 33, 30, 0.17);
+  --btn-mist: rgba(27, 33, 30, 0.045);
+  --strike-sage: rgba(47, 102, 83, 0.52);
+  --seg-active: var(--porcelain);
+  --seg-active-border: transparent;
+
+  --hairline: rgba(27, 33, 30, 0.11);
+  --hairline-strong: rgba(27, 33, 30, 0.22);
+  --ui-border: rgba(27, 33, 30, 0.56);
+
+  /* 纯无衬线现代几何人文气质 */
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "SF Pro Text", "Helvetica Neue", "Noto Sans SC", -apple-system, sans-serif;
+
+  /* 柔润有机阻尼：如静水涟漪般从容落位 */
+  --ease-nordic: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme="dark"] {
+  --canvas: #111514;
+  --stone: #181e1c;
+  --stone-deep: #212926;
+  --porcelain: #1c2321;
+
+  --ink: #eef1ec;
+  --ink-secondary: #c5cdc8;
+  --ink-muted: #98a69f;
+
+  --sage: #7cc4a8;
+  --sage-hover: #90d1b8;
+  --sage-deep: #a2dac3;
+  --sage-tint: rgba(124, 196, 168, 0.12);
+  --sage-soft: rgba(124, 196, 168, 0.19);
+  --sage-border: rgba(124, 196, 168, 0.46);
+  --on-sage: #111514;
+
+  --sand: #d4a985;
+  --sand-tint: #231f1b;
+  --sand-border: rgba(212, 169, 133, 0.44);
+
+  --rail: rgba(238, 241, 236, 0.24);
+  --btn-mist: rgba(238, 241, 236, 0.06);
+  --strike-sage: rgba(124, 196, 168, 0.52);
+  --seg-active: #293531;
+  --seg-active-border: rgba(238, 241, 236, 0.24);
+
+  --hairline: rgba(238, 241, 236, 0.12);
+  --hairline-strong: rgba(238, 241, 236, 0.24);
+  --ui-border: rgba(238, 241, 236, 0.44);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.42s var(--ease-nordic), color 0.42s var(--ease-nordic);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+kbd,
+code,
+pre {
+  font-family: var(--font-sans);
+}
+
+/* 独立打开页：极克制通透页眉与页脚 */
+.solo-header {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 28px 32px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.solo-nav-back {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 2px 10px 2px 0;
+  border-radius: 999px;
+  transition: color 0.28s var(--ease-nordic);
+}
+
+.solo-nav-back:hover {
+  color: var(--sage);
+}
+
+.solo-nav-back:focus-visible {
+  outline: 2px solid var(--sage);
+  outline-offset: 2px;
+}
+
+.solo-folio-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.solo-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.nordic-toggle-btn {
+  appearance: none;
+  background-color: var(--btn-mist);
+  border: 0;
+  border-radius: 999px;
+  min-height: 30px;
+  padding: 4px 12px;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  color: var(--ink-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.28s var(--ease-nordic), color 0.28s var(--ease-nordic);
+}
+
+.nordic-toggle-btn:hover {
+  background-color: var(--stone);
+  color: var(--ink);
+}
+
+.nordic-toggle-btn[aria-pressed="true"] {
+  background-color: var(--sage-soft);
+  color: var(--sage-deep);
+}
+
+.nordic-toggle-btn:focus-visible {
+  outline: 2px solid var(--sage);
+  outline-offset: 2px;
+}
+
+.piece-stage {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 44px 32px;
+}
+
+.solo-footer {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px 32px 28px;
+  border-top: 1px solid var(--hairline);
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+/* 展廊嵌套模式：剥离页眉页脚，仅保留无框呼吸孤品 */
+html[data-stage="card"],
+html[data-stage="card"] body {
+  height: 100%;
+  min-height: 100%;
+  overflow: hidden;
+  background-color: transparent;
+}
+
+html[data-stage="card"] .solo-header,
+html[data-stage="card"] .solo-footer {
+  display: none;
+}
+
+html[data-stage="card"] .piece-stage {
+  padding: 18px 24px;
+  height: 100%;
+}
+
+.nordic-label {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--ink-muted);
+}
+
+@media (max-width: 600px) {
+  .solo-header {
+    padding: 20px 18px 14px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .solo-folio-name {
+    order: 3;
+    width: 100%;
+    font-size: 13.5px;
+  }
+  .piece-stage {
+    padding: 28px 18px;
+  }
+  .solo-footer {
+    padding: 14px 18px 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* 独立窗口与内嵌展台共用同一套控件。窄屏留出两侧触摸区，内容过高时允许纵向滚动。 */
+.solo-header{flex-wrap:wrap}
+.solo-folio-name{white-space:normal}
+.solo-footer{gap:6px;flex-wrap:wrap}
+body{min-height:100svh}
+.piece-stage{min-width:0}
+.piece-stage>*{min-width:0}
+html[data-stage="card"],html[data-stage="card"] body{height:auto;min-height:100%;overflow:auto}
+html[data-stage="card"] .piece-stage{min-height:100vh;height:auto;padding:16px}
+@media(max-width:450px){
+ .piece-stage,html[data-stage="card"] .piece-stage{padding:14px 10px}
+ .solo-footer{font-size:11px}
+ .solo-controls{gap:6px}
+ .leaf-group{gap:clamp(2px,calc(25vw - 56px),10px)}
+ .audio-head{flex-wrap:wrap;row-gap:0}
+}
+
+  </style>
+  <script>
+/* xiaxia-nordic40-minimal · 双态主题、柔和有机弹簧、轻自然拟音与跨框同步（原生兼容 srcdoc 零报错） */
+(function () {
+  const CHANNEL = "xiaxia-nordic40-sync";
+  const THEME_KEY = "xiaxia-nordic40-theme";
+  const SOUND_KEY = "xiaxia-nordic40-sound";
+
+  function safeSearchParam(key) {
+    try {
+      const qs = window.location && typeof window.location.search === "string" ? window.location.search : "";
+      if (!qs) return null;
+      return new URLSearchParams(qs).get(key);
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function safeStorageGet(key) {
+    if (window.self !== window.top) return null;
+    try {
+      return window.localStorage ? window.localStorage.getItem(key) : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function safeStorageSet(key, val) {
+    if (window.self !== window.top) return;
+    try {
+      if (window.localStorage) window.localStorage.setItem(key, val);
+    } catch (_) {}
+  }
+
+  // 读取 URL 或父级 data-stage 标记（避免首帧闪烁）
+  const stageParam = safeSearchParam("stage");
+  if (stageParam === "card" || document.documentElement.dataset.stage === "card") {
+    document.documentElement.dataset.stage = "card";
+  }
+
+  const initTheme = safeSearchParam("theme") || safeStorageGet(THEME_KEY) || "light";
+  const initSound = safeSearchParam("sound") || safeStorageGet(SOUND_KEY) || "off";
+
+  let currentTheme = initTheme === "dark" ? "dark" : "light";
+  let currentSound = initSound === "on" ? "on" : "off";
+  document.documentElement.dataset.theme = currentTheme;
+  document.documentElement.dataset.sound = currentSound;
+
+  const prefersReduced = () => {
+    try {
+      return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    } catch (_) {
+      return false;
+    }
+  };
+
+  // ---- 轻自然拟音（仅用户开启后在交互时发声，零外部音频资源） ----
+  let audioCtx = null;
+  function getAudio() {
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      if (!audioCtx) audioCtx = new AC();
+      if (audioCtx.state === "suspended") audioCtx.resume().catch(function () {});
+      return audioCtx;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function playSound(kind) {
+    if (currentSound !== "on") return;
+    const ctx = getAudio();
+    if (!ctx) return;
+    try {
+      const now = ctx.currentTime;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+
+      if (kind === "drop") {
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(520, now);
+        osc.frequency.exponentialRampToValueAtTime(660, now + 0.09);
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(0.035, now + 0.012);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.22);
+        osc.start(now);
+        osc.stop(now + 0.24);
+      } else if (kind === "wood") {
+        osc.type = "triangle";
+        osc.frequency.setValueAtTime(240, now);
+        osc.frequency.exponentialRampToValueAtTime(140, now + 0.07);
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(0.045, now + 0.008);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.11);
+        osc.start(now);
+        osc.stop(now + 0.12);
+      } else {
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(392, now);
+        osc.frequency.exponentialRampToValueAtTime(330, now + 0.14);
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(0.024, now + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.18);
+        osc.start(now);
+        osc.stop(now + 0.2);
+      }
+    } catch (_) {}
+  }
+
+  // ---- 柔润有机阻尼弹簧 ----
+  function createSpring(initial, opts) {
+    const cfg = opts || {};
+    const k = cfg.stiffness || 170;
+    const d = cfg.damping || 24;
+    const onUpdate = typeof cfg.onUpdate === "function" ? cfg.onUpdate : function () {};
+
+    let value = initial;
+    let target = initial;
+    let velocity = 0;
+    let raf = null;
+    let lastTs = 0;
+
+    function tick(ts) {
+      if (!lastTs) lastTs = ts;
+      const dt = Math.min(0.04, (ts - lastTs) / 1000);
+      lastTs = ts;
+
+      const force = -k * (value - target);
+      const damp = -d * velocity;
+      velocity += (force + damp) * dt;
+      value += velocity * dt;
+      onUpdate(value);
+
+      if (Math.abs(value - target) < 0.05 && Math.abs(velocity) < 0.05) {
+        value = target;
+        velocity = 0;
+        onUpdate(value);
+        raf = null;
+        lastTs = 0;
+      } else {
+        raf = window.requestAnimationFrame(tick);
+      }
+    }
+
+    return {
+      set: function (next) {
+        target = next;
+        if (prefersReduced()) {
+          if (raf) { window.cancelAnimationFrame(raf); raf = null; }
+          value = target;
+          velocity = 0;
+          onUpdate(value);
+          return;
+        }
+        if (!raf) {
+          lastTs = 0;
+          raf = window.requestAnimationFrame(tick);
+        }
+      },
+      snap: function (next) {
+        if (raf) { window.cancelAnimationFrame(raf); raf = null; }
+        value = next;
+        target = next;
+        velocity = 0;
+        onUpdate(value);
+      },
+      get: function () { return value; },
+    };
+  }
+
+  // ---- 双向跨框主题/拟音同步（兼容 file:// 与 srcdoc 沙箱） ----
+  function syncButtons() {
+    document.querySelectorAll("[data-role='theme-toggle']").forEach(function (btn) {
+      const isDark = currentTheme === "dark";
+      btn.setAttribute("aria-pressed", String(isDark));
+      btn.textContent = isDark ? "夜杉暗态" : "雾白浅态";
+      btn.setAttribute("aria-label", btn.textContent + "（点击切换浅暗主题）");
+    });
+    document.querySelectorAll("[data-role='sound-toggle']").forEach(function (btn) {
+      const isOn = currentSound === "on";
+      btn.setAttribute("aria-pressed", String(isOn));
+      btn.textContent = isOn ? "拟音：开" : "拟音：关";
+      btn.setAttribute("aria-label", btn.textContent + "（点击切换轻自然拟音）");
+    });
+  }
+
+  function broadcast(type, value, skipSource) {
+    const msg = { channel: CHANNEL, type: type, value: value };
+    try {
+      if (window.parent && window.parent !== window && window.parent !== skipSource) {
+        window.parent.postMessage(msg, "*");
+      }
+    } catch (_) {}
+    document.querySelectorAll("iframe").forEach(function (fr) {
+      try {
+        if (fr.contentWindow && fr.contentWindow !== skipSource) {
+          fr.contentWindow.postMessage(msg, "*");
+        }
+      } catch (_) {}
+    });
+  }
+
+  function setTheme(next, fromSync) {
+    const resolved = next === "dark" ? "dark" : "light";
+    if (resolved === currentTheme && fromSync) return;
+    currentTheme = resolved;
+    document.documentElement.dataset.theme = currentTheme;
+    safeStorageSet(THEME_KEY, currentTheme);
+    syncButtons();
+    if (!fromSync) broadcast("theme", currentTheme, null);
+  }
+
+  function setSound(next, fromSync) {
+    const resolved = next === "on" ? "on" : "off";
+    if (resolved === currentSound && fromSync) return;
+    currentSound = resolved;
+    document.documentElement.dataset.sound = currentSound;
+    safeStorageSet(SOUND_KEY, currentSound);
+    syncButtons();
+    if (!fromSync) broadcast("sound", currentSound, null);
+  }
+
+  window.addEventListener("message", function (ev) {
+    const data = ev && ev.data;
+    if (!data || data.channel !== CHANNEL || ev.source !== window.parent) return;
+    if (ev.origin !== "null" && ev.origin !== location.origin) return;
+    if (data.type === "theme") {
+      const changed = data.value !== currentTheme;
+      setTheme(data.value, true);
+      // 兼容嵌套 iframe：只要本页含有子框即向下转发给其余兄弟框（跳过来源防回环）
+      if (changed && document.querySelectorAll("iframe").length > 0) {
+        broadcast("theme", currentTheme, ev.source);
+      }
+    } else if (data.type === "sound") {
+      const changed = data.value !== currentSound;
+      setSound(data.value, true);
+      if (changed && document.querySelectorAll("iframe").length > 0) {
+        broadcast("sound", currentSound, ev.source);
+      }
+    }
+  });
+
+  function wireControls() {
+    document.querySelectorAll("[data-role='theme-toggle']").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        setTheme(currentTheme === "dark" ? "light" : "dark", false);
+        playSound("air");
+      });
+    });
+    document.querySelectorAll("[data-role='sound-toggle']").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const next = currentSound === "on" ? "off" : "on";
+        setSound(next, false);
+        if (next === "on") playSound("drop");
+      });
+    });
+    syncButtons();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", wireControls);
+  } else {
+    wireControls();
+  }
+
+  window.NordicKit = {
+    getTheme: function () { return currentTheme; },
+    setTheme: function (t) { setTheme(t, false); },
+    isSoundOn: function () { return currentSound === "on"; },
+    setSound: function (s) { setSound(s, false); },
+    sound: playSound,
+    createSpring: createSpring,
+    pad2: function (n) { return n < 10 ? "0" + n : String(n); },
+  };
+})();
+
+  </script>
+  <style>
+    .drop-wrap {
+      width: 100%;
+      max-width: 416px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .drop-zone {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px dashed var(--ui-border);
+      background-color: transparent;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      color: var(--ink-secondary);
+      font-family: var(--font-sans);
+      transition: background-color 0.24s var(--ease-nordic), border-color 0.24s var(--ease-nordic), color 0.24s var(--ease-nordic);
+    }
+
+    .drop-zone:hover,
+    .drop-zone.is-over {
+      background-color: var(--sage-tint);
+      border-color: var(--sage);
+      color: var(--sage-deep);
+    }
+
+    .drop-zone:focus-visible {
+      outline: 2px solid var(--sage);
+      outline-offset: 2px;
+    }
+
+    .drop-icon {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .drop-title {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .drop-sub {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .upload-rail {
+      width: 100%;
+      height: 2px;
+      border-radius: 999px;
+      background-color: var(--rail);
+      overflow: hidden;
+      opacity: 0;
+      transition: opacity 0.2s var(--ease-nordic);
+    }
+
+    .upload-rail.is-active {
+      opacity: 1;
+    }
+
+    .upload-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--sage);
+      transition: width 0.26s var(--ease-nordic);
+    }
+
+    .file-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .file-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 6px 2px;
+      border-bottom: 1px solid var(--hairline);
+      font-size: 12.5px;
+    }
+
+    .file-name {
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .file-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .file-remove {
+      appearance: none;
+      background-color: transparent;
+      border: 0;
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-family: var(--font-sans);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      cursor: pointer;
+    }
+
+    .file-remove:hover {
+      background-color: var(--sand-tint);
+      color: var(--sand);
+    }
+
+    .file-remove:focus-visible {
+      outline: 2px solid var(--sage);
+      outline-offset: 1px;
+    }
+  </style>
+</head>
+<body>
+  <header class="solo-header">
+    
+    <span class="solo-folio-name">23. 无框上传落区</span>
+    <div class="solo-controls">
+      <button type="button" class="nordic-toggle-btn" data-role="theme-toggle" aria-pressed="false">雾白浅态</button>
+      <button type="button" class="nordic-toggle-btn" id="sound" data-role="sound-toggle" aria-pressed="false">拟音：关</button>
+    </div>
+  </header>
+
+  <main class="piece-stage">
+    <section class="drop-wrap" aria-label="无框材质样稿上传落区">
+      <button type="button" class="drop-zone" id="dropZone" aria-describedby="dropNote">
+        <svg class="drop-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 16 V5 M7.5 9.5 L12 5 L16.5 9.5 M5 19 H19"></path>
+        </svg>
+        <span class="drop-title">轻点或拖入样稿文件</span>
+        <span class="drop-sub" id="dropNote">点击模拟载入一份材质图谱（最多 3 份）</span>
+      </button>
+
+      <div class="upload-rail" id="rail" aria-hidden="true">
+        <div class="upload-fill" id="fill"></div>
+      </div>
+
+      <ul class="file-list" id="fileList" aria-label="已载入文件"></ul>
+      <span class="sr-only" id="liveMsg" role="status" aria-live="polite"></span>
+    </section>
+  </main>
+
+  <footer class="solo-footer">
+    <span>北欧极简 · 第三辑时间与工作流</span>
+    <span>23 / 72</span>
+  </footer>
+
+  <script>
+    (function () {
+      const SAMPLES = [
+        { name: "晨光窗台色卡.pdf", size: "1.4 MB" },
+        { name: "白蜡木纹理小样.png", size: "820 KB" },
+        { name: "北向照度测量记录.csv", size: "46 KB" },
+      ];
+      let sampleIdx = 0;
+      const items = [];
+      let busy = false;
+      let timers = [];
+
+      function clearTimers() {
+        timers.forEach(function (id) { window.clearTimeout(id); });
+        timers = [];
+        rail.classList.remove("is-active");
+        fill.style.width = "0%";
+        busy = false;
+        dropZone.removeAttribute("aria-busy");
+      }
+
+      const dropZone = document.getElementById("dropZone");
+      const rail = document.getElementById("rail");
+      const fill = document.getElementById("fill");
+      const listEl = document.getElementById("fileList");
+      const liveMsg = document.getElementById("liveMsg");
+
+      function announce(msg) {
+        liveMsg.textContent = "";
+        window.requestAnimationFrame(function () { liveMsg.textContent = msg; });
+      }
+
+      function renderList() {
+        listEl.textContent = "";
+        items.forEach(function (it, idx) {
+          const li = document.createElement("li");
+          li.className = "file-row";
+          const name = document.createElement("span");
+          name.className = "file-name";
+          name.textContent = it.name;
+          const meta = document.createElement("span");
+          meta.className = "file-meta";
+          const sz = document.createElement("span");
+          sz.textContent = it.size;
+          const rm = document.createElement("button");
+          rm.type = "button";
+          rm.className = "file-remove";
+          rm.textContent = "撤回";
+          rm.setAttribute("aria-label", "撤回文件 " + it.name);
+          rm.addEventListener("click", function () {
+            items.splice(idx, 1);
+            renderList();
+            announce("已撤回 " + it.name);
+            const rms = listEl.querySelectorAll(".file-remove");
+            if (rms.length) (rms[Math.min(idx, rms.length - 1)]).focus();
+            else dropZone.focus();
+            window.NordicKit.sound("wood");
+          });
+          meta.appendChild(sz);
+          meta.appendChild(rm);
+          li.appendChild(name);
+          li.appendChild(meta);
+          listEl.appendChild(li);
+        });
+      }
+
+      function enqueue(fileObj) {
+        if (busy) return;
+        if (items.length >= 3) {
+          announce("已达三份样稿上限");
+          return;
+        }
+        busy = true;
+        dropZone.setAttribute("aria-busy", "true");
+        rail.classList.add("is-active");
+        fill.style.width = "35%";
+        window.NordicKit.sound("air");
+        timers.push(window.setTimeout(function () { fill.style.width = "82%"; }, 110));
+        timers.push(window.setTimeout(function () {
+          fill.style.width = "100%";
+          items.push(fileObj);
+          renderList();
+          announce("已载入 " + fileObj.name);
+          window.NordicKit.sound("drop");
+        }, 230));
+        timers.push(window.setTimeout(function () {
+          clearTimers();
+        }, 420));
+      }
+
+      dropZone.addEventListener("click", function () {
+        const next = SAMPLES[sampleIdx % SAMPLES.length];
+        sampleIdx += 1;
+        enqueue({ name: next.name, size: next.size });
+      });
+
+      dropZone.addEventListener("dragover", function (ev) {
+        ev.preventDefault();
+        dropZone.classList.add("is-over");
+      });
+      dropZone.addEventListener("dragleave", function (ev) {
+        if (!ev.relatedTarget || !dropZone.contains(ev.relatedTarget)) {
+          dropZone.classList.remove("is-over");
+        }
+      });
+      dropZone.addEventListener("drop", function (ev) {
+        ev.preventDefault();
+        dropZone.classList.remove("is-over");
+        const f = ev.dataTransfer && ev.dataTransfer.files && ev.dataTransfer.files[0];
+        if (f) {
+          const kb = Math.max(1, Math.round(f.size / 1024));
+          enqueue({ name: f.name, size: kb >= 1024 ? (kb / 1024).toFixed(1) + " MB" : kb + " KB" });
+        } else {
+          const next = SAMPLES[sampleIdx % SAMPLES.length];
+          sampleIdx += 1;
+          enqueue({ name: next.name, size: next.size });
+        }
+      });
+      window.addEventListener("pagehide", clearTimers);
+    })();
+  </script>
+</body>
+</html>
