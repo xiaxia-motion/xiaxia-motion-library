@@ -6830,7 +6830,8 @@
     "zip": "zips/41-fab-arc.zip",
     "interaction": true,
     "notePage": "notes/note-41.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-arc"
   },
   {
     "note": 41,
@@ -6845,7 +6846,8 @@
     "zip": "zips/41-fab-stack.zip",
     "interaction": true,
     "notePage": "notes/note-41.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-stack"
   },
   {
     "note": 41,
@@ -6860,7 +6862,8 @@
     "zip": "zips/41-fab-extend.zip",
     "interaction": true,
     "notePage": "notes/note-41.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-extend"
   },
   {
     "note": 41,
@@ -6875,7 +6878,8 @@
     "zip": "zips/41-fab-liquid.zip",
     "interaction": true,
     "notePage": "notes/note-41.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-liquid"
   },
   {
     "note": 41,
@@ -6890,7 +6894,8 @@
     "zip": "zips/41-fab-dial.zip",
     "interaction": true,
     "notePage": "notes/note-41.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-dial"
   },
   {
     "note": 41,
@@ -6905,7 +6910,8 @@
     "zip": "zips/41-fab-snap.zip",
     "interaction": true,
     "notePage": "notes/note-41.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-snap"
   },
   {
     "note": 41,
@@ -6920,7 +6926,8 @@
     "zip": "zips/41-fab-panel.zip",
     "interaction": true,
     "notePage": "notes/note-41.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-panel"
   },
   {
     "note": 41,
@@ -6935,7 +6942,8 @@
     "zip": "zips/41-fab-hold.zip",
     "interaction": true,
     "notePage": "notes/note-41.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-hold"
   },
   {
     "note": 41,
@@ -6950,7 +6958,8 @@
     "zip": "zips/41-fab-flip.zip",
     "interaction": true,
     "notePage": "notes/note-41.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-flip"
   },
   {
     "note": 41,
@@ -6965,6 +6974,7 @@
     "zip": "zips/41-fab-toolbar.zip",
     "interaction": true,
     "notePage": "notes/note-41.md",
-    "hasInteractiveSubpage": false
+    "hasInteractiveSubpage": false,
+    "liveUrl": "https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-toolbar"
   }
 ]

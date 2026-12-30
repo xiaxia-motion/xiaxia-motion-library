@@ -18,7 +18,7 @@
 >
 > 转动五格指盘，拖着导航键松手吸边，按住文件键让进度环变成对勾。
 >
-> [下载整套源码](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-floating-buttons.zip) &nbsp;·&nbsp; [单个组件与提示词](notes/note-41.md)
+> [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=41) &nbsp;·&nbsp; [下载整套源码](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-floating-buttons.zip) &nbsp;·&nbsp; [单个组件与提示词](notes/note-41.md)
 
 ## 快速上手
 
@@ -43,7 +43,7 @@
 | 期数 | 日期 | 主题 | 规模 | 入口 |
 | :---: | :---: | :--- | :---: | :---: |
 | 📌 | — | [**粉丝UI需求**](粉丝UI需求/)<br><sub>按粉丝需求制作的界面与交互动效，附离线演示和完整源码</sub> | 1 套 · 置顶 | [预览与下载](粉丝UI需求/) |
-| `41` | 12-30 | [**10种悬浮按钮UI**](notes/note-41.md)<br><sub>转动五格指盘，拖着导航键松手吸边，按住文件键让进度环变成对勾</sub> | 10 组 · 全交互 | [整套下载](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-floating-buttons.zip) · [源码](notes/note-41.md) |
+| `41` | 12-30 | [**10种悬浮按钮UI**](notes/note-41.md)<br><sub>转动五格指盘，拖着导航键松手吸边，按住文件键让进度环变成对勾</sub> | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=41) · [源码](notes/note-41.md) |
 | `40` | 12-28 | [**北欧极简UI**](notes/note-40.md)<br><sub>拨动开关，拖动色温盘，点亮五片叶子。72 个组件都能切换雾白和夜杉两套配色</sub> | 72 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=40) · [源码](notes/note-40.md) |
 | `39` | 12-27 | [**10种选色UI**](notes/note-39.md)<br><sub>拨开一把纸扇选色，拖着放大镜从壁纸取色，再用三条 RGB 滑轨调出自己的颜色</sub> | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=39) · [源码](notes/note-39.md) |
 | `38` | 12-26 | [**10种计数UI**](notes/note-38.md)<br><sub>看 09 翻到 10，横拉把手改数，长按减号加速，再把胶囊收成一个加号</sub> | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=38) · [源码](notes/note-38.md) |

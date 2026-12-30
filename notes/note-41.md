@@ -2,7 +2,7 @@
 
 <a id="fab-top"></a>
 
-> [下载十款合集](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-floating-buttons.zip) · [返回全库首页](../README.md)
+> [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=41) · [下载十款合集](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-floating-buttons.zip) · [返回全库首页](../README.md)
 
 解压后双击 index.html，从第 05 款旋转指盘开始。点圆心展开，按住金色扇区滑向麦克风。再试试第 06 款，拖走导航键，松手看它吸到最近的边。
 
@@ -12,16 +12,16 @@
 
 | 编号 | 悬浮按钮 | 怎么玩 | 入口 |
 | --- | --- | --- | --- |
-| 01 | [弧形速开](#effect-41-fab-arc) | 轻点加号，再点弧线上的工具 | [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-arc.zip) · [源码](../source/41-fab-arc.html) |
-| 02 | [逐层上浮](#effect-41-fab-stack) | 展开菜单，点选或上下滑动 | [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-stack.zip) · [源码](../source/41-fab-stack.html) |
-| 03 | [伸展新建](#effect-41-fab-extend) | 点笔尖展开，再点新建，收起后可重复 | [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-extend.zip) · [源码](../source/41-fab-extend.html) |
-| 04 | [液滴分身](#effect-41-fab-liquid) | 轻点加号，再点相册或相机 | [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-liquid.zip) · [源码](../source/41-fab-liquid.html) |
-| 05 | [旋转指盘](#effect-41-fab-dial) | 展开指盘后沿扇区滑动 | [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-dial.zip) · [源码](../source/41-fab-dial.html) |
-| 06 | [靠边吸附](#effect-41-fab-snap) | 拖动后松手吸边，轻点可换边 | [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-snap.zip) · [源码](../source/41-fab-snap.html) |
-| 07 | [展开面板](#effect-41-fab-panel) | 点开面板，选择拍照、相册、文件或扫描 | [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-panel.zip) · [源码](../source/41-fab-panel.html) |
-| 08 | [长按确认](#effect-41-fab-hold) | 按住约 0.7 秒确认，轻点复位 | [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-hold.zip) · [源码](../source/41-fab-hold.html) |
-| 09 | [翻面切换](#effect-41-fab-flip) | 轻点翻面，清单跟着切换 | [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-flip.zip) · [源码](../source/41-fab-flip.html) |
-| 10 | [展开工具栏](#effect-41-fab-toolbar) | 点击展开工具栏，滑动或点选工具 | [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-toolbar.zip) · [源码](../source/41-fab-toolbar.html) |
+| 01 | [弧形速开](#effect-41-fab-arc) | 轻点加号，再点弧线上的工具 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-arc) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-arc.zip) · [源码](../source/41-fab-arc.html) |
+| 02 | [逐层上浮](#effect-41-fab-stack) | 展开菜单，点选或上下滑动 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-stack) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-stack.zip) · [源码](../source/41-fab-stack.html) |
+| 03 | [伸展新建](#effect-41-fab-extend) | 点笔尖展开，再点新建，收起后可重复 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-extend) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-extend.zip) · [源码](../source/41-fab-extend.html) |
+| 04 | [液滴分身](#effect-41-fab-liquid) | 轻点加号，再点相册或相机 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-liquid) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-liquid.zip) · [源码](../source/41-fab-liquid.html) |
+| 05 | [旋转指盘](#effect-41-fab-dial) | 展开指盘后沿扇区滑动 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-dial) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-dial.zip) · [源码](../source/41-fab-dial.html) |
+| 06 | [靠边吸附](#effect-41-fab-snap) | 拖动后松手吸边，轻点可换边 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-snap) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-snap.zip) · [源码](../source/41-fab-snap.html) |
+| 07 | [展开面板](#effect-41-fab-panel) | 点开面板，选择拍照、相册、文件或扫描 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-panel) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-panel.zip) · [源码](../source/41-fab-panel.html) |
+| 08 | [长按确认](#effect-41-fab-hold) | 按住约 0.7 秒确认，轻点复位 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-hold) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-hold.zip) · [源码](../source/41-fab-hold.html) |
+| 09 | [翻面切换](#effect-41-fab-flip) | 轻点翻面，清单跟着切换 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-flip) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-flip.zip) · [源码](../source/41-fab-flip.html) |
+| 10 | [展开工具栏](#effect-41-fab-toolbar) | 点击展开工具栏，滑动或点选工具 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-toolbar) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-toolbar.zip) · [源码](../source/41-fab-toolbar.html) |
 
 ## 原片中文提示词
 
@@ -35,7 +35,7 @@
 
 独立操作版支持轻点加号，再点弧线上的工具。沿用轻压、回弹和阻尼，打开菜单时保持主键的空间位置。只演示界面交互，不读取用户数据，也不接入相机和麦克风。
 
-[单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-arc.zip) · [源码](../source/41-fab-arc.html) · [回到目录](#fab-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-arc) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-arc.zip) · [源码](../source/41-fab-arc.html) · [回到目录](#fab-top)
 
 <a id="effect-41-fab-stack"></a>
 
@@ -47,7 +47,7 @@
 
 独立操作版支持展开菜单，点选或上下滑动。沿用轻压、回弹和阻尼，打开菜单时保持主键的空间位置。只演示界面交互，不读取用户数据，也不接入相机和麦克风。
 
-[单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-stack.zip) · [源码](../source/41-fab-stack.html) · [回到目录](#fab-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-stack) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-stack.zip) · [源码](../source/41-fab-stack.html) · [回到目录](#fab-top)
 
 <a id="effect-41-fab-extend"></a>
 
@@ -59,7 +59,7 @@
 
 独立操作版支持点笔尖展开，再点新建，收起后可重复。沿用轻压、回弹和阻尼，打开菜单时保持主键的空间位置。只演示界面交互，不读取用户数据，也不接入相机和麦克风。
 
-[单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-extend.zip) · [源码](../source/41-fab-extend.html) · [回到目录](#fab-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-extend) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-extend.zip) · [源码](../source/41-fab-extend.html) · [回到目录](#fab-top)
 
 <a id="effect-41-fab-liquid"></a>
 
@@ -71,7 +71,7 @@
 
 独立操作版支持轻点加号，再点相册或相机。沿用轻压、回弹和阻尼，打开菜单时保持主键的空间位置。只演示界面交互，不读取用户数据，也不接入相机和麦克风。
 
-[单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-liquid.zip) · [源码](../source/41-fab-liquid.html) · [回到目录](#fab-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-liquid) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-liquid.zip) · [源码](../source/41-fab-liquid.html) · [回到目录](#fab-top)
 
 <a id="effect-41-fab-dial"></a>
 
@@ -83,7 +83,7 @@
 
 独立操作版支持展开指盘后沿扇区滑动。沿用轻压、回弹和阻尼，打开菜单时保持主键的空间位置。只演示界面交互，不读取用户数据，也不接入相机和麦克风。
 
-[单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-dial.zip) · [源码](../source/41-fab-dial.html) · [回到目录](#fab-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-dial) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-dial.zip) · [源码](../source/41-fab-dial.html) · [回到目录](#fab-top)
 
 <a id="effect-41-fab-snap"></a>
 
@@ -95,7 +95,7 @@
 
 独立操作版支持拖动后松手吸边，轻点可换边。沿用轻压、回弹和阻尼，打开菜单时保持主键的空间位置。只演示界面交互，不读取用户数据，也不接入相机和麦克风。
 
-[单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-snap.zip) · [源码](../source/41-fab-snap.html) · [回到目录](#fab-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-snap) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-snap.zip) · [源码](../source/41-fab-snap.html) · [回到目录](#fab-top)
 
 <a id="effect-41-fab-panel"></a>
 
@@ -107,7 +107,7 @@
 
 独立操作版支持点开面板，选择拍照、相册、文件或扫描。沿用轻压、回弹和阻尼，打开菜单时保持主键的空间位置。只演示界面交互，不读取用户数据，也不接入相机和麦克风。
 
-[单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-panel.zip) · [源码](../source/41-fab-panel.html) · [回到目录](#fab-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-panel) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-panel.zip) · [源码](../source/41-fab-panel.html) · [回到目录](#fab-top)
 
 <a id="effect-41-fab-hold"></a>
 
@@ -119,7 +119,7 @@
 
 独立操作版支持按住约 0.7 秒确认，轻点复位。沿用轻压、回弹和阻尼，打开菜单时保持主键的空间位置。只演示界面交互，不读取用户数据，也不接入相机和麦克风。
 
-[单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-hold.zip) · [源码](../source/41-fab-hold.html) · [回到目录](#fab-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-hold) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-hold.zip) · [源码](../source/41-fab-hold.html) · [回到目录](#fab-top)
 
 <a id="effect-41-fab-flip"></a>
 
@@ -131,7 +131,7 @@
 
 独立操作版支持轻点翻面，清单跟着切换。沿用轻压、回弹和阻尼，打开菜单时保持主键的空间位置。只演示界面交互，不读取用户数据，也不接入相机和麦克风。
 
-[单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-flip.zip) · [源码](../source/41-fab-flip.html) · [回到目录](#fab-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-flip) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-flip.zip) · [源码](../source/41-fab-flip.html) · [回到目录](#fab-top)
 
 <a id="effect-41-fab-toolbar"></a>
 
@@ -143,4 +143,4 @@
 
 独立操作版支持点击展开工具栏，滑动或点选工具。沿用轻压、回弹和阻尼，打开菜单时保持主键的空间位置。只演示界面交互，不读取用户数据，也不接入相机和麦克风。
 
-[单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-toolbar.zip) · [源码](../source/41-fab-toolbar.html) · [回到目录](#fab-top)
+[试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#item=41-fab-toolbar) · [单款 ZIP](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-fab-toolbar.zip) · [源码](../source/41-fab-toolbar.html) · [回到目录](#fab-top)
