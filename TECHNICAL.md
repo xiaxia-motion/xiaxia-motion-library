@@ -140,3 +140,13 @@ settings.js 中 start、end 使用秒，fps 为取样频率，speed 为播放倍
 ~~~
 
 [72 件源码、用法与提示词](notes/note-40.md) · [整套下载](zips/40-nordic.zip)
+
+## 第 41 期 · 10种悬浮按钮UI
+
+每款都是单文件。第 05 款解压后，把目录和网页放在一起，插入下方代码即可手动拨动指盘。参数 mode=demo 切换到自动演示，画布事件 fabchange 提供状态。拍照、录音、文件与导航都是界面演示，不调用设备权限。交互拟音默认关闭，源码包不含视频与配乐。
+
+~~~html
+<iframe title="旋转指盘" src="./41-fab-dial/index.html?mode=live" style="width:100%;height:540px;border:0"></iframe>
+~~~
+
+[十款与提示词](notes/note-41.md) · [整套下载](zips/41-floating-buttons.zip)

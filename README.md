@@ -2,23 +2,23 @@
 
 # 夏夏的AI灵感 · 动效源码库
 
-**40 期视频主题** &nbsp;·&nbsp; **444 组独立动效** &nbsp;·&nbsp; **347 组真实交互**
+**41 期视频主题** &nbsp;·&nbsp; **454 组独立动效** &nbsp;·&nbsp; **357 组真实交互**
 
 <sub>全部开源 · 零后端依赖 · MIT 协议可自由二创</sub>
 
 <br>
 
-[**在线展馆**](https://xiaxia-motion.github.io/xiaxia-motion-library/) &nbsp;·&nbsp; [**免费领个人网站**](#contact) &nbsp;·&nbsp; [**最新第 40 期**](notes/note-40.md) &nbsp;·&nbsp; [**粉丝 UI**](粉丝UI需求/) &nbsp;·&nbsp; [**微信交流**](#contact) &nbsp;·&nbsp; [**贡献者**](#project-contributors)
+[**在线展馆**](https://xiaxia-motion.github.io/xiaxia-motion-library/) &nbsp;·&nbsp; [**免费领个人网站**](#contact) &nbsp;·&nbsp; [**最新第 41 期**](notes/note-41.md) &nbsp;·&nbsp; [**粉丝 UI**](粉丝UI需求/) &nbsp;·&nbsp; [**微信交流**](#contact) &nbsp;·&nbsp; [**贡献者**](#project-contributors)
 
 </div>
 
 ## 最新更新
 
-> **第 40 期 · [北欧极简UI](notes/note-40.md)** &nbsp;`12-28`
+> **第 41 期 · [10种悬浮按钮UI](notes/note-41.md)** &nbsp;`12-30`
 >
-> 拨动开关，拖动色温盘，点亮五片叶子。72 个组件都能切换雾白和夜杉两套配色。
+> 转动五格指盘，拖着导航键松手吸边，按住文件键让进度环变成对勾。
 >
-> [在线试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=40) &nbsp;·&nbsp; [下载整套源码](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/40-nordic.zip) &nbsp;·&nbsp; [单个组件与提示词](notes/note-40.md)
+> [下载整套源码](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-floating-buttons.zip) &nbsp;·&nbsp; [单个组件与提示词](notes/note-41.md)
 
 ## 快速上手
 
@@ -38,11 +38,12 @@
 
 添加请备注「**网站 / 进群 / 离线包 / 求复刻 / 合作**」——备注「**网站**」免费领个人网站入口，备注「**进群**」拉你进 **夏夏的 AI 灵感粉丝群**。
 
-## 全部 40 期目录
+## 全部 41 期目录
 
 | 期数 | 日期 | 主题 | 规模 | 入口 |
 | :---: | :---: | :--- | :---: | :---: |
 | 📌 | — | [**粉丝UI需求**](粉丝UI需求/)<br><sub>按粉丝需求制作的界面与交互动效，附离线演示和完整源码</sub> | 1 套 · 置顶 | [预览与下载](粉丝UI需求/) |
+| `41` | 12-30 | [**10种悬浮按钮UI**](notes/note-41.md)<br><sub>转动五格指盘，拖着导航键松手吸边，按住文件键让进度环变成对勾</sub> | 10 组 · 全交互 | [整套下载](https://github.com/xiaxia-motion/xiaxia-motion-library/raw/refs/heads/main/zips/41-floating-buttons.zip) · [源码](notes/note-41.md) |
 | `40` | 12-28 | [**北欧极简UI**](notes/note-40.md)<br><sub>拨动开关，拖动色温盘，点亮五片叶子。72 个组件都能切换雾白和夜杉两套配色</sub> | 72 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=40) · [源码](notes/note-40.md) |
 | `39` | 12-27 | [**10种选色UI**](notes/note-39.md)<br><sub>拨开一把纸扇选色，拖着放大镜从壁纸取色，再用三条 RGB 滑轨调出自己的颜色</sub> | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=39) · [源码](notes/note-39.md) |
 | `38` | 12-26 | [**10种计数UI**](notes/note-38.md)<br><sub>看 09 翻到 10，横拉把手改数，长按减号加速，再把胶囊收成一个加号</sub> | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=38) · [源码](notes/note-38.md) |
@@ -88,9 +89,9 @@
 
 | 路径 | 说明 |
 | :--- | :--- |
-| [`notes/`](notes/) | 全部 40 期中文说明页、每组提示词与下载入口 |
-| [`zips/`](zips/) | 全部 444 组开箱即用独立离线源码 ZIP 包 |
-| [`source/`](source/) | 全部 444 组核心源码文件，支持在线直接浏览 |
+| [`notes/`](notes/) | 全部 41 期中文说明页、每组提示词与下载入口 |
+| [`zips/`](zips/) | 全部 454 组开箱即用独立离线源码 ZIP 包 |
+| [`source/`](source/) | 全部 454 组核心源码文件，支持在线直接浏览 |
 | [`粉丝UI需求/`](粉丝UI需求/) | 按粉丝需求定制的界面与交互动效合集 |
 | [`TECHNICAL.md`](TECHNICAL.md) | 运行环境、时间线控制与技术栈说明 |
 | [`catalog.json`](catalog.json) · [`LICENSE`](LICENSE) | 机器可读目录索引与原创代码 MIT 开源许可 |
